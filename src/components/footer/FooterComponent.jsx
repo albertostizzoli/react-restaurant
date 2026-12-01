@@ -8,15 +8,8 @@ import { Link } from "react-router-dom";
 import { useLocale } from "../../hooks/useLocale";
 // Importo i dati del ristorante
 import { info } from "../../data/restaurantInfo";
-
-// Pagine del sito: "to" è l'indirizzo, "label" la chiave della traduzione
-const links = [
-    { to: "/", label: "nav.home" },
-    { to: "/chi-siamo", label: "nav.about" },
-    { to: "/menu", label: "nav.menu" },
-    { to: "/prenota", label: "nav.book" },
-    { to: "/contatti", label: "nav.contacts" },
-];
+// Importo l'elenco delle pagine
+import { navItems } from "../../data/navItems";
 
 function Footer() {
     const { t } = useLocale();
@@ -27,7 +20,7 @@ function Footer() {
                 <div className="col-12 col-md-6 mt-4">
                     <h6>{t("footer.links")}</h6>
                     <ul className="footer-links">
-                        {links.map(({ to, label }) => (
+                        {navItems.map(({ to, label }) => (
                             <li key={to}><Link to={to}>{t(label)}</Link></li>
                         ))}
                     </ul>

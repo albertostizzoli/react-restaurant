@@ -20,6 +20,7 @@
   --text: #fff4e0;
   --text-soft: rgba(255, 244, 224, 0.8);
   --accent: var(--yellow);
+  --nav-bg: rgba(26, 15, 10, 0.97);
   --border-soft: rgba(255, 186, 8, 0.25);
   --glow-red: rgba(208, 0, 0, 0.35);
   --glow-yellow: rgba(250, 163, 7, 0.12);
@@ -35,6 +36,7 @@
   --text: #2a1810;
   --text-soft: rgba(42, 24, 16, 0.78);
   --accent: var(--dark-red);
+  --nav-bg: rgba(255, 244, 224, 0.97);
   --border-soft: rgba(208, 0, 0, 0.25);
   --glow-red: rgba(208, 0, 0, 0.12);
   --glow-yellow: rgba(250, 163, 7, 0.3);
@@ -54,8 +56,17 @@ html{
   scroll-behavior: smooth;
 }
 
-html, body {
+/* Niente scroll orizzontale. Sul body uso "clip" (non "hidden"): "hidden" lo trasformerebbe in un
+   contenitore di scroll e l'header con position: sticky non resterebbe più fisso in alto */
+html {
   overflow-x: hidden;
+  /* Lo spazio della barra di scorrimento resta riservato anche quando lo scroll è bloccato
+     (menu o finestra aperti): così la pagina non "salta" di qualche pixel */
+  scrollbar-gutter: stable;
+}
+
+body {
+  overflow-x: clip;
 }
 
 /* Sfondo con aloni rossi e arancio come accenti (i colori cambiano con il tema) */

@@ -1,26 +1,15 @@
-// Importo il hook useState e useEffect da React
-import { useState, useEffect } from "react";
 // Importo il modulo motion da framer-motion per le animazioni
 import { motion } from "framer-motion";
 // Importo lo stile CSS per il componente
 import './theme.css';
-// Importo il hook per le traduzioni
+// Importo il hook per le traduzioni e quello per il tema condiviso
 import { useLocale } from "../../hooks/useLocale";
-
-// Legge il tema salvato (default: scuro)
-const getInitialTheme = () => localStorage.getItem('theme') === 'light' ? 'light' : 'dark';
+import { useTheme, setTheme } from "../../hooks/useTheme";
 
 function ThemeToggle() {
     const { t } = useLocale();
-    // Stato con il tema corrente: 'dark' o 'light'
-    const [theme, setTheme] = useState(getInitialTheme);
-
-    // Ogni volta che il tema cambia lo applico a <html> e lo salvo nel browser
-    useEffect(() => {
-        document.documentElement.dataset.theme = theme;
-        localStorage.setItem('theme', theme);
-    }, [theme]);
-
+    // Tema corrente: 'dark' o 'light' (condiviso con gli altri pulsanti del tema)
+    const theme = useTheme();
     const isDark = theme === 'dark';
 
     return (
@@ -39,5 +28,5 @@ function ThemeToggle() {
     );
 }
 
-// Esporto il componente ThemeToggle da poter usare nel componente Navbar
+// Esporto il componente ThemeToggle da poter usare nella navbar e nella sidebar
 export default ThemeToggle;

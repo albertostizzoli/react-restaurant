@@ -9,7 +9,7 @@ import Cart from "../cart/CartComponent";
 function Layout() {
     return (
         <>
-            <header>
+            <header className="site-header">
                 <Navbar></Navbar>
             </header>
             <main>

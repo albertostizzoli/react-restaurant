@@ -1,15 +1,68 @@
+/* Header fisso in alto, sempre visibile durante lo scroll */
+.site-header{
+    position: sticky;
+    top: 0;
+    z-index: 950; /* sopra i contenuti, sotto la sidebar (1000) e le finestre */
+    /* Niente backdrop-filter: farebbe di questo header il riferimento degli elementi fixed al suo interno
+       (la sidebar a schermo intero si ridurrebbe all'altezza dell'header) */
+    background-color: var(--nav-bg);
+    border-bottom: 1px solid var(--border-soft);
+}
+
 .navbar{
-    height: 100px;
-    color: white;
+    height: 80px;
     width: 100%;
+    padding: 0 24px;
+    flex-wrap: nowrap;
+    gap: 24px;
+    color: var(--text);
 }
 
-span{
-    font-weight: bold;
-    font-size: 25px;
+/* Nome del ristorante */
+.brand{
+    margin-left: 70px; /* su telefono e tablet lascia spazio al pulsante della sidebar */
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent) !important;
+    white-space: nowrap;
 }
 
-.icons{
-    display: flex;
+.nav-links{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 28px;
+    margin-left: auto;
+}
+
+.nav-links a{
+    display: inline-block;
+    padding: 6px 0;
+    font-size: 18px;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover{
+    color: var(--accent) !important;
+}
+
+/* Pagina attuale */
+.nav-links a.active{
+    color: var(--accent) !important;
+    border-bottom-color: var(--accent);
+}
+
+.nav-actions{
     gap: 10px;
+    align-items: center;
+}
+
+/* Su desktop il nome sta a sinistra, senza il margine per il pulsante della sidebar */
+@media (min-width: 992px) {
+    .brand{
+        margin-left: 0;
+    }
 }

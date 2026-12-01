@@ -4,15 +4,7 @@ import PropTypes from "prop-types"; // Importo PropTypes per validare le proprie
 import ThemeToggle from "../../theme/ThemeToggleComponent"; // Importo il pulsante per il cambio tema
 import LanguageSwitcher from "../../language/LanguageSwitcherComponent"; // Importo il pulsante per il cambio lingua
 import { useLocale } from "../../../hooks/useLocale"; // Importo il hook per le traduzioni
-
-// Pagine del sito: "to" è l'indirizzo, "label" la chiave della traduzione
-const items = [
-    { to: "/", label: "nav.home" },
-    { to: "/chi-siamo", label: "nav.about" },
-    { to: "/menu", label: "nav.menu" },
-    { to: "/prenota", label: "nav.book" },
-    { to: "/contatti", label: "nav.contacts" },
-];
+import { navItems } from "../../../data/navItems"; // Importo l'elenco delle pagine
 
 function Links({ onNavigate }) {
     const { t } = useLocale();
@@ -47,7 +39,7 @@ function Links({ onNavigate }) {
     return (
         // Contenitore principale dei collegamenti con animazione condizionale basata sullo stato 'open' della sidebar
         <motion.div className="links d-flex flex-column justify-content-center align-items-center gap-3" variants={links}>
-            {items.map(({ to, label }) => (
+            {navItems.map(({ to, label }) => (
                 // Un collegamento per ogni pagina, con varianti di animazione e effetti hover/tap
                 <motion.div key={to} variants={itemLinks} whileHover={{ scale: 1.2 }} whileTap={{ scale: 0.9 }}>
                     {/* "end" sulla Home evita che resti evidenziata anche nelle altre pagine; al clic la sidebar si chiude */}

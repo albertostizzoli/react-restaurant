@@ -1,26 +1,47 @@
 // Importo lo stile CSS per il componente
 import './navbar.css';
-// Importo il modulo motion da framer-motion per le animazioni
-import { motion } from "framer-motion";
-// Importo il componente Sidebar
+// Importo i link di react-router: NavLink evidenzia la pagina attuale
+import { Link, NavLink } from "react-router-dom";
+// Importo il componente Sidebar (menu a schermo intero, solo per tablet e telefoni)
 import Sidebar from "../sidebar/SidebarComponent";
-
+// Importo i pulsanti per cambiare tema e lingua
+import ThemeToggle from "../theme/ThemeToggleComponent";
+import LanguageSwitcher from "../language/LanguageSwitcherComponent";
+// Importo il hook per le traduzioni, i dati del ristorante e l'elenco delle pagine
+import { useLocale } from "../../hooks/useLocale";
+import { info } from "../../data/restaurantInfo";
+import { navItems } from "../../data/navItems";
 
 function Navbar() {
+    const { t } = useLocale();
 
     return (
-        <div className="navbar">
-            {/* Dichiaro il componente Sidebar */}
-            <Sidebar></Sidebar> 
-            <div className="icons d-flex justify-content-around align-items-center">
-                <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-facebook fa-2x me-2"></i></motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-instagram fa-2x me-2"></i></motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-x-twitter fa-2x me-2"></i></motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-youtube fa-2x me-2"></i></motion.a>
+        <nav className="navbar">
+            {/* Sidebar: visibile solo sotto i 992px (d-lg-none la nasconde su desktop) */}
+            <div className="d-lg-none">
+                <Sidebar></Sidebar>
             </div>
-        </div>
+
+            {/* Nome del ristorante, che riporta alla home */}
+            <Link to="/" className="brand">{info.name}</Link>
+
+            {/* Link alle pagine: visibili solo da 992px in su */}
+            <ul className="nav-links d-none d-lg-flex">
+                {navItems.map(({ to, label }) => (
+                    <li key={to}>
+                        <NavLink to={to} end={to === "/"}>{t(label)}</NavLink>
+                    </li>
+                ))}
+            </ul>
+
+            {/* Tema e lingua: su telefono e tablet sono dentro la sidebar */}
+            <div className="nav-actions d-none d-lg-flex">
+                <ThemeToggle></ThemeToggle>
+                <LanguageSwitcher></LanguageSwitcher>
+            </div>
+        </nav>
     )
 }
 
-// Esporto la funzione Navbar da poter usare nel componente App
+// Esporto la funzione Navbar da poter usare nel componente Layout
 export default Navbar

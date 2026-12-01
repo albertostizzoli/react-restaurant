@@ -1,15 +1,15 @@
-.side-bar{
-    background-color: var(--orange);
-    color: white;
-}
-
+/* Il menu a schermo intero ha lo stesso sfondo della pagina (colore e aloni), in tema scuro e chiaro */
 .back{
     position: fixed;
     top: 0;
     left: 0;
     bottom: 0;
-    width: 400px;
-    background-color: var(--orange);
+    width: 100%; /* copre tutto lo schermo */
+    background-color: var(--bg);
+    background-image:
+        radial-gradient(circle at 15% 0%, var(--glow-red), transparent 50%),
+        radial-gradient(circle at 90% 35%, var(--glow-yellow), transparent 45%);
+    color: var(--text);
     z-index: 1000;
 }
 
@@ -18,51 +18,48 @@
     width: 100%;
     height: 100%;
     font-size: 30px;
+    overflow-y: auto; /* solo per schermi bassissimi: la barra di scorrimento però non si vede */
+    scrollbar-width: none;
+    overscroll-behavior: contain; /* lo scroll del menu non passa mai alla pagina sotto */
+    justify-content: safe center !important;
+    padding: 20px 0;
 }
 
+.links::-webkit-scrollbar{
+    display: none;
+}
+
+/* Su schermi bassi (telefono in orizzontale) il menu si compatta, così sta tutto senza scorrere */
+@media (max-height: 560px) {
+    .links{
+        font-size: 22px;
+        padding: 8px 0;
+    }
+
+    .links.gap-3{
+        gap: 0.4rem !important;
+    }
+}
+
+/* Pulsante che apre e chiude il menu: bordo e icona nel colore d'accento del tema */
 .toggle-button{
     width: 50px;
     height: 50px;
     border-radius: 50%;
     position: fixed;
-    top: 25px;
-    left: 25px;
-    background-color: var(--orange);
-    color: white;
-    border: none;
+    top: 15px;
+    left: 20px;
+    background-color: transparent;
+    border: 2px solid var(--accent);
     cursor: pointer;
     z-index: 1000;
 }
 
-/* Le icone restano bianche sullo sfondo arancione, in entrambi i temi */
-.side-bar i{
-    color: white;
-}
-
-/* Il pulsante del tema dentro la sidebar usa il bianco, perché lo sfondo è arancione in entrambi i temi */
-.links .theme-toggle{
-    border-color: white;
-}
-
-.links .theme-toggle i{
-    color: white;
-}
-
-.links .theme-toggle:hover{
-    background-color: rgba(255, 255, 255, 0.2);
+.toggle-button i{
+    color: var(--accent);
 }
 
 /* Pagina attuale evidenziata nel menu */
 .links a.active{
-    border-bottom: 3px solid white;
-}
-
-/* Il pulsante della lingua segue lo stesso stile bianco del pulsante del tema */
-.links .lang-toggle{
-    border-color: white;
-    color: white;
-}
-
-.links .lang-toggle:hover{
-    background-color: rgba(255, 255, 255, 0.2);
+    border-bottom: 3px solid var(--accent);
 }
