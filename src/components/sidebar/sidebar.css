@@ -33,3 +33,8 @@
     cursor: pointer;
     z-index: 1000;
 }
+
+/* Le icone restano bianche sullo sfondo arancione, in entrambi i temi */
+.side-bar i{
+    color: white;
+}

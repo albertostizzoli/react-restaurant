@@ -1,11 +1,11 @@
-// Importo la libreria React
-import React from "react";
 // Importo lo stile CSS per il componente
 import './navbar.css';
 // Importo il modulo motion da framer-motion per le animazioni
 import { motion } from "framer-motion";
 // Importo il componente Sidebar
 import Sidebar from "../sidebar/SidebarComponent";
+// Importo il componente per il cambio tema
+import ThemeToggle from "../theme/ThemeToggleComponent";
 
 
 function Navbar() {
@@ -19,6 +19,8 @@ function Navbar() {
                 <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-instagram fa-2x me-2"></i></motion.a>
                 <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-x-twitter fa-2x me-2"></i></motion.a>
                 <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-youtube fa-2x me-2"></i></motion.a>
+                {/* Pulsante per passare dal tema scuro al tema chiaro */}
+                <ThemeToggle></ThemeToggle>
             </div>
         </div>
     )

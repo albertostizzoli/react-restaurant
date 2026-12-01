@@ -1,5 +1,3 @@
-// Importo la libreria React
-import React from "react";
 // Importo il modulo motion da framer-motion per le animazioni
 import { motion } from "framer-motion";
 // Importo lo stile CSS per questo componente

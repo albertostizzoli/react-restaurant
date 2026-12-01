@@ -1,6 +1,45 @@
-/* CARATTERE DI TESTO */
+/* CARATTERE DI TESTO (solo i pesi realmente usati) */
 
-@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+/* PALETTE */
+
+:root{
+  --dark-red: #D00000;
+  --dark-orange: #DC2F02;
+  --orange: #E85D04;
+  --opac-yellow: #F48C06;
+  --dark-yellow: #FAA307;
+  --yellow: #FFBA08;
+
+  /* Tema scuro (default): sfondi, testi e colore d'accento */
+  color-scheme: dark;
+  --bg: #1a0f0a;
+  --bg-deep: #120a06;
+  --surface: #2a1810;
+  --text: #fff4e0;
+  --text-soft: rgba(255, 244, 224, 0.8);
+  --accent: var(--yellow);
+  --border-soft: rgba(255, 186, 8, 0.25);
+  --glow-red: rgba(208, 0, 0, 0.35);
+  --glow-yellow: rgba(250, 163, 7, 0.12);
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+/* Tema chiaro: si attiva con data-theme="light" sull'elemento <html> */
+:root[data-theme="light"]{
+  color-scheme: light;
+  --bg: #fff4e0;
+  --bg-deep: #ffe6bd;
+  --surface: #ffffff;
+  --text: #2a1810;
+  --text-soft: rgba(42, 24, 16, 0.78);
+  --accent: var(--dark-red);
+  --border-soft: rgba(208, 0, 0, 0.25);
+  --glow-red: rgba(208, 0, 0, 0.12);
+  --glow-yellow: rgba(250, 163, 7, 0.3);
+  --shadow: rgba(42, 24, 16, 0.18);
+}
 
 /* GENERALI */
 
@@ -19,42 +58,61 @@ html, body {
   overflow-x: hidden;
 }
 
+/* Sfondo con aloni rossi e arancio come accenti (i colori cambiano con il tema) */
 body{
-  background: linear-gradient(180deg, rgb(208, 0, 0), rgba(255, 186, 8, 0.8));
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 15% 0%, var(--glow-red), transparent 50%),
+    radial-gradient(circle at 90% 35%, var(--glow-yellow), transparent 45%);
+  background-attachment: fixed;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
-
 
 a{
   text-decoration: none !important;
   color: inherit !important;
 }
 
-/* PALETTE */
+i{
+  color: var(--text);
+}
 
-:root{
-  --dark-red: #D00000;
-  --dark-orange: #DC2F02;
-  --orange: #E85D04;
-  --opac-yellow: #F48C06;
-  --dark-yellow: #FAA307;
-  --yellow: #FFBA08;
+/* Spazi verticali uniformi tra le sezioni */
+main section{
+  padding: 40px 0;
+}
+
+footer{
+  margin-top: 80px;
+  background-color: var(--bg-deep);
+  border-top: 1px solid var(--border-soft);
+}
+
+/* Focus visibile per chi naviga con la tastiera */
+:focus-visible{
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
 /* SCROLLBAR */
 
-/* width */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 
-/* Track */
 ::-webkit-scrollbar-track {
-  background: linear-gradient(180deg, rgb(208, 0, 0), rgba(255, 186, 8, 0.8));
+  background: var(--bg-deep);
 }
 
-/* Handle */
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, rgb(208, 0, 0), rgba(255, 186, 8, 0.8));
+  background: linear-gradient(180deg, var(--dark-red), var(--yellow));
   border-radius: 20px;
 }
 
+/* Rispetto chi preferisce meno animazioni */
+@media (prefers-reduced-motion: reduce) {
+  html{
+    scroll-behavior: auto;
+  }
+}

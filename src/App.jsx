@@ -1,5 +1,6 @@
-// Importo la libreria React
-import React from "react";
+// Importo la libreria CSS Bootstrap (prima dei nostri stili, così questi hanno la precedenza)
+import 'bootstrap/dist/css/bootstrap.min.css'
+import 'bootstrap/dist/js/bootstrap.bundle.min.js'
 // Importo il file CSS Principale
 import './App.css'
 //Importo i componenti del progetto
@@ -8,10 +9,6 @@ import Header from './components/header/HeaderComponent'
 import About from './components/aboutUs/AboutComponent'
 import Menu from './components/menu/MenuComponent'
 import Footer from './components/footer/FooterComponent'
-
-// Importo la libreria CSS Bootstrap
-import 'bootstrap/dist/css/bootstrap.min.css'
-import 'bootstrap/dist/js/bootstrap.bundle.min.js'
 
 // Definisco la funzione principale App con tutti i componenti dichiarati
 function App() {

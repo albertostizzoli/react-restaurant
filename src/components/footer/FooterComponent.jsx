@@ -1,5 +1,3 @@
-// Importo la libreria React
-import React from 'react';
 // Importo lo stile CSS per il componente
 import './footer.css';
 // Importo il modulo motion da framer-motion per le animazioni
@@ -27,34 +25,35 @@ function Footer() {
             <h2>CONTATTI</h2>
             <div className="row text-start">
                 <div className="col-12 col-md-4 mt-5">
+                    <h6>CONTATTACI</h6>
                     <ul>
-                        <li><h6>CONTATTACI</h6></li>
-                        <li>INDIRIZZO: Via Garofoli 13</li>
-                        <li>MAIL: pepperone@example.com</li>
-                        <li>TELEFONO: 555-123456</li>
+                        <li><strong>Indirizzo:</strong> Via Garofoli 13</li>
+                        <li><strong>Mail:</strong> pepperone@example.com</li>
+                        <li><strong>Telefono:</strong> 555-123456</li>
                     </ul>
                 </div>
                 <div className="col-12 col-md-4 mt-5">
-                    <ul>
-                        <li><h6>LINKS</h6></li>
-                        <li>Home</li>
-                        <li>Noi</li>
-                        <li>Menu</li>
-                        <li>Contatti</li>
+                    <h6>LINKS</h6>
+                    <ul className="footer-links">
+                        {/* Link alle sezioni della pagina (gli id sono definiti in App.jsx) */}
+                        <li><a href="#Home">Home</a></li>
+                        <li><a href="#Noi">Noi</a></li>
+                        <li><a href="#Menu">Menu</a></li>
+                        <li><a href="#Contatti">Contatti</a></li>
                     </ul>
                 </div>
                 <div className="col-12 col-md-4 mt-5">
-                    <h6 className="ms-4">SEGUICI SU</h6>
-                    <ul className="d-flex">
+                    <h6>SEGUICI SU</h6>
+                    <div className="d-flex">
                         {/* Icone con l'effetto whileHover e whileTap da framer-motion */}
-                        <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-facebook fa-2x me-3"></i></motion.a>
-                        <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-instagram fa-2x me-3"></i></motion.a>
-                        <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-x-twitter fa-2x me-3"></i></motion.a>
-                        <motion.a href="#" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-youtube fa-2x me-3"></i></motion.a>
-                    </ul>
+                        <motion.a href="#" aria-label="Facebook" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-facebook fa-2x me-3"></i></motion.a>
+                        <motion.a href="#" aria-label="Instagram" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-instagram fa-2x me-3"></i></motion.a>
+                        <motion.a href="#" aria-label="X" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-x-twitter fa-2x me-3"></i></motion.a>
+                        <motion.a href="#" aria-label="YouTube" whileHover={{ scale: 1.4 }} whileTap={{ scale: 0.9 }}><i className="fa-brands fa-youtube fa-2x me-3"></i></motion.a>
+                    </div>
                 </div>
-                <div className="row text-center pt-5">
-                    <h6>Copyright © 2024. Tutti i diritti riservati</h6>
+                <div className="col-12 text-center copyright">
+                    <small>Copyright © 2024. Tutti i diritti riservati</small>
                 </div>
             </div>
         </motion.div>

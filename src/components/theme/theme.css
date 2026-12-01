@@ -1,0 +1,21 @@
+.theme-toggle{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.theme-toggle i{
+    color: var(--accent);
+    font-size: 18px;
+}
+
+.theme-toggle:hover{
+    background-color: var(--border-soft);
+}

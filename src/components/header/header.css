@@ -1,48 +1,63 @@
 .header{
-    height: calc(100vh - 100px);
+    min-height: calc(100vh - 100px);
     padding-top: 50px;
+    display: flex;
+    align-items: center;
 }
 
 .text{
-    padding: 40px;
+    padding: 40px 20px;
     height: 100%;
     gap: 10px;
 }
 
 .text h2{
     font-size: 20px;
-    color: var(--yellow);
-    letter-spacing: 10px;
+    font-weight: 300;
+    color: var(--text-soft);
+    letter-spacing: 4px;
 }
 
 .text h1{
-    font-size: 80px;
-    color: var(--yellow);
-    letter-spacing: 10px;
-    font-weight: bold;
+    font-size: clamp(40px, 9vw, 80px);
+    color: var(--accent);
+    letter-spacing: 6px;
+    font-weight: 700;
 }
 
 .buttons button{
-   padding: 20px;
+   padding: 16px 28px;
    border: none;
-   background-color: var(--yellow);
-   border-radius: 20px;
-   color: var(--dark-red);
+   background-color: var(--accent);
+   border-radius: 30px;
+   color: var(--bg);
+   font-weight: 600;
    cursor: pointer;
+   transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
 }
 
+.buttons button:hover{
+   background-color: var(--orange);
+   color: var(--text);
+   box-shadow: 0 8px 24px rgba(232, 93, 4, 0.45);
+}
+
+/* L'immagine si adatta alla colonna invece di avere una larghezza fissa */
 .hamburger{
-    width: 600px;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
 }
 
 
 @media screen and (max-width: 576px) {
 
     .text h1{
-        font-size: 40px;
+        letter-spacing: 3px;
     }
-    
+
+    .text h2{
+        letter-spacing: 2px;
+    }
+
 }
-
-
-

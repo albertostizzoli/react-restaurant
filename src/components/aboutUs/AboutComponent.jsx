@@ -1,5 +1,3 @@
-// Importo la libreria React
-import React from "react";
 // Importo lo stile CSS per questo componente
 import './about.css';
 // Importo il modulo motion da framer-motion per le animazioni
@@ -61,7 +59,7 @@ function About() {
     return (
         <div className="about d-flex flex-column align-items-center">
             {/* Titolo */}
-            <motion.h1 className="text-center" variants={firstBlock} initial="initial" whileInView="animate">CHI SIAMO</motion.h1>
+            <motion.h2 className="text-center" variants={firstBlock} initial="initial" whileInView="animate">CHI SIAMO</motion.h2>
             <div className="container">
                 <div className="row">
                     <div className="col-12 col-md-6">
@@ -80,7 +78,7 @@ function About() {
                         {/* Paragrafo */}
                         <motion.p variants={paragraph} initial="initial" whileInView="animate">
                             Benvenuti al Pepperone, un luogo dove tradizione e gusto si incontrano. 
-                            Offriamo una vasta selezione di pizze cotte nel forno a legna, utilizzando solo ingredienti freschi e di alta qualità. Il nostro menù comprende anche piatti unici di Hamburger, preparati con cura e passione. L'ambiente accogliente e spazioso è perfetto per cene in famiglia, incontri tra amici e occasioni speciali. Venite a trovarci per vivere un'esperienza culinaria indimenticabile, all'insegna del buon cibo e della convivialità.
+                            Offriamo una vasta selezione di pizze cotte nel forno a legna, utilizzando solo ingredienti freschi e di alta qualità. Il nostro menù comprende anche piatti unici di Hamburger, preparati con cura e passione. L&apos;ambiente accogliente e spazioso è perfetto per cene in famiglia, incontri tra amici e occasioni speciali. Venite a trovarci per vivere un&apos;esperienza culinaria indimenticabile, all&apos;insegna del buon cibo e della convivialità.
                         </motion.p>
                     </div>
                 </div>

@@ -1,4 +1,3 @@
-import React from "react"; // Importo la libreria React
 import { motion } from "framer-motion"; // Importo il modulo motion da framer-motion per le animazioni
 
 function Links() {

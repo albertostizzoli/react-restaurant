@@ -1,4 +1,3 @@
-import React from "react"; // Importo la libreria React
 import { useState } from "react"; // Importo il modulo useState da React per gestire lo stato
 import { motion } from "framer-motion"; // Importo il modulo motion da framer-motion per animazioni
 import './sidebar.css'; // Importo il file CSS per gli stili del componente Sidebar
