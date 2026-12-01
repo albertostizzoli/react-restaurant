@@ -2,14 +2,18 @@
 <html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo.png" />
+    <!-- Logo: SVG per i browser moderni, PNG come alternativa, icona per la schermata Home di iPhone/iPad -->
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#1a0f0a" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <script>
       // Applico il tema salvato prima del rendering, per evitare lampi di tema sbagliato
       if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
     </script>
-    <title>Ristorante Pepperone</title>
+    <title>Ristorante La Brace</title>
   </head>
   <body>
     <div id="root"></div>

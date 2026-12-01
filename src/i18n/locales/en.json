@@ -8,12 +8,12 @@
     "toggle": "Open or close the navigation menu"
   },
   "meta": {
-    "home": "Pepperone Restaurant",
-    "about": "About us | Pepperone",
-    "menu": "Menu | Pepperone",
-    "book": "Book a table | Pepperone",
-    "contacts": "Contact | Pepperone",
-    "notFound": "Page not found | Pepperone"
+    "home": "{{name}} Restaurant",
+    "about": "About us | {{name}}",
+    "menu": "Menu | {{name}}",
+    "book": "Book a table | {{name}}",
+    "contacts": "Contact | {{name}}",
+    "notFound": "Page not found | {{name}}"
   },
   "hero": {
     "subtitle": "Restaurant & Pizzeria & Café",
@@ -23,7 +23,7 @@
   },
   "about": {
     "title": "ABOUT US",
-    "text": "Welcome to Pepperone, a place where tradition and taste meet. We offer a wide selection of wood-fired pizzas made only with fresh, high-quality ingredients. Our menu also includes unique burger dishes, prepared with care and passion. The warm and spacious setting is perfect for family dinners, get-togethers with friends and special occasions. Come and visit us for an unforgettable culinary experience, all about good food and conviviality.",
+    "text": "Welcome to {{name}}, a place where tradition and taste meet. We offer a wide selection of wood-fired pizzas made only with fresh, high-quality ingredients. Our menu also includes unique burger dishes, prepared with care and passion. The warm and spacious setting is perfect for family dinners, get-togethers with friends and special occasions. Come and visit us for an unforgettable culinary experience, all about good food and conviviality.",
     "alt": {
       "restaurant": "Restaurant",
       "meat": "Meat",
@@ -42,7 +42,8 @@
     "results_other": "{{count}} dishes found",
     "details": "Details: {{name}}",
     "add": "Add {{name}} to the cart",
-    "addTitle": "Add to cart"
+    "addTitle": "Add to cart",
+    "dietNote": "The vegan, gluten-free and lactose-free filters are based on the declared allergens and are indicative: for allergies please ask our staff."
   },
   "categories": {
     "Primi": "First courses",
@@ -50,11 +51,15 @@
     "Hamburger": "Burgers",
     "Pizze": "Pizzas",
     "Desserts": "Desserts",
+    "Caffe": "Coffee",
     "Bevande": "Drinks"
   },
   "tags": {
     "Vegetariano": "Vegetarian",
-    "Piccante": "Spicy"
+    "Piccante": "Spicy",
+    "Vegano": "Vegan",
+    "Senza glutine": "Gluten-free",
+    "Senza lattosio": "Lactose-free"
   },
   "allergens": {
     "Glutine": "Gluten",
@@ -166,7 +171,6 @@
     "outOf": "{{value}} out of 5 stars",
     "based_one": "{{count}} review",
     "based_other": "{{count}} reviews",
-    "sampleNote": "The reviews shown are examples for demonstration purposes.",
     "loadError": "Unable to load the reviews.",
     "showMore": "Show more reviews",
     "showLess": "Show less",
@@ -180,7 +184,6 @@
     "commentPlaceholder": "Tell us about your experience...",
     "submit": "Post",
     "thanks": "Thank you for your review!",
-    "localNote": "Reviews sent from here are saved only on this device: the site does not have a server yet.",
     "errors": {
       "name": "Please enter your name.",
       "rating": "Please choose a rating from 1 to 5 stars.",

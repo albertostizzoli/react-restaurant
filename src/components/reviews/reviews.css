@@ -91,12 +91,6 @@
     cursor: pointer;
 }
 
-.reviews-note{
-    margin-top: 18px;
-    font-size: 14px;
-    color: var(--text-soft);
-}
-
 /* Modulo per lasciare una recensione */
 .review-form{
     max-width: 720px;
@@ -213,11 +207,4 @@
     text-align: center;
     color: var(--accent);
     font-weight: 500;
-}
-
-.review-local{
-    display: block;
-    margin-top: 12px;
-    text-align: center;
-    color: var(--text-soft);
 }

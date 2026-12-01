@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 // Importo il hook per le traduzioni
 import { useLocale } from "../../hooks/useLocale";
+// Importo i dati del ristorante (il nome è il titolo della pagina)
+import { info } from "../../data/restaurantInfo";
 // Importo l'immagine del componente
 import Hamburger from '../../assets/img/hamburger.png';
 
@@ -51,7 +53,7 @@ function Header() {
                     <div className="col-12 col-md-6 text-left">
                         {/* Contenitore del testo animato */}
                         <motion.div className="text d-flex flex-column justify-content-center" variants={text} initial="initial" whileInView="animate">
-                            <h1>PEPPERONE</h1>
+                            <h1>{info.name}</h1>
                             <h2>{t("hero.subtitle")}</h2>
                             {/* Pulsanti animati che portano alle pagine di prenotazione e menu */}
                             <motion.div className="buttons pt-2 d-flex flex-wrap gap-3" variants={text}>

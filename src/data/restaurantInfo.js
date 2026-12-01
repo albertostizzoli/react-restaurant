@@ -2,11 +2,11 @@
 // Modifica qui indirizzo, città e orari: tutto il resto del sito si aggiorna di conseguenza.
 
 export const info = {
-    name: "Pepperone",
+    name: "La Brace",
     address: "Via Garofoli 13",
     city: "", // Es. "Verona": serve per posizionare bene la mappa
     phone: "555-123456",
-    email: "pepperone@example.com",
+    email: "info@labrace.example.com",
 };
 
 // Testo usato per cercare l'indirizzo sulla mappa

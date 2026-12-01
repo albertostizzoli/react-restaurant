@@ -161,8 +161,6 @@ function Reviews() {
                 </div>
             )}
 
-            {all.some(r => r.sample) && <p className="reviews-note text-center">{t("reviews.sampleNote")}</p>}
-
             {/* Modulo per lasciare una recensione */}
             <form className="review-form" onSubmit={submit} noValidate>
                 <h3>{t("reviews.formTitle")}</h3>
@@ -224,7 +222,6 @@ function Reviews() {
                 </div>
                 <button type="submit" className="review-submit">{t("reviews.submit")}</button>
                 {thanks && <p className="review-thanks" role="status">{t("reviews.thanks")}</p>}
-                <small className="review-local">{t("reviews.localNote")}</small>
             </form>
         </div>
     );

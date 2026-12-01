@@ -1,5 +1,5 @@
 .header{
-    min-height: calc(100vh - 100px);
+    min-height: calc(100vh - 80px);
     padding-top: 50px;
     display: flex;
     align-items: center;
@@ -19,6 +19,7 @@
 }
 
 .text h1{
+    text-transform: uppercase;
     font-size: clamp(40px, 9vw, 80px);
     color: var(--accent);
     letter-spacing: 6px;

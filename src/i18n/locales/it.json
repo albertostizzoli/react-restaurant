@@ -8,12 +8,12 @@
     "toggle": "Apri o chiudi il menu di navigazione"
   },
   "meta": {
-    "home": "Ristorante Pepperone",
-    "about": "Chi siamo | Pepperone",
-    "menu": "Menu | Pepperone",
-    "book": "Prenota un tavolo | Pepperone",
-    "contacts": "Contatti | Pepperone",
-    "notFound": "Pagina non trovata | Pepperone"
+    "home": "Ristorante {{name}}",
+    "about": "Chi siamo | {{name}}",
+    "menu": "Menu | {{name}}",
+    "book": "Prenota un tavolo | {{name}}",
+    "contacts": "Contatti | {{name}}",
+    "notFound": "Pagina non trovata | {{name}}"
   },
   "hero": {
     "subtitle": "Ristorante & Pizzeria & Cafè",
@@ -23,7 +23,7 @@
   },
   "about": {
     "title": "CHI SIAMO",
-    "text": "Benvenuti al Pepperone, un luogo dove tradizione e gusto si incontrano. Offriamo una vasta selezione di pizze cotte nel forno a legna, utilizzando solo ingredienti freschi e di alta qualità. Il nostro menù comprende anche piatti unici di Hamburger, preparati con cura e passione. L'ambiente accogliente e spazioso è perfetto per cene in famiglia, incontri tra amici e occasioni speciali. Venite a trovarci per vivere un'esperienza culinaria indimenticabile, all'insegna del buon cibo e della convivialità.",
+    "text": "Benvenuti da {{name}}, un luogo dove tradizione e gusto si incontrano. Offriamo una vasta selezione di pizze cotte nel forno a legna, utilizzando solo ingredienti freschi e di alta qualità. Il nostro menù comprende anche piatti unici di Hamburger, preparati con cura e passione. L'ambiente accogliente e spazioso è perfetto per cene in famiglia, incontri tra amici e occasioni speciali. Venite a trovarci per vivere un'esperienza culinaria indimenticabile, all'insegna del buon cibo e della convivialità.",
     "alt": {
       "restaurant": "Ristorante",
       "meat": "Carne",
@@ -42,7 +42,8 @@
     "results_other": "{{count}} piatti trovati",
     "details": "Dettagli: {{name}}",
     "add": "Aggiungi {{name}} al carrello",
-    "addTitle": "Aggiungi al carrello"
+    "addTitle": "Aggiungi al carrello",
+    "dietNote": "I filtri vegano, senza glutine e senza lattosio si basano sugli allergeni dichiarati e sono indicativi: per allergie chiedi al nostro personale."
   },
   "categories": {
     "Primi": "Primi",
@@ -50,11 +51,15 @@
     "Hamburger": "Hamburger",
     "Pizze": "Pizze",
     "Desserts": "Dessert",
+    "Caffe": "Caffè",
     "Bevande": "Bevande"
   },
   "tags": {
     "Vegetariano": "Vegetariano",
-    "Piccante": "Piccante"
+    "Piccante": "Piccante",
+    "Vegano": "Vegano",
+    "Senza glutine": "Senza glutine",
+    "Senza lattosio": "Senza lattosio"
   },
   "allergens": {
     "Glutine": "Glutine",
@@ -166,7 +171,6 @@
     "outOf": "{{value}} su 5 stelle",
     "based_one": "{{count}} recensione",
     "based_other": "{{count}} recensioni",
-    "sampleNote": "Le recensioni mostrate sono esempi a scopo dimostrativo.",
     "loadError": "Impossibile caricare le recensioni.",
     "showMore": "Mostra altre recensioni",
     "showLess": "Mostra meno",
@@ -180,7 +184,6 @@
     "commentPlaceholder": "Racconta la tua esperienza...",
     "submit": "Pubblica",
     "thanks": "Grazie per la tua recensione!",
-    "localNote": "Le recensioni inviate da qui restano salvate solo su questo dispositivo: il sito non ha ancora un server.",
     "errors": {
       "name": "Inserisci il tuo nome.",
       "rating": "Scegli un voto da 1 a 5 stelle.",

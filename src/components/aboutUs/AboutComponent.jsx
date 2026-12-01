@@ -4,6 +4,8 @@ import './about.css';
 import { motion } from "framer-motion";
 // Importo il hook per le traduzioni
 import { useLocale } from "../../hooks/useLocale";
+// Importo i dati del ristorante (il nome compare nel testo)
+import { info } from "../../data/restaurantInfo";
 // Importo le immagini per il componente
 import Restaurant from '../../assets/img/restaurant.jpg';
 import Meat from '../../assets/img/meat.jpg';
@@ -81,7 +83,7 @@ function About() {
                     <div className="col-12 col-md-6 about-text d-flex flex-column justify-content-center gap-2">
                         {/* Paragrafo */}
                         <motion.p variants={paragraph} initial="initial" whileInView="animate">
-                            {t("about.text")}
+                            {t("about.text", { name: info.name })}
                         </motion.p>
                     </div>
                 </div>

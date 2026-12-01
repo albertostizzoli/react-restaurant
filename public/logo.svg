@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="La Brace">
+  <defs>
+    <linearGradient id="outer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F48C06"/>
+      <stop offset="1" stop-color="#D00000"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFBA08"/>
+      <stop offset="1" stop-color="#FAA307"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#1A0F0A"/>
+  <path d="M256 44 C276 120 392 168 392 296 C392 384 332 452 256 452 C180 452 120 384 120 296 C120 236 150 196 178 162 C184 200 204 222 226 224 C208 160 228 96 256 44 Z" fill="url(#outer)"/>
+  <path d="M256 228 C268 268 322 292 322 350 C322 396 294 428 256 428 C218 428 190 396 190 350 C190 312 218 296 230 262 C240 278 252 270 256 228 Z" fill="url(#inner)"/>
+</svg>
