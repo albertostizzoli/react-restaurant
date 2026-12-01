@@ -9,6 +9,7 @@ import Header from './components/header/HeaderComponent'
 import About from './components/aboutUs/AboutComponent'
 import Menu from './components/menu/MenuComponent'
 import Footer from './components/footer/FooterComponent'
+import Reservation from './components/reservation/ReservationComponent'
 import Cart from './components/cart/CartComponent'
 // Importo il provider che rende il carrello disponibile a tutti i componenti
 import CartProvider from './context/CartProvider'
@@ -29,6 +30,9 @@ function App() {
         </section>
         <section id="Menu">
           <Menu></Menu>
+        </section>
+        <section id="Prenota">
+          <Reservation></Reservation>
         </section>
       </main>
       <footer id="Contatti">

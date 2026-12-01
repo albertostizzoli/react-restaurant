@@ -49,7 +49,7 @@ function Header() {
                             <h2>Ristorante & Pizzeria & Cafè</h2>
                             {/* Bottone animato */}
                             <motion.div className="buttons pt-2" variants={text}>
-                                <motion.button variants={text} whileHover={{ scale: 1.2 }}>Prenota un tavolo</motion.button>
+                                <motion.button variants={text} whileHover={{ scale: 1.2 }} onClick={() => document.getElementById("Prenota")?.scrollIntoView({ behavior: "smooth" })}>Prenota un tavolo</motion.button>
                             </motion.div>
                         </motion.div>
                     </div>

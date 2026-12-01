@@ -30,7 +30,7 @@ function Links() {
     };
 
     // Definisco un array di elementi di navigazione
-    const items = ['Home', 'Noi', 'Menu', 'Contatti'];
+    const items = ['Home', 'Noi', 'Menu', 'Prenota', 'Contatti'];
 
     return (
         // Contenitore principale dei collegamenti con animazione condizionale basata sullo stato 'open' della sidebar
