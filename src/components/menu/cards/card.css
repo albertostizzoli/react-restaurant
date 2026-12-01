@@ -48,18 +48,21 @@
     box-shadow: 0 12px 32px var(--shadow);
 }
 
+/* Riquadro immagine con proporzioni fisse: l'altezza non dipende più dalla foto */
 .pic {
     flex: 0 0 40%;
     max-width: 200px;
     min-height: 120px;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
 }
 
 /* Lo stile è limitato alle immagini del menu, non a tutte le immagini del sito */
 .pic img {
+    display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: cover; /* riempie il riquadro ritagliando, senza deformare */
 }
 
 .food-info {
