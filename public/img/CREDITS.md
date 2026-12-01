@@ -11,3 +11,16 @@ Le immagini delle voci seguenti provengono da Wikimedia Commons. Autore e licenz
 - 45-bufalina.jpg: https://commons.wikimedia.org/wiki/File:Pizzeria_Sei_margherita_pizza.jpg
 
 Le altre immagini erano gia presenti nel menu (scaricate dagli URL originali). 63-sant-anna.jpg e un logo trovato online: verifica i diritti d'uso prima di pubblicare il sito.
+
+## Galleria (public/img/gallery)
+
+Foto da Wikimedia Commons (autore e licenza nella pagina di ciascun file):
+
+- interior-checkered.jpg: https://commons.wikimedia.org/wiki/File:Douglas_-_Italian_restaurant_interior_in_the_Sea_Terminal_-_geograph.org.uk_-_1665164.jpg
+- wood-oven-pizza.jpg: https://commons.wikimedia.org/wiki/File:Wood_Oven_Pizza.jpg
+- lasagna.jpg: https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg
+- burger-fries.jpg: https://commons.wikimedia.org/wiki/File:Homemade_hamburger_with_french_fries_in_Argentina.jpg
+- bruschetta.jpg: https://commons.wikimedia.org/wiki/File:Bruschetta_at_The_Bar_at_MacArthur_Place_-_Sarah_Stierch.jpg
+- tiramisu.jpg: https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg
+- coffee.jpg: https://commons.wikimedia.org/wiki/File:Espresso_Coffee_01.jpg
+- interior-tables.jpg: https://commons.wikimedia.org/wiki/File:Capri_Italian_Restaurant_-_June_2022_-_Sarah_Stierch_02.jpg

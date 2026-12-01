@@ -159,5 +159,50 @@
     "title": "Page not found",
     "text": "The page you are looking for does not exist or has been moved.",
     "back": "Back to home"
+  },
+  "reviews": {
+    "title": "WHAT PEOPLE SAY",
+    "average": "{{value}} out of 5",
+    "outOf": "{{value}} out of 5 stars",
+    "based_one": "{{count}} review",
+    "based_other": "{{count}} reviews",
+    "sampleNote": "The reviews shown are examples for demonstration purposes.",
+    "loadError": "Unable to load the reviews.",
+    "showMore": "Show more reviews",
+    "showLess": "Show less",
+    "yours": "Yours",
+    "formTitle": "Leave a review",
+    "name": "Name",
+    "rating": "Your rating",
+    "star_one": "{{count}} star",
+    "star_other": "{{count}} stars",
+    "comment": "Your review",
+    "commentPlaceholder": "Tell us about your experience...",
+    "submit": "Post",
+    "thanks": "Thank you for your review!",
+    "localNote": "Reviews sent from here are saved only on this device: the site does not have a server yet.",
+    "errors": {
+      "name": "Please enter your name.",
+      "rating": "Please choose a rating from 1 to 5 stars.",
+      "comment": "Please write at least {{min}} characters."
+    }
+  },
+  "gallery": {
+    "title": "GALLERY",
+    "open": "Open photo: {{label}}",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "counter": "{{current}} / {{total}}",
+    "alt": {
+      "interiorCheckered": "Dining room with checkered tablecloths",
+      "woodOvenPizza": "Pizza baking in the wood-fired oven",
+      "lasagna": "Portion of lasagna",
+      "burgerFries": "Burger with fries",
+      "bruschetta": "Tomato bruschetta",
+      "tiramisu": "Tiramisu",
+      "coffee": "Cup of coffee",
+      "interiorTables": "Dining room with set tables"
+    }
   }
 }

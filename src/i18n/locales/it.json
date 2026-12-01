@@ -159,5 +159,50 @@
     "title": "Pagina non trovata",
     "text": "La pagina che cerchi non esiste o è stata spostata.",
     "back": "Torna alla home"
+  },
+  "reviews": {
+    "title": "COSA DICONO DI NOI",
+    "average": "{{value}} su 5",
+    "outOf": "{{value}} su 5 stelle",
+    "based_one": "{{count}} recensione",
+    "based_other": "{{count}} recensioni",
+    "sampleNote": "Le recensioni mostrate sono esempi a scopo dimostrativo.",
+    "loadError": "Impossibile caricare le recensioni.",
+    "showMore": "Mostra altre recensioni",
+    "showLess": "Mostra meno",
+    "yours": "La tua",
+    "formTitle": "Lascia una recensione",
+    "name": "Nome",
+    "rating": "Il tuo voto",
+    "star_one": "{{count}} stella",
+    "star_other": "{{count}} stelle",
+    "comment": "La tua recensione",
+    "commentPlaceholder": "Racconta la tua esperienza...",
+    "submit": "Pubblica",
+    "thanks": "Grazie per la tua recensione!",
+    "localNote": "Le recensioni inviate da qui restano salvate solo su questo dispositivo: il sito non ha ancora un server.",
+    "errors": {
+      "name": "Inserisci il tuo nome.",
+      "rating": "Scegli un voto da 1 a 5 stelle.",
+      "comment": "Scrivi almeno {{min}} caratteri."
+    }
+  },
+  "gallery": {
+    "title": "GALLERIA",
+    "open": "Apri la foto: {{label}}",
+    "close": "Chiudi",
+    "prev": "Foto precedente",
+    "next": "Foto successiva",
+    "counter": "{{current}} / {{total}}",
+    "alt": {
+      "interiorCheckered": "Sala con tovaglie a quadri",
+      "woodOvenPizza": "Pizza che cuoce nel forno a legna",
+      "lasagna": "Porzione di lasagne",
+      "burgerFries": "Hamburger con patatine",
+      "bruschetta": "Bruschette al pomodoro",
+      "tiramisu": "Tiramisù",
+      "coffee": "Tazzina di caffè",
+      "interiorTables": "Sala con i tavoli apparecchiati"
+    }
   }
 }

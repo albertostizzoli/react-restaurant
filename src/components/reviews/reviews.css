@@ -1,0 +1,223 @@
+.reviews{
+    padding: 40px 0 20px;
+}
+
+.reviews h2{
+    color: var(--accent);
+    font-size: clamp(36px, 8vw, 60px);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Stelle */
+.stars i{
+    color: var(--accent);
+    margin-right: 2px;
+}
+
+/* Riepilogo con media e numero di recensioni */
+.reviews-summary{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    color: var(--text-soft);
+}
+
+.reviews-average{
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Card di una recensione */
+.review-card{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px var(--shadow);
+}
+
+.review-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.review-head .chip{
+    padding: 2px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.review-name{
+    margin: 0;
+    font-weight: 600;
+}
+
+.review-date{
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-soft);
+    text-transform: capitalize;
+}
+
+.review-text{
+    margin: 0;
+    color: var(--text-soft);
+    overflow-wrap: anywhere;
+}
+
+.reviews-more{
+    height: 44px;
+    padding: 0 24px;
+    border-radius: 22px;
+    border: 2px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.reviews-note{
+    margin-top: 18px;
+    font-size: 14px;
+    color: var(--text-soft);
+}
+
+/* Modulo per lasciare una recensione */
+.review-form{
+    max-width: 720px;
+    margin: 40px auto 0;
+    padding: 24px;
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px var(--shadow);
+}
+
+.review-form h3{
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.review-form label,
+.review-form legend{
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: var(--text-soft);
+    float: none;
+    width: auto;
+}
+
+.review-form input[type="text"],
+.review-form textarea{
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 2px solid var(--border-soft);
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+}
+
+.review-form textarea{
+    resize: none;
+}
+
+.review-form input[type="text"]:focus,
+.review-form textarea:focus{
+    border-color: var(--accent);
+    outline: none;
+}
+
+.review-form [aria-invalid="true"]{
+    border-color: var(--dark-red);
+}
+
+.review-form .field-error{
+    display: block;
+    margin-top: 4px;
+    color: #ff6b6b;
+}
+
+:root[data-theme="light"] .review-form .field-error{
+    color: var(--dark-red);
+}
+
+/* Voto con stelle cliccabili */
+.rating-input{
+    display: flex;
+    gap: 4px;
+}
+
+.rating-input label{
+    margin: 0;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.rating-input label i{
+    font-size: 28px;
+    color: var(--text-soft);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.rating-input label.on i,
+.rating-input label:hover i{
+    color: var(--accent);
+}
+
+.rating-input label:hover i{
+    transform: scale(1.15);
+}
+
+/* Anello di focus quando si naviga con la tastiera */
+.rating-input input:focus-visible + label{
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+.review-submit{
+    display: block;
+    width: 100%;
+    height: 48px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 24px;
+    background-color: var(--accent);
+    color: var(--bg);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.review-thanks{
+    margin: 14px 0 0;
+    text-align: center;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.review-local{
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    color: var(--text-soft);
+}

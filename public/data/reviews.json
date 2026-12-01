@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Marco R.",
+    "rating": 5,
+    "date": "2026-10-12",
+    "sample": true,
+    "text": {
+      "it": "Pizza davvero ottima, impasto leggero e ben cotto. Servizio veloce e personale gentile. Torneremo sicuramente!",
+      "en": "Really great pizza, light and well-baked dough. Quick service and friendly staff. We will definitely be back!"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Giulia B.",
+    "rating": 5,
+    "date": "2026-09-28",
+    "sample": true,
+    "text": {
+      "it": "Il tiramisù è il migliore che abbia mai assaggiato. Ambiente accogliente, perfetto per una cena in famiglia.",
+      "en": "The tiramisu is the best I have ever tasted. Warm atmosphere, perfect for a family dinner."
+    }
+  },
+  {
+    "id": 3,
+    "name": "Luca M.",
+    "rating": 4,
+    "date": "2026-09-15",
+    "sample": true,
+    "text": {
+      "it": "Hamburger gustosi e porzioni abbondanti. Un po' di attesa il sabato sera, ma ne è valsa la pena.",
+      "en": "Tasty burgers and generous portions. A bit of a wait on Saturday night, but it was worth it."
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sara T.",
+    "rating": 5,
+    "date": "2026-08-30",
+    "sample": true,
+    "text": {
+      "it": "Abbiamo prenotato online ed è stato tutto semplicissimo. Ottimi i primi, soprattutto le tagliatelle al ragù.",
+      "en": "We booked online and everything was very easy. The pasta dishes were excellent, especially the tagliatelle al ragù."
+    }
+  },
+  {
+    "id": 5,
+    "name": "Andrea P.",
+    "rating": 4,
+    "date": "2026-08-11",
+    "sample": true,
+    "text": {
+      "it": "Buon rapporto qualità-prezzo e ampia scelta, anche per chi non mangia carne. Consigliato il menu vegetariano.",
+      "en": "Good value for money and a wide choice, also for those who do not eat meat. I recommend the vegetarian options."
+    }
+  },
+  {
+    "id": 6,
+    "name": "Elena C.",
+    "rating": 3,
+    "date": "2026-07-19",
+    "sample": true,
+    "text": {
+      "it": "Cibo buono ma il locale era molto rumoroso. Il personale però è stato molto disponibile con i bambini.",
+      "en": "Good food but the place was very noisy. The staff were very helpful with the children, though."
+    }
+  }
+]
