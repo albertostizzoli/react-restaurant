@@ -98,3 +98,110 @@
     color: var(--bg);
     font-weight: 600;
 }
+
+.food{
+    cursor: pointer;
+}
+
+/* Icone vegetariano / piccante sulla card */
+.food-icons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    min-height: 18px;
+}
+
+.food-icons i{
+    color: var(--accent);
+    font-size: 14px;
+}
+
+/* BARRA DI RICERCA E FILTRI */
+
+.toolbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 0 20px 10px;
+}
+
+.search{
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+}
+
+.search > i{
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-soft);
+    pointer-events: none;
+}
+
+.search input{
+    width: 100%;
+    height: 44px;
+    padding: 0 44px 0 44px;
+    border-radius: 22px;
+    border: 2px solid var(--border-soft);
+    background-color: var(--surface);
+    color: var(--text);
+    font-size: 16px;
+}
+
+.search input::placeholder{
+    color: var(--text-soft);
+}
+
+.search input:focus{
+    border-color: var(--accent);
+    outline: none;
+}
+
+.search-clear{
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.tag-filters{
+    display: flex;
+    gap: 10px;
+}
+
+.tag-filter{
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    border: 2px solid var(--border-soft);
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.tag-filter i{
+    color: inherit;
+}
+
+.tag-filter.active{
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg);
+}
+
+.results{
+    color: var(--text-soft);
+    margin-top: 14px;
+}

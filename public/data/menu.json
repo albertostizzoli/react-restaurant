@@ -3,504 +3,1374 @@
         "id": 1,
         "name": "Spaghetti alla Carbonara",
         "image": "/img/menu/01-spaghetti-alla-carbonara.jpg",
-        "price": 12.50,
-        "category": "Primi"
+        "price": 12.5,
+        "category": "Primi",
+        "ingredients": [
+            "Spaghetti",
+            "Guanciale",
+            "Uova",
+            "Pecorino romano",
+            "Pepe nero"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 2,
         "name": "Lasagne alla Bolognese",
         "image": "/img/menu/02-lasagne-alla-bolognese.jpg",
-        "price": 14.00,
-        "category": "Primi"
+        "price": 14.0,
+        "category": "Primi",
+        "ingredients": [
+            "Pasta all'uovo",
+            "Ragù di manzo",
+            "Besciamella",
+            "Parmigiano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 3,
         "name": "Penne all'Arrabbiata",
         "image": "/img/menu/03-penne-all-arrabbiata.jpg",
-        "price": 11.00,
-        "category": "Primi"
+        "price": 11.0,
+        "category": "Primi",
+        "ingredients": [
+            "Penne",
+            "Pomodoro",
+            "Aglio",
+            "Peperoncino",
+            "Prezzemolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": [
+            "Vegetariano",
+            "Piccante"
+        ]
     },
     {
         "id": 4,
         "name": "Gnocchi al Pesto",
         "image": "/img/menu/04-gnocchi-al-pesto.jpg",
-        "price": 12.00,
-        "category": "Primi"
+        "price": 12.0,
+        "category": "Primi",
+        "ingredients": [
+            "Gnocchi di patate",
+            "Basilico",
+            "Pinoli",
+            "Parmigiano",
+            "Olio extravergine"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Frutta a guscio"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 5,
         "name": "Ravioli di Ricotta e Spinaci",
         "image": "/img/menu/05-ravioli-di-ricotta-e-spinaci.jpg",
-        "price": 14.50,
-        "category": "Primi"
+        "price": 14.5,
+        "category": "Primi",
+        "ingredients": [
+            "Ravioli all'uovo",
+            "Ricotta",
+            "Spinaci",
+            "Burro",
+            "Salvia"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 6,
         "name": "Orecchiette con le Cime di Rapa",
         "image": "/img/menu/06-orecchiette-con-le-cime-di-rapa.jpg",
-        "price": 12.00,
-        "category": "Primi"
+        "price": 12.0,
+        "category": "Primi",
+        "ingredients": [
+            "Orecchiette",
+            "Cime di rapa",
+            "Acciughe",
+            "Aglio",
+            "Peperoncino"
+        ],
+        "allergens": [
+            "Glutine",
+            "Pesce"
+        ],
+        "tags": [
+            "Piccante"
+        ]
     },
     {
         "id": 7,
         "name": "Tagliatelle al Ragù",
         "image": "/img/menu/07-tagliatelle-al-ragu.jpg",
-        "price": 13.50,
-        "category": "Primi"
+        "price": 13.5,
+        "category": "Primi",
+        "ingredients": [
+            "Tagliatelle all'uovo",
+            "Ragù di carne",
+            "Sedano",
+            "Carota",
+            "Parmigiano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 8,
         "name": "Fettuccine Alfredo",
         "image": "/img/menu/08-fettuccine-alfredo.jpg",
-        "price": 13.00,
-        "category": "Primi"
+        "price": 13.0,
+        "category": "Primi",
+        "ingredients": [
+            "Fettuccine all'uovo",
+            "Burro",
+            "Parmigiano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 9,
         "name": "Tortellini in Brodo",
         "image": "/img/menu/09-tortellini-in-brodo.jpg",
-        "price": 14.00,
-        "category": "Primi"
+        "price": 14.0,
+        "category": "Primi",
+        "ingredients": [
+            "Tortellini di carne",
+            "Brodo di carne",
+            "Parmigiano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 10,
         "name": "Linguine alle Vongole",
         "image": "/img/menu/10-linguine-alle-vongole.jpg",
-        "price": 15.00,
-        "category": "Primi"
+        "price": 15.0,
+        "category": "Primi",
+        "ingredients": [
+            "Linguine",
+            "Vongole",
+            "Aglio",
+            "Prezzemolo",
+            "Vino bianco"
+        ],
+        "allergens": [
+            "Glutine",
+            "Molluschi",
+            "Solfiti"
+        ],
+        "tags": []
     },
     {
         "id": 11,
         "name": "Risotto alla Milanese",
         "image": "/img/menu/11-risotto-alla-milanese.jpg",
-        "price": 16.00,
-        "category": "Primi"
+        "price": 16.0,
+        "category": "Primi",
+        "ingredients": [
+            "Riso Carnaroli",
+            "Zafferano",
+            "Burro",
+            "Parmigiano",
+            "Brodo"
+        ],
+        "allergens": [
+            "Latte",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 12,
         "name": "Pappardelle ai Funghi Porcini",
         "image": "/img/menu/12-pappardelle-ai-funghi-porcini.jpg",
-        "price": 15.50,
-        "category": "Primi"
+        "price": 15.5,
+        "category": "Primi",
+        "ingredients": [
+            "Pappardelle all'uovo",
+            "Funghi porcini",
+            "Aglio",
+            "Prezzemolo",
+            "Burro"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 13,
         "name": "Bistecca alla Fiorentina",
         "image": "/img/menu/13-bistecca-alla-fiorentina.jpg",
-        "price": 25.00,
-        "category": "Secondi"
+        "price": 25.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Costata di manzo",
+            "Sale grosso",
+            "Rosmarino",
+            "Olio extravergine"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 14,
         "name": "Pollo alla Cacciatora",
         "image": "/img/menu/14-pollo-alla-cacciatora.jpg",
-        "price": 18.00,
-        "category": "Secondi"
+        "price": 18.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Pollo",
+            "Pomodoro",
+            "Olive",
+            "Rosmarino",
+            "Vino rosso"
+        ],
+        "allergens": [
+            "Solfiti",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 15,
         "name": "Pesce Spada alla Griglia",
         "image": "/img/menu/15-pesce-spada-alla-griglia.jpg",
-        "price": 22.00,
-        "category": "Secondi"
+        "price": 22.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Pesce spada",
+            "Limone",
+            "Prezzemolo",
+            "Olio extravergine"
+        ],
+        "allergens": [
+            "Pesce"
+        ],
+        "tags": []
     },
     {
         "id": 16,
         "name": "Ossobuco alla Milanese",
         "image": "/img/menu/16-ossobuco-alla-milanese.jpg",
-        "price": 20.00,
-        "category": "Secondi"
+        "price": 20.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Ossobuco di vitello",
+            "Soffritto",
+            "Pomodoro",
+            "Vino bianco",
+            "Gremolada"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sedano",
+            "Solfiti"
+        ],
+        "tags": []
     },
     {
         "id": 17,
         "name": "Costolette di Agnello",
         "image": "/img/menu/17-costolette-di-agnello.jpg",
-        "price": 23.00,
-        "category": "Secondi"
+        "price": 23.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Costolette di agnello",
+            "Rosmarino",
+            "Aglio",
+            "Olio extravergine"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 18,
         "name": "Parmigiana di Melanzane",
         "image": "/img/menu/18-parmigiana-di-melanzane.jpg",
-        "price": 16.00,
-        "category": "Secondi"
+        "price": 16.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Melanzane",
+            "Pomodoro",
+            "Mozzarella",
+            "Parmigiano",
+            "Basilico"
+        ],
+        "allergens": [
+            "Latte",
+            "Glutine"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 19,
         "name": "Spezzatino di Manzo",
         "image": "/img/menu/19-spezzatino-di-manzo.jpg",
-        "price": 18.50,
-        "category": "Secondi"
+        "price": 18.5,
+        "category": "Secondi",
+        "ingredients": [
+            "Manzo",
+            "Patate",
+            "Carote",
+            "Sedano",
+            "Pomodoro",
+            "Vino rosso"
+        ],
+        "allergens": [
+            "Sedano",
+            "Solfiti"
+        ],
+        "tags": []
     },
     {
         "id": 20,
         "name": "Salmone al Forno",
         "image": "/img/menu/20-salmone-al-forno.jpg",
-        "price": 21.00,
-        "category": "Secondi"
+        "price": 21.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Salmone",
+            "Limone",
+            "Erbe aromatiche",
+            "Olio extravergine"
+        ],
+        "allergens": [
+            "Pesce"
+        ],
+        "tags": []
     },
     {
         "id": 21,
         "name": "Scaloppine al Limone",
         "image": "/img/menu/21-scaloppine-al-limone.jpg",
-        "price": 19.00,
-        "category": "Secondi"
+        "price": 19.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Fettine di vitello",
+            "Limone",
+            "Burro",
+            "Farina"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 22,
         "name": "Fegato alla Veneziana",
         "image": "/img/menu/22-fegato-alla-veneziana.jpg",
-        "price": 17.50,
-        "category": "Secondi"
+        "price": 17.5,
+        "category": "Secondi",
+        "ingredients": [
+            "Fegato di vitello",
+            "Cipolle",
+            "Burro",
+            "Prezzemolo"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 23,
         "name": "Branzino al Cartoccio",
         "image": "/img/menu/23-branzino-al-cartoccio.jpg",
-        "price": 24.00,
-        "category": "Secondi"
+        "price": 24.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Branzino",
+            "Pomodorini",
+            "Olive",
+            "Capperi",
+            "Vino bianco"
+        ],
+        "allergens": [
+            "Pesce",
+            "Solfiti"
+        ],
+        "tags": []
     },
     {
         "id": 24,
         "name": "Coniglio alla Ligure",
         "image": "/img/menu/24-coniglio-alla-ligure.jpg",
-        "price": 22.50,
-        "category": "Secondi"
+        "price": 22.5,
+        "category": "Secondi",
+        "ingredients": [
+            "Coniglio",
+            "Olive taggiasche",
+            "Pinoli",
+            "Rosmarino",
+            "Vino bianco"
+        ],
+        "allergens": [
+            "Frutta a guscio",
+            "Solfiti"
+        ],
+        "tags": []
     },
     {
         "id": 25,
         "name": "Classic Beef Burger",
         "image": "/img/menu/25-classic-beef-burger.jpg",
-        "price": 10.00,
-        "category": "Hamburger"
+        "price": 10.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Pane",
+            "Lattuga",
+            "Pomodoro",
+            "Cipolla",
+            "Salsa"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Uova",
+            "Senape"
+        ],
+        "tags": []
     },
     {
         "id": 26,
         "name": "Cheeseburger",
         "image": "/img/menu/26-cheeseburger.jpg",
-        "price": 11.00,
-        "category": "Hamburger"
+        "price": 11.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Cheddar",
+            "Pane",
+            "Lattuga",
+            "Pomodoro",
+            "Salsa"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Uova",
+            "Senape"
+        ],
+        "tags": []
     },
     {
         "id": 27,
         "name": "Bacon Burger",
         "image": "/img/menu/27-bacon-burger.jpg",
-        "price": 12.50,
-        "category": "Hamburger"
+        "price": 12.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Bacon",
+            "Cheddar",
+            "Pane",
+            "Salsa BBQ"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Uova",
+            "Senape"
+        ],
+        "tags": []
     },
     {
         "id": 28,
         "name": "Veggie Burger",
         "image": "/img/menu/28-veggie-burger.jpg",
-        "price": 9.50,
-        "category": "Hamburger"
+        "price": 9.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Burger di verdure e legumi",
+            "Pane",
+            "Lattuga",
+            "Pomodoro",
+            "Salsa"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Soia"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 29,
         "name": "Chicken Burger",
         "image": "/img/menu/29-chicken-burger.jpg",
-        "price": 10.50,
-        "category": "Hamburger"
+        "price": 10.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Pollo impanato",
+            "Pane",
+            "Lattuga",
+            "Pomodoro",
+            "Maionese"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Uova"
+        ],
+        "tags": []
     },
     {
         "id": 30,
         "name": "BBQ Burger",
         "image": "/img/menu/30-bbq-burger.jpg",
-        "price": 12.00,
-        "category": "Hamburger"
+        "price": 12.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Salsa BBQ",
+            "Cipolla croccante",
+            "Cheddar",
+            "Pane"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Senape",
+            "Sedano"
+        ],
+        "tags": []
     },
     {
         "id": 31,
         "name": "Mushroom Swiss Burger",
         "image": "/img/menu/31-mushroom-swiss-burger.jpg",
-        "price": 11.50,
-        "category": "Hamburger"
+        "price": 11.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Funghi",
+            "Emmental",
+            "Pane",
+            "Salsa"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Uova"
+        ],
+        "tags": []
     },
     {
         "id": 32,
         "name": "Spicy Jalapeno Burger",
         "image": "/img/menu/32-spicy-jalapeno-burger.jpg",
-        "price": 11.00,
-        "category": "Hamburger"
+        "price": 11.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Jalapeño",
+            "Formaggio piccante",
+            "Pane",
+            "Salsa piccante"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Senape"
+        ],
+        "tags": [
+            "Piccante"
+        ]
     },
     {
         "id": 33,
         "name": "Blue Cheese Burger",
         "image": "/img/menu/33-blue-cheese-burger.jpg",
-        "price": 12.00,
-        "category": "Hamburger"
+        "price": 12.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Gorgonzola",
+            "Cipolla",
+            "Lattuga",
+            "Pane"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 34,
         "name": "Avocado Burger",
         "image": "/img/menu/34-avocado-burger.jpg",
-        "price": 11.50,
-        "category": "Hamburger"
+        "price": 11.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo",
+            "Avocado",
+            "Pomodoro",
+            "Lattuga",
+            "Pane"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Uova"
+        ],
+        "tags": []
     },
     {
         "id": 35,
         "name": "Buffalo Chicken Burger",
         "image": "/img/menu/35-buffalo-chicken-burger.jpg",
-        "price": 11.00,
-        "category": "Hamburger"
+        "price": 11.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Pollo",
+            "Salsa buffalo",
+            "Sedano",
+            "Salsa al formaggio blu",
+            "Pane"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Sedano",
+            "Uova"
+        ],
+        "tags": [
+            "Piccante"
+        ]
     },
     {
         "id": 36,
         "name": "Portobello Mushroom Burger",
         "image": "/img/menu/36-portobello-mushroom-burger.jpg",
-        "price": 10.00,
-        "category": "Hamburger"
+        "price": 10.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Funghi portobello",
+            "Formaggio",
+            "Rucola",
+            "Pomodoro",
+            "Pane"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 37,
         "name": "Margherita",
         "image": "/img/menu/37-margherita.jpg",
-        "price": 8.00,
-        "category": "Pizze"
+        "price": 8.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Basilico",
+            "Olio extravergine"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 38,
         "name": "Diavola",
         "image": "/img/menu/38-diavola.jpg",
-        "price": 9.00,
-        "category": "Pizze"
+        "price": 9.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Salame piccante"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Piccante"
+        ]
     },
     {
         "id": 39,
         "name": "Quattro Stagioni",
         "image": "/img/menu/39-quattro-stagioni.jpg",
-        "price": 10.00,
-        "category": "Pizze"
+        "price": 10.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Prosciutto cotto",
+            "Funghi",
+            "Carciofi",
+            "Olive"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 40,
         "name": "Capricciosa",
         "image": "/img/menu/40-capricciosa.jpg",
-        "price": 10.50,
-        "category": "Pizze"
+        "price": 10.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Prosciutto cotto",
+            "Funghi",
+            "Carciofi",
+            "Olive"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 41,
         "name": "Quattro Formaggi",
         "image": "/img/menu/41-quattro-formaggi.jpg",
-        "price": 9.50,
-        "category": "Pizze"
+        "price": 9.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Mozzarella",
+            "Gorgonzola",
+            "Fontina",
+            "Parmigiano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 42,
         "name": "Ortolana",
         "image": "/img/menu/42-ortolana.jpg",
-        "price": 9.00,
-        "category": "Pizze"
+        "price": 9.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Zucchine",
+            "Melanzane",
+            "Peperoni"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 43,
         "name": "Tonno e Cipolle",
         "image": "/img/menu/43-tonno-e-cipolle.jpg",
-        "price": 9.50,
-        "category": "Pizze"
+        "price": 9.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Tonno",
+            "Cipolla"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Pesce"
+        ],
+        "tags": []
     },
     {
         "id": 44,
         "name": "Boscaiola",
         "image": "/img/menu/44-boscaiola.jpg",
-        "price": 10.00,
-        "category": "Pizze"
+        "price": 10.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Mozzarella",
+            "Funghi porcini",
+            "Salsiccia",
+            "Prezzemolo"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 45,
         "name": "Bufalina",
         "image": "/img/menu/45-bufalina.jpg",
-        "price": 10.50,
-        "category": "Pizze"
+        "price": 10.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella di bufala",
+            "Basilico"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 46,
         "name": "Napoli",
         "image": "/img/menu/46-napoli.jpg",
-        "price": 9.00,
-        "category": "Pizze"
+        "price": 9.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Acciughe",
+            "Capperi",
+            "Origano"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Pesce"
+        ],
+        "tags": []
     },
     {
         "id": 47,
         "name": "Prosciutto e Funghi",
         "image": "/img/menu/47-prosciutto-e-funghi.jpg",
-        "price": 10.00,
-        "category": "Pizze"
+        "price": 10.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Prosciutto cotto",
+            "Funghi"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 48,
         "name": "Salsiccia e Friarielli",
         "image": "/img/menu/48-salsiccia-e-friarielli.jpg",
-        "price": 10.50,
-        "category": "Pizze"
+        "price": 10.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Mozzarella",
+            "Salsiccia",
+            "Friarielli"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 49,
         "name": "Tiramisù",
         "image": "/img/menu/49-tiramisu.jpg",
-        "price": 6.00,
-        "category": "Desserts"
+        "price": 6.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Mascarpone",
+            "Savoiardi",
+            "Caffè",
+            "Uova",
+            "Cacao"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 50,
         "name": "Cheesecake",
         "image": "/img/menu/50-cheesecake.jpg",
-        "price": 7.00,
-        "category": "Desserts"
+        "price": 7.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Formaggio fresco",
+            "Biscotto",
+            "Burro",
+            "Frutti di bosco"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 51,
         "name": "Cannoli Siciliani",
         "image": "/img/menu/51-cannoli-siciliani.jpg",
-        "price": 6.50,
-        "category": "Desserts"
+        "price": 6.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Cialda di pasta",
+            "Ricotta",
+            "Canditi",
+            "Pistacchi"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova",
+            "Frutta a guscio"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 52,
         "name": "Zuppa Inglese",
         "image": "/img/menu/52-zuppa-inglese.jpg",
-        "price": 5.50,
-        "category": "Desserts"
+        "price": 5.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Pan di spagna",
+            "Crema",
+            "Cioccolato",
+            "Alchermes"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 53,
         "name": "Millefoglie",
         "image": "/img/menu/53-millefoglie.jpg",
-        "price": 6.00,
-        "category": "Desserts"
+        "price": 6.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Pasta sfoglia",
+            "Crema pasticcera",
+            "Zucchero a velo"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 54,
         "name": "Panna Cotta",
         "image": "/img/menu/54-panna-cotta.jpg",
-        "price": 5.00,
-        "category": "Desserts"
+        "price": 5.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Panna",
+            "Zucchero",
+            "Vaniglia",
+            "Frutti rossi"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": []
     },
     {
         "id": 55,
         "name": "Profiteroles",
         "image": "/img/menu/55-profiteroles.jpg",
-        "price": 6.50,
-        "category": "Desserts"
+        "price": 6.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Bignè",
+            "Panna",
+            "Cioccolato fondente"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 56,
         "name": "Torta della Nonna",
         "image": "/img/menu/56-torta-della-nonna.jpg",
-        "price": 5.50,
-        "category": "Desserts"
+        "price": 5.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Pasta frolla",
+            "Crema",
+            "Pinoli",
+            "Zucchero a velo"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova",
+            "Frutta a guscio"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 57,
         "name": "Crema Catalana",
         "image": "/img/menu/57-crema-catalana.jpg",
-        "price": 6.00,
-        "category": "Desserts"
+        "price": 6.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Latte",
+            "Uova",
+            "Zucchero",
+            "Cannella"
+        ],
+        "allergens": [
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 58,
         "name": "Gelato Misto",
         "image": "/img/menu/58-gelato-misto.jpg",
-        "price": 4.50,
-        "category": "Desserts"
+        "price": 4.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Latte",
+            "Panna",
+            "Zucchero",
+            "Gusti assortiti"
+        ],
+        "allergens": [
+            "Latte",
+            "Frutta a guscio"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 59,
         "name": "Baba al Rum",
         "image": "/img/menu/59-baba-al-rum.jpg",
-        "price": 6.50,
-        "category": "Desserts"
+        "price": 6.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Babà",
+            "Rum",
+            "Crema",
+            "Panna"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 60,
         "name": "Torta Caprese",
         "image": "/img/menu/60-torta-caprese.jpg",
-        "price": 6.00,
-        "category": "Desserts"
+        "price": 6.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Cioccolato fondente",
+            "Mandorle",
+            "Burro",
+            "Uova",
+            "Zucchero"
+        ],
+        "allergens": [
+            "Latte",
+            "Uova",
+            "Frutta a guscio"
+        ],
+        "tags": [
+            "Vegetariano"
+        ]
     },
     {
         "id": 61,
         "name": "Levissima",
         "image": "/img/menu/61-levissima.jpg",
-        "price": 1.50,
-        "category": "Bevande"
+        "price": 1.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua minerale naturale"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 62,
         "name": "Acqua Panna",
         "image": "/img/menu/62-acqua-panna.jpg",
-        "price": 1.50,
-        "category": "Bevande"
+        "price": 1.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua minerale naturale"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 63,
         "name": "Sant'Anna",
         "image": "/img/menu/63-sant-anna.jpg",
-        "price": 1.50,
-        "category": "Bevande"
+        "price": 1.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua minerale naturale"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 64,
         "name": "San Pellegrino",
         "image": "/img/menu/64-san-pellegrino.jpg",
-        "price": 1.80,
-        "category": "Bevande"
+        "price": 1.8,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua minerale frizzante"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 65,
         "name": "Coca-Cola",
         "image": "/img/menu/65-coca-cola.jpg",
-        "price": 2.50,
-        "category": "Bevande"
+        "price": 2.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Zucchero",
+            "Anidride carbonica",
+            "Caffeina"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 66,
         "name": "Fanta",
         "image": "/img/menu/66-fanta.jpg",
-        "price": 2.50,
-        "category": "Bevande"
+        "price": 2.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Succo d'arancia",
+            "Zucchero",
+            "Anidride carbonica"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 67,
         "name": "Sprite",
         "image": "/img/menu/67-sprite.jpg",
-        "price": 2.50,
-        "category": "Bevande"
+        "price": 2.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Zucchero",
+            "Limone",
+            "Anidride carbonica"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 68,
         "name": "Pepsi",
         "image": "/img/menu/68-pepsi.jpg",
-        "price": 2.50,
-        "category": "Bevande"
+        "price": 2.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Zucchero",
+            "Anidride carbonica",
+            "Caffeina"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 69,
         "name": "Estathè",
         "image": "/img/menu/69-estathe.jpg",
-        "price": 1.80,
-        "category": "Bevande"
+        "price": 1.8,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Tè nero",
+            "Zucchero",
+            "Aroma"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 70,
         "name": "Chinotto",
         "image": "/img/menu/70-chinotto.jpg",
-        "price": 2.00,
-        "category": "Bevande"
+        "price": 2.0,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Chinotto",
+            "Zucchero",
+            "Anidride carbonica"
+        ],
+        "allergens": [],
+        "tags": []
     },
     {
         "id": 71,
         "name": "Birra Moretti",
         "image": "/img/menu/71-birra-moretti.jpg",
-        "price": 5.00,
-        "category": "Bevande"
+        "price": 5.0,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Malto d'orzo",
+            "Luppolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": []
     },
     {
         "id": 72,
         "name": "Heineken",
         "image": "/img/menu/72-heineken.jpg",
-        "price": 6.50,
-        "category": "Bevande"
+        "price": 6.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Malto d'orzo",
+            "Luppolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": []
     }
 ]

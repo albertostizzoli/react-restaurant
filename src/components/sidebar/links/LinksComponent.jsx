@@ -1,4 +1,5 @@
 import { motion } from "framer-motion"; // Importo il modulo motion da framer-motion per le animazioni
+import ThemeToggle from "../../theme/ThemeToggleComponent"; // Importo il pulsante per il cambio tema
 
 function Links() {
     // Definisco le varianti per l'animazione dei collegamenti (links)
@@ -45,6 +46,10 @@ function Links() {
                 <motion.a href="#" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-instagram"></i></motion.a>
                 <motion.a href="#" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-x-twitter"></i></motion.a>
                 <motion.a href="#" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-youtube"></i></motion.a>
+            </motion.div>
+            {/* Pulsante per passare dal tema scuro al tema chiaro, animato come gli altri elementi */}
+            <motion.div variants={itemLinks}>
+                <ThemeToggle></ThemeToggle>
             </motion.div>
         </motion.div>
     );

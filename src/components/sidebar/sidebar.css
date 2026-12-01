@@ -38,3 +38,16 @@
 .side-bar i{
     color: white;
 }
+
+/* Il pulsante del tema dentro la sidebar usa il bianco, perché lo sfondo è arancione in entrambi i temi */
+.links .theme-toggle{
+    border-color: white;
+}
+
+.links .theme-toggle i{
+    color: white;
+}
+
+.links .theme-toggle:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+}

@@ -1,0 +1,102 @@
+.modal-backdrop{
+    position: fixed;
+    inset: 0;
+    z-index: 1100; /* sopra la sidebar (1000) */
+    background-color: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-dish{
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.modal-img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.modal-close{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+.modal-close i{
+    color: white;
+}
+
+.modal-body{
+    padding: 20px 24px 24px;
+}
+
+.modal-category{
+    color: var(--accent);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.modal-body h3{
+    font-weight: 600;
+    margin: 4px 0 10px;
+}
+
+.modal-body h4{
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 500;
+    margin: 18px 0 6px;
+}
+
+.modal-price{
+    display: inline-block;
+}
+
+.modal-chips{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 8px 0 0;
+}
+
+.chip{
+    padding: 2px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: 14px;
+}
+
+.chip-allergen{
+    border-color: var(--border-soft);
+    color: var(--text);
+}
+
+.modal-note{
+    display: block;
+    margin-top: 18px;
+    color: var(--text-soft);
+}

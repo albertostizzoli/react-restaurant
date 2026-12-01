@@ -1,4 +1,5 @@
 import { motion } from "framer-motion"; // Importo il modulo motion da framer-motion per le animazioni
+import PropTypes from "prop-types"; // Importo PropTypes per validare le proprietà del componente
 
 function Button({ setOpen }) {
     return (
@@ -24,5 +25,9 @@ function Button({ setOpen }) {
         </button>
     );
 }
+
+Button.propTypes = {
+    setOpen: PropTypes.func.isRequired,
+};
 
 export default Button; // Esporto il componente Button da poter usare nel componente Sidebar
