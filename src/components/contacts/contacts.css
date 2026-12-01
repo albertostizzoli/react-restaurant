@@ -17,6 +17,7 @@
 
 .contacts ul{
     list-style: none;
+    padding: 0;
 }
 
 .contacts ul li{

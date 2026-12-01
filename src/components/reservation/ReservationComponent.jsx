@@ -143,7 +143,8 @@ function Reservation() {
                 </div>
             ) : (
                 <div className="row g-4 align-items-start">
-                    <form className="reservation-card col-12 col-lg-7" onSubmit={submit} noValidate>
+                    <div className="col-12 col-lg-7">
+                    <form className="reservation-card" onSubmit={submit} noValidate>
                         <div className="row g-3">
                             <div className="col-12 col-md-6">
                                 <label htmlFor="res-name">{t("reservation.name")}</label>
@@ -200,9 +201,11 @@ function Reservation() {
                             {t("reservation.submit")}
                         </motion.button>
                     </form>
+                    </div>
 
                     {/* Orari di apertura, presi dagli stessi dati usati per la validazione */}
-                    <aside className="reservation-card reservation-hours col-12 col-lg-5">
+                    <div className="col-12 col-lg-5">
+                    <aside className="reservation-card reservation-hours">
                         <h3>{t("reservation.hoursTitle")}</h3>
                         <ul>
                             {getHoursLines(locale, t("contacts.closed")).map(({ days, text }) => (
@@ -211,6 +214,7 @@ function Reservation() {
                         </ul>
                         <small>{t("reservation.lastSeating")}</small>
                     </aside>
+                    </div>
                 </div>
             )}
         </div>
