@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "menu": "Menu",
+    "book": "Prenota",
+    "contacts": "Contatti",
+    "toggle": "Apri o chiudi il menu di navigazione"
+  },
+  "meta": {
+    "home": "Ristorante Pepperone",
+    "about": "Chi siamo | Pepperone",
+    "menu": "Menu | Pepperone",
+    "book": "Prenota un tavolo | Pepperone",
+    "contacts": "Contatti | Pepperone",
+    "notFound": "Pagina non trovata | Pepperone"
+  },
+  "hero": {
+    "subtitle": "Ristorante & Pizzeria & Cafè",
+    "book": "Prenota un tavolo",
+    "menu": "Scopri il menu",
+    "imageAlt": "Hamburger"
+  },
+  "about": {
+    "title": "CHI SIAMO",
+    "text": "Benvenuti al Pepperone, un luogo dove tradizione e gusto si incontrano. Offriamo una vasta selezione di pizze cotte nel forno a legna, utilizzando solo ingredienti freschi e di alta qualità. Il nostro menù comprende anche piatti unici di Hamburger, preparati con cura e passione. L'ambiente accogliente e spazioso è perfetto per cene in famiglia, incontri tra amici e occasioni speciali. Venite a trovarci per vivere un'esperienza culinaria indimenticabile, all'insegna del buon cibo e della convivialità.",
+    "alt": {
+      "restaurant": "Ristorante",
+      "meat": "Carne",
+      "pizza": "Pizza",
+      "cake": "Torta"
+    }
+  },
+  "menu": {
+    "title": "IL NOSTRO MENU",
+    "searchPlaceholder": "Cerca un piatto o un ingrediente...",
+    "searchLabel": "Cerca nel menu",
+    "clearSearch": "Cancella la ricerca",
+    "loadError": "Impossibile caricare il menu. Riprova più tardi.",
+    "noResults": "Nessun piatto trovato.",
+    "results_one": "{{count}} piatto trovato",
+    "results_other": "{{count}} piatti trovati",
+    "details": "Dettagli: {{name}}",
+    "add": "Aggiungi {{name}} al carrello",
+    "addTitle": "Aggiungi al carrello"
+  },
+  "categories": {
+    "Primi": "Primi",
+    "Secondi": "Secondi",
+    "Hamburger": "Hamburger",
+    "Pizze": "Pizze",
+    "Desserts": "Dessert",
+    "Bevande": "Bevande"
+  },
+  "tags": {
+    "Vegetariano": "Vegetariano",
+    "Piccante": "Piccante"
+  },
+  "allergens": {
+    "Glutine": "Glutine",
+    "Uova": "Uova",
+    "Latte": "Latte",
+    "Pesce": "Pesce",
+    "Molluschi": "Molluschi",
+    "Sedano": "Sedano",
+    "Solfiti": "Solfiti",
+    "Sesamo": "Sesamo",
+    "Senape": "Senape",
+    "Soia": "Soia",
+    "Frutta a guscio": "Frutta a guscio"
+  },
+  "dish": {
+    "close": "Chiudi",
+    "ingredients": "Ingredienti",
+    "allergens": "Allergeni",
+    "noAllergens": "Nessun allergene dichiarato.",
+    "note": "Informazioni indicative: per allergie o intolleranze chiedi al nostro personale."
+  },
+  "cart": {
+    "open_one": "Apri il carrello, {{count}} articolo",
+    "open_other": "Apri il carrello, {{count}} articoli",
+    "title": "Il tuo ordine",
+    "confirmedTitle": "Ordine confermato",
+    "close": "Chiudi",
+    "thanks": "Grazie! Il tuo ordine è stato registrato.",
+    "total": "Totale",
+    "table": "Tavolo: {{table}}",
+    "demoNote": "Questo è un ordine dimostrativo: non viene inviato a nessun server.",
+    "empty": "Il carrello è vuoto.",
+    "emptyHint": "Aggiungi i piatti dal menu con il pulsante +",
+    "decrease": "Diminuisci {{name}}",
+    "increase": "Aumenta {{name}}",
+    "remove": "Rimuovi {{name}}",
+    "tableLabel": "Numero tavolo (facoltativo)",
+    "notesLabel": "Note (facoltative)",
+    "notesPlaceholder": "Es. senza cipolla",
+    "clear": "Svuota",
+    "confirm": "Conferma ordine"
+  },
+  "reservation": {
+    "title": "PRENOTA UN TAVOLO",
+    "name": "Nome",
+    "phone": "Telefono",
+    "date": "Data",
+    "time": "Orario",
+    "guests": "Persone",
+    "guestsHint": "Per più di {{max}} persone chiamaci.",
+    "notes": "Note (facoltative)",
+    "notesPlaceholder": "Es. seggiolone, allergie, compleanno",
+    "submit": "Prenota",
+    "newBooking": "Nuova prenotazione",
+    "timeChooseDate": "Scegli prima la data",
+    "timeClosed": "Giorno di chiusura",
+    "timeNone": "Nessun orario disponibile",
+    "timeChoose": "Scegli un orario",
+    "errors": {
+      "name": "Inserisci il tuo nome.",
+      "phone": "Inserisci un numero di telefono valido (8-13 cifre).",
+      "date": "Scegli una data.",
+      "dateRange": "Puoi prenotare da oggi fino a {{days}} giorni.",
+      "closed": "Il {{day}} siamo chiusi.",
+      "time": "Scegli un orario disponibile."
+    },
+    "confirmedTitle": "Prenotazione registrata",
+    "summary_one": "{{name}}, ti aspettiamo {{date}} alle {{time}} per {{count}} persona.",
+    "summary_other": "{{name}}, ti aspettiamo {{date}} alle {{time}} per {{count}} persone.",
+    "notesShown": "Note: {{notes}}",
+    "demoNote": "Questa è una prenotazione dimostrativa: non viene inviata a nessun server. Per prenotare davvero chiama il {{phone}}.",
+    "hoursTitle": "Orari di apertura",
+    "lastSeating": "L'ultimo tavolo si prenota un'ora prima della chiusura del servizio."
+  },
+  "contacts": {
+    "title": "CONTATTI",
+    "contactUs": "CONTATTACI",
+    "address": "Indirizzo",
+    "mail": "Mail",
+    "phone": "Telefono",
+    "hours": "ORARI",
+    "closed": "Chiuso",
+    "mapTitle": "Mappa: dove si trova {{name}}",
+    "openMaps": "Apri in Google Maps"
+  },
+  "footer": {
+    "links": "LINKS",
+    "follow": "SEGUICI SU",
+    "copyright": "Copyright © {{year}} {{name}}. Tutti i diritti riservati"
+  },
+  "theme": {
+    "toLight": "Passa al tema chiaro",
+    "toDark": "Passa al tema scuro",
+    "titleLight": "Tema chiaro",
+    "titleDark": "Tema scuro"
+  },
+  "lang": {
+    "switchTo": "Passa all'inglese",
+    "code": "EN"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "text": "La pagina che cerchi non esiste o è stata spostata.",
+    "back": "Torna alla home"
+  }
+}

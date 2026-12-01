@@ -6,8 +6,10 @@ import { useState, useEffect, useMemo, useCallback } from "react";
 import DishModal from "../modal/DishModalComponent";
 // Importo il carrello
 import { useCart } from "../../../context/cartContext";
-// Importo le funzioni di utilità per prezzo e ricerca
-import { formatPrice, normalize } from "../../../utils/menuUtils";
+// Importo la funzione di utilità per la ricerca
+import { normalize } from "../../../utils/menuUtils";
+// Importo il hook per le traduzioni
+import { useLocale } from "../../../hooks/useLocale";
 // Importo lo stile CSS per questo componente
 import './card.css';
 
@@ -48,6 +50,7 @@ const card = {
 };
 
 function Card() {
+    const { t, price } = useLocale();
     // Funzione per aggiungere un piatto al carrello
     const { add } = useCart();
     // Stato per tenere traccia della categoria selezionata (default: Primi)
@@ -84,7 +87,7 @@ function Card() {
         return data.filter(item => {
             if (q) {
                 const found = normalize(item.name).includes(q)
-                    || (item.ingredients ?? []).some(ing => normalize(ing).includes(q));
+                    || [...(item.ingredients ?? []), ...(item.ingredientsEn ?? [])].some(ing => normalize(ing).includes(q));
                 if (!found) return false;
             } else if (item.category !== selected) {
                 return false;
@@ -121,7 +124,7 @@ function Card() {
                         type="button"
                         className={`button-menu ${!searching && selected === category ? "active" : ""}`}
                     >
-                        {category}
+                        {t(`categories.${category}`)}
                     </motion.button>
                 ))}
             </motion.div>
@@ -134,11 +137,11 @@ function Card() {
                         type="search"
                         value={query}
                         onChange={(e) => setQuery(e.target.value)}
-                        placeholder="Cerca un piatto o un ingrediente..."
-                        aria-label="Cerca nel menu"
+                        placeholder={t("menu.searchPlaceholder")}
+                        aria-label={t("menu.searchLabel")}
                     />
                     {searching && (
-                        <button type="button" className="search-clear" onClick={() => setQuery("")} aria-label="Cancella la ricerca">
+                        <button type="button" className="search-clear" onClick={() => setQuery("")} aria-label={t("menu.clearSearch")}>
                             <i className="fa-solid fa-xmark"></i>
                         </button>
                     )}
@@ -152,19 +155,17 @@ function Card() {
                             aria-pressed={activeTags.includes(tag)}
                             onClick={() => toggleTag(tag)}
                         >
-                            <i className={tag === "Vegetariano" ? "fa-solid fa-leaf" : "fa-solid fa-pepper-hot"}></i> {tag}
+                            <i className={tag === "Vegetariano" ? "fa-solid fa-leaf" : "fa-solid fa-pepper-hot"}></i> {t(`tags.${tag}`)}
                         </button>
                     ))}
                 </div>
             </div>
 
             <div className="container">
-                {error && <p className="text-center pt-3">Impossibile caricare il menu. Riprova più tardi.</p>}
+                {error && <p className="text-center pt-3">{t("menu.loadError")}</p>}
                 {showCount && !error && (
                     <p className="results text-center" role="status">
-                        {visible.length === 0
-                            ? "Nessun piatto trovato."
-                            : `${visible.length} ${visible.length === 1 ? "piatto trovato" : "piatti trovati"}`}
+                        {visible.length === 0 ? t("menu.noResults") : t("menu.results", { count: visible.length })}
                     </p>
                 )}
                 <div className="row">
@@ -178,18 +179,18 @@ function Card() {
                                 className="food"
                             >
                                 {/* Zona cliccabile che apre il dettaglio del piatto */}
-                                <button type="button" className="food-main" onClick={() => setDish(item)} aria-label={`Dettagli: ${item.name}`}>
+                                <button type="button" className="food-main" onClick={() => setDish(item)} aria-label={t("menu.details", { name: item.name })}>
                                     <div className="pic">
                                         <img src={item.image} alt="" loading="lazy" />
                                     </div>
                                     <div className="food-info">
                                         <div className="food-inf">
                                             <h5 className="text-center">{item.name}</h5>
-                                            <p className="price">{formatPrice(item.price)} &euro;</p>
+                                            <p className="price">{price(item.price)} &euro;</p>
                                             {/* Piccole icone per i piatti vegetariani e piccanti */}
                                             <div className="food-icons">
-                                                {item.tags?.includes("Vegetariano") && <i className="fa-solid fa-leaf" title="Vegetariano"></i>}
-                                                {item.tags?.includes("Piccante") && <i className="fa-solid fa-pepper-hot" title="Piccante"></i>}
+                                                {item.tags?.includes("Vegetariano") && <i className="fa-solid fa-leaf" title={t("tags.Vegetariano")}></i>}
+                                                {item.tags?.includes("Piccante") && <i className="fa-solid fa-pepper-hot" title={t("tags.Piccante")}></i>}
                                             </div>
                                         </div>
                                     </div>
@@ -200,8 +201,8 @@ function Card() {
                                     className="add-btn"
                                     onClick={() => add(item)}
                                     whileTap={{ scale: 0.85 }}
-                                    aria-label={`Aggiungi ${item.name} al carrello`}
-                                    title="Aggiungi al carrello"
+                                    aria-label={t("menu.add", { name: item.name })}
+                                    title={t("menu.addTitle")}
                                 >
                                     <i className="fa-solid fa-plus"></i>
                                 </motion.button>

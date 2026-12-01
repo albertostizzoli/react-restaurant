@@ -35,7 +35,7 @@ function Sidebar() {
         <motion.div className="side-bar d-flex flex-column justify-content-center align-items-center" animate={open ? 'open' : 'closed'}>
             <motion.div className="back" variants={variants}>
                 {/* Componente Links, checontiene i link della sidebar */}
-                <Links></Links>
+                <Links onNavigate={() => setOpen(false)}></Links>
             </motion.div>
             {/* Componente Button, che  cambia lo stato 'open' quando viene cliccato */}
             <Button setOpen={setOpen}></Button>

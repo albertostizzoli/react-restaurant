@@ -12,9 +12,12 @@
   "dependencies": {
     "bootstrap": "^5.3.3",
     "framer-motion": "^11.3.6",
+    "i18next": "^27.2.10",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router-dom": "^6.30.6"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",

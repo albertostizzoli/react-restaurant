@@ -1,11 +1,15 @@
 // Importo il modulo motion da framer-motion per le animazioni
 import { motion } from "framer-motion";
+// Importo il hook per le traduzioni
+import { useLocale } from "../../hooks/useLocale";
 // Importo lo stile CSS per questo componente
 import './menu.css';
 // Importo il componente Card
 import Card from "./cards/CardComponent";
 
 function Menu() {
+    const { t } = useLocale();
+
     // Definisco le animazioni per il titolo
     const title = {
         initial: {
@@ -24,7 +28,7 @@ function Menu() {
     return (
         <div className="menu">
             {/* Titolo animato */}
-            <motion.h2 initial="initial" whileInView="animate" variants={title}>IL NOSTRO MENU</motion.h2>
+            <motion.h2 initial="initial" whileInView="animate" variants={title}>{t("menu.title")}</motion.h2>
             {/* Componente Card che mostrerà le voci del menu */}
             <Card></Card>
         </div>

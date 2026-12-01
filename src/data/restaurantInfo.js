@@ -30,7 +30,12 @@ const LAST_SEATING_BEFORE_CLOSE = 60; // Ultimo tavolo: minuti prima della chius
 const MIN_NOTICE = 60; // Preavviso minimo per prenotare per oggi, in minuti
 const STEP = 30; // Intervallo tra un orario e l'altro, in minuti
 
-const dayNames = ["Domenica", "Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato"];
+// Nome del giorno (0 = domenica ... 6 = sabato) nella lingua richiesta, con l'iniziale maiuscola.
+// Il 7 gennaio 2024 era una domenica: da lì si ricavano gli altri giorni.
+const weekdayName = (day, locale) => {
+    const name = new Date(2024, 0, 7 + day).toLocaleDateString(locale, { weekday: "long" });
+    return name.charAt(0).toUpperCase() + name.slice(1);
+};
 
 const toMinutes = (hhmm) => {
     const [h, m] = hhmm.split(":").map(Number);
@@ -56,8 +61,8 @@ export const dateString = (offsetDays = 0) => {
 // Il ristorante è chiuso in quella data?
 export const isClosed = (dateStr) => !schedule[parseDate(dateStr).getDay()];
 
-// Nome del giorno della settimana per una data
-export const dayName = (dateStr) => dayNames[parseDate(dateStr).getDay()];
+// Nome del giorno della settimana per una data, nella lingua richiesta
+export const dayName = (dateStr, locale) => weekdayName(parseDate(dateStr).getDay(), locale);
 
 // Orari prenotabili per una data (vuoto se chiuso)
 export const getTimeSlots = (dateStr) => {
@@ -77,11 +82,12 @@ export const getTimeSlots = (dateStr) => {
 
 // Righe degli orari da mostrare, raggruppando i giorni consecutivi con lo stesso orario
 // Es. [{ days: "Martedì - Venerdì", text: "12:00 - 15:00 · 19:00 - 23:00" }]
-export const getHoursLines = () => {
+// "locale" è la lingua dei nomi dei giorni (es. "it-IT"), "closedLabel" il testo per il giorno di chiusura
+export const getHoursLines = (locale, closedLabel) => {
     const order = [1, 2, 3, 4, 5, 6, 0]; // Da lunedì a domenica
     const describe = (day) => schedule[day]
         ? schedule[day].map(({ from, to }) => `${from} - ${to}`).join(" · ")
-        : "Chiuso";
+        : closedLabel;
     const lines = [];
     for (const day of order) {
         const text = describe(day);
@@ -90,7 +96,7 @@ export const getHoursLines = () => {
         else lines.push({ from: day, to: day, text });
     }
     return lines.map(({ from, to, text }) => ({
-        days: from === to ? dayNames[from] : `${dayNames[from]} - ${dayNames[to]}`,
+        days: from === to ? weekdayName(from, locale) : `${weekdayName(from, locale)} - ${weekdayName(to, locale)}`,
         text,
     }));
 };

@@ -17,7 +17,14 @@
             "Uova",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Spaghetti",
+            "Guanciale (cured pork cheek)",
+            "Eggs",
+            "Pecorino Romano",
+            "Black pepper"
+        ]
     },
     {
         "id": 2,
@@ -37,7 +44,13 @@
             "Latte",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Egg pasta",
+            "Beef ragù",
+            "Béchamel",
+            "Parmesan"
+        ]
     },
     {
         "id": 3,
@@ -58,6 +71,13 @@
         "tags": [
             "Vegetariano",
             "Piccante"
+        ],
+        "ingredientsEn": [
+            "Penne",
+            "Tomato",
+            "Garlic",
+            "Chili pepper",
+            "Parsley"
         ]
     },
     {
@@ -80,6 +100,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Potato gnocchi",
+            "Basil",
+            "Pine nuts",
+            "Parmesan",
+            "Extra virgin olive oil"
         ]
     },
     {
@@ -102,6 +129,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Egg ravioli",
+            "Ricotta",
+            "Spinach",
+            "Butter",
+            "Sage"
         ]
     },
     {
@@ -123,6 +157,13 @@
         ],
         "tags": [
             "Piccante"
+        ],
+        "ingredientsEn": [
+            "Orecchiette",
+            "Turnip greens",
+            "Anchovies",
+            "Garlic",
+            "Chili pepper"
         ]
     },
     {
@@ -144,7 +185,14 @@
             "Latte",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Egg tagliatelle",
+            "Meat ragù",
+            "Celery",
+            "Carrot",
+            "Parmesan"
+        ]
     },
     {
         "id": 8,
@@ -164,6 +212,11 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Egg fettuccine",
+            "Butter",
+            "Parmesan"
         ]
     },
     {
@@ -183,7 +236,12 @@
             "Latte",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Meat tortellini",
+            "Meat broth",
+            "Parmesan"
+        ]
     },
     {
         "id": 10,
@@ -203,7 +261,14 @@
             "Molluschi",
             "Solfiti"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Linguine",
+            "Clams",
+            "Garlic",
+            "Parsley",
+            "White wine"
+        ]
     },
     {
         "id": 11,
@@ -222,7 +287,14 @@
             "Latte",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Carnaroli rice",
+            "Saffron",
+            "Butter",
+            "Parmesan",
+            "Broth"
+        ]
     },
     {
         "id": 12,
@@ -244,6 +316,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Egg pappardelle",
+            "Porcini mushrooms",
+            "Garlic",
+            "Parsley",
+            "Butter"
         ]
     },
     {
@@ -259,7 +338,13 @@
             "Olio extravergine"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef T-bone",
+            "Coarse salt",
+            "Rosemary",
+            "Extra virgin olive oil"
+        ]
     },
     {
         "id": 14,
@@ -278,7 +363,14 @@
             "Solfiti",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Chicken",
+            "Tomato",
+            "Olives",
+            "Rosemary",
+            "Red wine"
+        ]
     },
     {
         "id": 15,
@@ -295,7 +387,13 @@
         "allergens": [
             "Pesce"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Swordfish",
+            "Lemon",
+            "Parsley",
+            "Extra virgin olive oil"
+        ]
     },
     {
         "id": 16,
@@ -315,7 +413,14 @@
             "Sedano",
             "Solfiti"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Veal ossobuco",
+            "Soffritto (sautéed vegetables)",
+            "Tomato",
+            "White wine",
+            "Gremolada"
+        ]
     },
     {
         "id": 17,
@@ -330,7 +435,13 @@
             "Olio extravergine"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Lamb chops",
+            "Rosemary",
+            "Garlic",
+            "Extra virgin olive oil"
+        ]
     },
     {
         "id": 18,
@@ -351,6 +462,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Aubergine",
+            "Tomato",
+            "Mozzarella",
+            "Parmesan",
+            "Basil"
         ]
     },
     {
@@ -371,7 +489,15 @@
             "Sedano",
             "Solfiti"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Potatoes",
+            "Carrots",
+            "Celery",
+            "Tomato",
+            "Red wine"
+        ]
     },
     {
         "id": 20,
@@ -388,7 +514,13 @@
         "allergens": [
             "Pesce"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Salmon",
+            "Lemon",
+            "Aromatic herbs",
+            "Extra virgin olive oil"
+        ]
     },
     {
         "id": 21,
@@ -406,7 +538,13 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Veal cutlets",
+            "Lemon",
+            "Butter",
+            "Flour"
+        ]
     },
     {
         "id": 22,
@@ -423,7 +561,13 @@
         "allergens": [
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Veal liver",
+            "Onions",
+            "Butter",
+            "Parsley"
+        ]
     },
     {
         "id": 23,
@@ -442,7 +586,14 @@
             "Pesce",
             "Solfiti"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Sea bass",
+            "Cherry tomatoes",
+            "Olives",
+            "Capers",
+            "White wine"
+        ]
     },
     {
         "id": 24,
@@ -461,7 +612,14 @@
             "Frutta a guscio",
             "Solfiti"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Rabbit",
+            "Taggiasca olives",
+            "Pine nuts",
+            "Rosemary",
+            "White wine"
+        ]
     },
     {
         "id": 25,
@@ -483,7 +641,15 @@
             "Uova",
             "Senape"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Bun",
+            "Lettuce",
+            "Tomato",
+            "Onion",
+            "Sauce"
+        ]
     },
     {
         "id": 26,
@@ -506,7 +672,15 @@
             "Uova",
             "Senape"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Cheddar",
+            "Bun",
+            "Lettuce",
+            "Tomato",
+            "Sauce"
+        ]
     },
     {
         "id": 27,
@@ -528,7 +702,14 @@
             "Uova",
             "Senape"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Bacon",
+            "Cheddar",
+            "Bun",
+            "BBQ sauce"
+        ]
     },
     {
         "id": 28,
@@ -550,6 +731,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Vegetable and legume patty",
+            "Bun",
+            "Lettuce",
+            "Tomato",
+            "Sauce"
         ]
     },
     {
@@ -570,7 +758,14 @@
             "Sesamo",
             "Uova"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Breaded chicken",
+            "Bun",
+            "Lettuce",
+            "Tomato",
+            "Mayonnaise"
+        ]
     },
     {
         "id": 30,
@@ -592,7 +787,14 @@
             "Senape",
             "Sedano"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "BBQ sauce",
+            "Crispy onion",
+            "Cheddar",
+            "Bun"
+        ]
     },
     {
         "id": 31,
@@ -613,7 +815,14 @@
             "Latte",
             "Uova"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Mushrooms",
+            "Emmental",
+            "Bun",
+            "Sauce"
+        ]
     },
     {
         "id": 32,
@@ -636,6 +845,13 @@
         ],
         "tags": [
             "Piccante"
+        ],
+        "ingredientsEn": [
+            "Beef",
+            "Jalapeño",
+            "Spicy cheese",
+            "Bun",
+            "Hot sauce"
         ]
     },
     {
@@ -656,7 +872,14 @@
             "Sesamo",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Gorgonzola",
+            "Onion",
+            "Lettuce",
+            "Bun"
+        ]
     },
     {
         "id": 34,
@@ -676,7 +899,14 @@
             "Sesamo",
             "Uova"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Beef",
+            "Avocado",
+            "Tomato",
+            "Lettuce",
+            "Bun"
+        ]
     },
     {
         "id": 35,
@@ -700,6 +930,13 @@
         ],
         "tags": [
             "Piccante"
+        ],
+        "ingredientsEn": [
+            "Chicken",
+            "Buffalo sauce",
+            "Celery",
+            "Blue cheese dressing",
+            "Bun"
         ]
     },
     {
@@ -722,6 +959,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Portobello mushrooms",
+            "Cheese",
+            "Rocket",
+            "Tomato",
+            "Bun"
         ]
     },
     {
@@ -742,6 +986,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Basil",
+            "Extra virgin olive oil"
         ]
     },
     {
@@ -761,6 +1011,11 @@
         ],
         "tags": [
             "Piccante"
+        ],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Spicy salami"
         ]
     },
     {
@@ -781,7 +1036,15 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Cooked ham",
+            "Mushrooms",
+            "Artichokes",
+            "Olives"
+        ]
     },
     {
         "id": 40,
@@ -801,7 +1064,15 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Cooked ham",
+            "Mushrooms",
+            "Artichokes",
+            "Olives"
+        ]
     },
     {
         "id": 41,
@@ -821,6 +1092,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Mozzarella",
+            "Gorgonzola",
+            "Fontina",
+            "Parmesan"
         ]
     },
     {
@@ -842,6 +1119,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Courgettes",
+            "Aubergine",
+            "Peppers"
         ]
     },
     {
@@ -861,7 +1145,13 @@
             "Latte",
             "Pesce"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Tuna",
+            "Onion"
+        ]
     },
     {
         "id": 44,
@@ -879,7 +1169,13 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Mozzarella",
+            "Porcini mushrooms",
+            "Sausage",
+            "Parsley"
+        ]
     },
     {
         "id": 45,
@@ -898,6 +1194,11 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Tomato",
+            "Buffalo mozzarella",
+            "Basil"
         ]
     },
     {
@@ -918,7 +1219,14 @@
             "Latte",
             "Pesce"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Anchovies",
+            "Capers",
+            "Oregano"
+        ]
     },
     {
         "id": 47,
@@ -936,7 +1244,13 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Cooked ham",
+            "Mushrooms"
+        ]
     },
     {
         "id": 48,
@@ -953,7 +1267,12 @@
             "Glutine",
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Mozzarella",
+            "Sausage",
+            "Friarielli (broccoli rabe)"
+        ]
     },
     {
         "id": 49,
@@ -975,6 +1294,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Mascarpone",
+            "Ladyfingers",
+            "Coffee",
+            "Eggs",
+            "Cocoa"
         ]
     },
     {
@@ -996,6 +1322,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Cream cheese",
+            "Biscuit base",
+            "Butter",
+            "Berries"
         ]
     },
     {
@@ -1018,6 +1350,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Pastry shell",
+            "Ricotta",
+            "Candied fruit",
+            "Pistachios"
         ]
     },
     {
@@ -1039,6 +1377,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Sponge cake",
+            "Custard",
+            "Chocolate",
+            "Alchermes liqueur"
         ]
     },
     {
@@ -1059,6 +1403,11 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Puff pastry",
+            "Pastry cream",
+            "Icing sugar"
         ]
     },
     {
@@ -1076,7 +1425,13 @@
         "allergens": [
             "Latte"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Cream",
+            "Sugar",
+            "Vanilla",
+            "Red berries"
+        ]
     },
     {
         "id": 55,
@@ -1096,6 +1451,11 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Choux puffs",
+            "Cream",
+            "Dark chocolate"
         ]
     },
     {
@@ -1118,6 +1478,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Shortcrust pastry",
+            "Custard",
+            "Pine nuts",
+            "Icing sugar"
         ]
     },
     {
@@ -1138,6 +1504,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Milk",
+            "Eggs",
+            "Sugar",
+            "Cinnamon"
         ]
     },
     {
@@ -1158,6 +1530,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Milk",
+            "Cream",
+            "Sugar",
+            "Assorted flavours"
         ]
     },
     {
@@ -1179,6 +1557,12 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Babà",
+            "Rum",
+            "Custard",
+            "Cream"
         ]
     },
     {
@@ -1201,6 +1585,13 @@
         ],
         "tags": [
             "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Dark chocolate",
+            "Almonds",
+            "Butter",
+            "Eggs",
+            "Sugar"
         ]
     },
     {
@@ -1213,7 +1604,10 @@
             "Acqua minerale naturale"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Still mineral water"
+        ]
     },
     {
         "id": 62,
@@ -1225,7 +1619,10 @@
             "Acqua minerale naturale"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Still mineral water"
+        ]
     },
     {
         "id": 63,
@@ -1237,7 +1634,10 @@
             "Acqua minerale naturale"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Still mineral water"
+        ]
     },
     {
         "id": 64,
@@ -1249,7 +1649,10 @@
             "Acqua minerale frizzante"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Sparkling mineral water"
+        ]
     },
     {
         "id": 65,
@@ -1264,7 +1667,13 @@
             "Caffeina"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Sugar",
+            "Carbon dioxide",
+            "Caffeine"
+        ]
     },
     {
         "id": 66,
@@ -1279,7 +1688,13 @@
             "Anidride carbonica"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Orange juice",
+            "Sugar",
+            "Carbon dioxide"
+        ]
     },
     {
         "id": 67,
@@ -1294,7 +1709,13 @@
             "Anidride carbonica"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Sugar",
+            "Lemon",
+            "Carbon dioxide"
+        ]
     },
     {
         "id": 68,
@@ -1309,7 +1730,13 @@
             "Caffeina"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Sugar",
+            "Carbon dioxide",
+            "Caffeine"
+        ]
     },
     {
         "id": 69,
@@ -1324,7 +1751,13 @@
             "Aroma"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Black tea",
+            "Sugar",
+            "Flavouring"
+        ]
     },
     {
         "id": 70,
@@ -1339,7 +1772,13 @@
             "Anidride carbonica"
         ],
         "allergens": [],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Chinotto",
+            "Sugar",
+            "Carbon dioxide"
+        ]
     },
     {
         "id": 71,
@@ -1355,7 +1794,12 @@
         "allergens": [
             "Glutine"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Barley malt",
+            "Hops"
+        ]
     },
     {
         "id": 72,
@@ -1371,6 +1815,11 @@
         "allergens": [
             "Glutine"
         ],
-        "tags": []
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Barley malt",
+            "Hops"
+        ]
     }
 ]

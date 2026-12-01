@@ -51,3 +51,18 @@
 .links .theme-toggle:hover{
     background-color: rgba(255, 255, 255, 0.2);
 }
+
+/* Pagina attuale evidenziata nel menu */
+.links a.active{
+    border-bottom: 3px solid white;
+}
+
+/* Il pulsante della lingua segue lo stesso stile bianco del pulsante del tema */
+.links .lang-toggle{
+    border-color: white;
+    color: white;
+}
+
+.links .lang-toggle:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+}

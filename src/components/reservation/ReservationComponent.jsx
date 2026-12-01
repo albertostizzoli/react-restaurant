@@ -2,6 +2,8 @@
 import { motion } from "framer-motion";
 // Importo il hook useState da React
 import { useState } from "react";
+// Importo il hook per le traduzioni
+import { useLocale } from "../../hooks/useLocale";
 // Importo i dati del ristorante e le funzioni per orari e date
 import {
     info, MAX_GUESTS, MAX_DAYS_AHEAD,
@@ -23,36 +25,38 @@ function saveReservation(reservation) {
     }
 }
 
-// Formatta "2025-03-08" come "sabato 8 marzo 2025"
-const longDate = (dateStr) => {
-    const [y, m, d] = dateStr.split("-").map(Number);
-    return new Date(y, m - 1, d).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-};
-
 const emptyForm = { name: "", phone: "", date: "", time: "", guests: "2", notes: "" };
 
-// Controlla i campi e restituisce gli errori (oggetto vuoto = tutto valido)
+// Controlla i campi e restituisce gli errori come chiavi di traduzione (oggetto vuoto = tutto valido).
+// Le chiavi si traducono solo al momento di mostrarle, così cambiano lingua insieme al sito.
 function validate(form) {
     const errors = {};
-    if (form.name.trim().length < 2) errors.name = "Inserisci il tuo nome.";
+    if (form.name.trim().length < 2) errors.name = "name";
     const digits = form.phone.replace(/[\s.-]/g, "").replace(/^\+/, "");
-    if (!/^\d{8,13}$/.test(digits)) errors.phone = "Inserisci un numero di telefono valido (8-13 cifre).";
+    if (!/^\d{8,13}$/.test(digits)) errors.phone = "phone";
     if (!form.date) {
-        errors.date = "Scegli una data.";
+        errors.date = "date";
     } else if (form.date < dateString() || form.date > dateString(MAX_DAYS_AHEAD)) {
-        errors.date = `Puoi prenotare da oggi fino a ${MAX_DAYS_AHEAD} giorni.`;
+        errors.date = "dateRange";
     } else if (isClosed(form.date)) {
-        errors.date = `Il ${dayName(form.date).toLowerCase()} siamo chiusi.`;
+        errors.date = "closed";
     }
-    if (!errors.date && !getTimeSlots(form.date).includes(form.time)) errors.time = "Scegli un orario disponibile.";
+    if (!errors.date && !getTimeSlots(form.date).includes(form.time)) errors.time = "time";
     return errors;
 }
 
 function Reservation() {
+    const { t, lang, locale } = useLocale();
     const [form, setForm] = useState(emptyForm);
     const [errors, setErrors] = useState({});
     // Prenotazione appena confermata (null = si sta compilando il modulo)
     const [confirmed, setConfirmed] = useState(null);
+
+    // Formatta "2025-03-08" come "sabato 8 marzo 2025" (o in inglese, a seconda della lingua)
+    const longDate = (dateStr) => {
+        const [y, m, d] = dateStr.split("-").map(Number);
+        return new Date(y, m - 1, d).toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    };
 
     // Orari disponibili per la data scelta (vuoto se chiuso o data non valida)
     const slots = form.date && form.date >= dateString() ? getTimeSlots(form.date) : [];
@@ -100,44 +104,62 @@ function Reservation() {
         "aria-invalid": Boolean(errors[field]),
         "aria-describedby": errors[field] ? `res-${field}-error` : undefined,
     });
-    const error = (field) => errors[field] && <small id={`res-${field}-error`} className="field-error" role="alert">{errors[field]}</small>;
+
+    // Testo dell'errore di un campo, tradotto nella lingua corrente
+    const errorText = (field) => {
+        const key = errors[field];
+        if (!key) return null;
+        let day = "";
+        if (key === "closed") {
+            // In italiano il giorno va in minuscolo ("Il martedì siamo chiusi"), in inglese resta maiuscolo
+            const name = dayName(form.date, locale);
+            day = lang === "it" ? name.toLowerCase() : name;
+        }
+        return t(`reservation.errors.${key}`, { days: MAX_DAYS_AHEAD, day });
+    };
+    const error = (field) => errors[field] && <small id={`res-${field}-error`} className="field-error" role="alert">{errorText(field)}</small>;
 
     return (
         <div className="reservation container">
-            <motion.h2 initial="initial" whileInView="animate" variants={title}>PRENOTA UN TAVOLO</motion.h2>
+            <motion.h2 initial="initial" whileInView="animate" variants={title}>{t("reservation.title")}</motion.h2>
 
             {confirmed ? (
                 // Schermata di conferma
                 <div className="reservation-card reservation-done">
                     <i className="fa-solid fa-circle-check reservation-done-icon"></i>
-                    <h3>Prenotazione registrata</h3>
+                    <h3>{t("reservation.confirmedTitle")}</h3>
                     <p className="reservation-code">{confirmed.id}</p>
                     <p>
-                        {confirmed.name}, ti aspettiamo <strong>{longDate(confirmed.date)}</strong> alle <strong>{confirmed.time}</strong> per{" "}
-                        <strong>{confirmed.guests} {Number(confirmed.guests) === 1 ? "persona" : "persone"}</strong>.
+                        {t("reservation.summary", {
+                            name: confirmed.name,
+                            date: longDate(confirmed.date),
+                            time: confirmed.time,
+                            count: Number(confirmed.guests),
+                        })}
                     </p>
-                    {confirmed.notes && <p>Note: {confirmed.notes}</p>}
-                    <small>Questa è una prenotazione dimostrativa: non viene inviata a nessun server. Per prenotare davvero chiama il {info.phone}.</small>
-                    <button type="button" className="reservation-submit" onClick={() => setConfirmed(null)}>Nuova prenotazione</button>
+                    {confirmed.notes && <p>{t("reservation.notesShown", { notes: confirmed.notes })}</p>}
+                    <small>{t("reservation.demoNote", { phone: info.phone })}</small>
+                    <button type="button" className="reservation-submit" onClick={() => setConfirmed(null)}>{t("reservation.newBooking")}</button>
                 </div>
             ) : (
                 <div className="row g-4 align-items-start">
                     <form className="reservation-card col-12 col-lg-7" onSubmit={submit} noValidate>
                         <div className="row g-3">
                             <div className="col-12 col-md-6">
-                                <label htmlFor="res-name">Nome</label>
+                                <label htmlFor="res-name">{t("reservation.name")}</label>
                                 <input type="text" autoComplete="name" value={form.name} onChange={update("name")} {...fieldProps("name")} />
                                 {error("name")}
                             </div>
                             <div className="col-12 col-md-6">
-                                <label htmlFor="res-phone">Telefono</label>
+                                <label htmlFor="res-phone">{t("reservation.phone")}</label>
                                 <input type="tel" autoComplete="tel" value={form.phone} onChange={update("phone")} {...fieldProps("phone")} />
                                 {error("phone")}
                             </div>
                             <div className="col-12 col-md-6">
-                                <label htmlFor="res-date">Data</label>
+                                <label htmlFor="res-date">{t("reservation.date")}</label>
                                 <input
                                     type="date"
+                                    lang={lang}
                                     min={dateString()}
                                     max={dateString(MAX_DAYS_AHEAD)}
                                     value={form.date}
@@ -147,41 +169,47 @@ function Reservation() {
                                 {error("date")}
                             </div>
                             <div className="col-12 col-md-6">
-                                <label htmlFor="res-time">Orario</label>
+                                <label htmlFor="res-time">{t("reservation.time")}</label>
                                 <select value={form.time} onChange={update("time")} disabled={slots.length === 0} {...fieldProps("time")}>
                                     <option value="">
-                                        {!form.date ? "Scegli prima la data" : closedDay ? "Giorno di chiusura" : slots.length === 0 ? "Nessun orario disponibile" : "Scegli un orario"}
+                                        {!form.date
+                                            ? t("reservation.timeChooseDate")
+                                            : closedDay
+                                                ? t("reservation.timeClosed")
+                                                : slots.length === 0
+                                                    ? t("reservation.timeNone")
+                                                    : t("reservation.timeChoose")}
                                     </option>
-                                    {slots.map(t => <option key={t} value={t}>{t}</option>)}
+                                    {slots.map(time => <option key={time} value={time}>{time}</option>)}
                                 </select>
                                 {error("time")}
                             </div>
                             <div className="col-12 col-md-6">
-                                <label htmlFor="res-guests">Persone</label>
+                                <label htmlFor="res-guests">{t("reservation.guests")}</label>
                                 <select id="res-guests" value={form.guests} onChange={update("guests")}>
                                     {Array.from({ length: MAX_GUESTS }, (_, i) => i + 1).map(n => <option key={n} value={n}>{n}</option>)}
                                 </select>
-                                <small className="field-hint">Per più di {MAX_GUESTS} persone chiamaci.</small>
+                                <small className="field-hint">{t("reservation.guestsHint", { max: MAX_GUESTS })}</small>
                             </div>
                             <div className="col-12">
-                                <label htmlFor="res-notes">Note (facoltative)</label>
-                                <textarea id="res-notes" rows={2} maxLength={200} value={form.notes} onChange={update("notes")} placeholder="Es. seggiolone, allergie, compleanno" />
+                                <label htmlFor="res-notes">{t("reservation.notes")}</label>
+                                <textarea id="res-notes" rows={2} maxLength={200} value={form.notes} onChange={update("notes")} placeholder={t("reservation.notesPlaceholder")} />
                             </div>
                         </div>
                         <motion.button type="submit" className="reservation-submit" whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-                            Prenota
+                            {t("reservation.submit")}
                         </motion.button>
                     </form>
 
                     {/* Orari di apertura, presi dagli stessi dati usati per la validazione */}
                     <aside className="reservation-card reservation-hours col-12 col-lg-5">
-                        <h3>Orari di apertura</h3>
+                        <h3>{t("reservation.hoursTitle")}</h3>
                         <ul>
-                            {getHoursLines().map(({ days, text }) => (
+                            {getHoursLines(locale, t("contacts.closed")).map(({ days, text }) => (
                                 <li key={days}><span>{days}</span><span>{text}</span></li>
                             ))}
                         </ul>
-                        <small>L&apos;ultimo tavolo si prenota un&apos;ora prima della chiusura del servizio.</small>
+                        <small>{t("reservation.lastSeating")}</small>
                     </aside>
                 </div>
             )}
@@ -189,5 +217,5 @@ function Reservation() {
     );
 }
 
-// Esporto la funzione Reservation da poter usare nel componente App
+// Esporto la funzione Reservation da poter usare nella pagina Prenota
 export default Reservation;

@@ -1,0 +1,16 @@
+.lang-toggle{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    background-color: transparent;
+    color: var(--accent);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lang-toggle:hover{
+    background-color: var(--border-soft);
+}

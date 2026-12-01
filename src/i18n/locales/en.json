@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "menu": "Menu",
+    "book": "Book",
+    "contacts": "Contact",
+    "toggle": "Open or close the navigation menu"
+  },
+  "meta": {
+    "home": "Pepperone Restaurant",
+    "about": "About us | Pepperone",
+    "menu": "Menu | Pepperone",
+    "book": "Book a table | Pepperone",
+    "contacts": "Contact | Pepperone",
+    "notFound": "Page not found | Pepperone"
+  },
+  "hero": {
+    "subtitle": "Restaurant & Pizzeria & Café",
+    "book": "Book a table",
+    "menu": "See the menu",
+    "imageAlt": "Hamburger"
+  },
+  "about": {
+    "title": "ABOUT US",
+    "text": "Welcome to Pepperone, a place where tradition and taste meet. We offer a wide selection of wood-fired pizzas made only with fresh, high-quality ingredients. Our menu also includes unique burger dishes, prepared with care and passion. The warm and spacious setting is perfect for family dinners, get-togethers with friends and special occasions. Come and visit us for an unforgettable culinary experience, all about good food and conviviality.",
+    "alt": {
+      "restaurant": "Restaurant",
+      "meat": "Meat",
+      "pizza": "Pizza",
+      "cake": "Cake"
+    }
+  },
+  "menu": {
+    "title": "OUR MENU",
+    "searchPlaceholder": "Search for a dish or an ingredient...",
+    "searchLabel": "Search the menu",
+    "clearSearch": "Clear search",
+    "loadError": "Unable to load the menu. Please try again later.",
+    "noResults": "No dishes found.",
+    "results_one": "{{count}} dish found",
+    "results_other": "{{count}} dishes found",
+    "details": "Details: {{name}}",
+    "add": "Add {{name}} to the cart",
+    "addTitle": "Add to cart"
+  },
+  "categories": {
+    "Primi": "First courses",
+    "Secondi": "Main courses",
+    "Hamburger": "Burgers",
+    "Pizze": "Pizzas",
+    "Desserts": "Desserts",
+    "Bevande": "Drinks"
+  },
+  "tags": {
+    "Vegetariano": "Vegetarian",
+    "Piccante": "Spicy"
+  },
+  "allergens": {
+    "Glutine": "Gluten",
+    "Uova": "Eggs",
+    "Latte": "Milk",
+    "Pesce": "Fish",
+    "Molluschi": "Molluscs",
+    "Sedano": "Celery",
+    "Solfiti": "Sulphites",
+    "Sesamo": "Sesame",
+    "Senape": "Mustard",
+    "Soia": "Soy",
+    "Frutta a guscio": "Tree nuts"
+  },
+  "dish": {
+    "close": "Close",
+    "ingredients": "Ingredients",
+    "allergens": "Allergens",
+    "noAllergens": "No allergens declared.",
+    "note": "Indicative information: for allergies or intolerances please ask our staff."
+  },
+  "cart": {
+    "open_one": "Open the cart, {{count}} item",
+    "open_other": "Open the cart, {{count}} items",
+    "title": "Your order",
+    "confirmedTitle": "Order confirmed",
+    "close": "Close",
+    "thanks": "Thank you! Your order has been recorded.",
+    "total": "Total",
+    "table": "Table: {{table}}",
+    "demoNote": "This is a demo order: it is not sent to any server.",
+    "empty": "Your cart is empty.",
+    "emptyHint": "Add dishes from the menu with the + button",
+    "decrease": "Decrease {{name}}",
+    "increase": "Increase {{name}}",
+    "remove": "Remove {{name}}",
+    "tableLabel": "Table number (optional)",
+    "notesLabel": "Notes (optional)",
+    "notesPlaceholder": "E.g. no onions",
+    "clear": "Clear",
+    "confirm": "Confirm order"
+  },
+  "reservation": {
+    "title": "BOOK A TABLE",
+    "name": "Name",
+    "phone": "Phone",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Guests",
+    "guestsHint": "For more than {{max}} guests, please call us.",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "E.g. high chair, allergies, birthday",
+    "submit": "Book",
+    "newBooking": "New booking",
+    "timeChooseDate": "Choose the date first",
+    "timeClosed": "Closed that day",
+    "timeNone": "No times available",
+    "timeChoose": "Choose a time",
+    "errors": {
+      "name": "Please enter your name.",
+      "phone": "Please enter a valid phone number (8-13 digits).",
+      "date": "Please choose a date.",
+      "dateRange": "You can book from today up to {{days}} days ahead.",
+      "closed": "We are closed on {{day}}.",
+      "time": "Please choose an available time."
+    },
+    "confirmedTitle": "Booking recorded",
+    "summary_one": "{{name}}, we look forward to seeing you on {{date}} at {{time}} for {{count}} guest.",
+    "summary_other": "{{name}}, we look forward to seeing you on {{date}} at {{time}} for {{count}} guests.",
+    "notesShown": "Notes: {{notes}}",
+    "demoNote": "This is a demo booking: it is not sent to any server. To book for real, call {{phone}}.",
+    "hoursTitle": "Opening hours",
+    "lastSeating": "The last table can be booked one hour before the end of service."
+  },
+  "contacts": {
+    "title": "CONTACT",
+    "contactUs": "GET IN TOUCH",
+    "address": "Address",
+    "mail": "Email",
+    "phone": "Phone",
+    "hours": "OPENING HOURS",
+    "closed": "Closed",
+    "mapTitle": "Map: where {{name}} is located",
+    "openMaps": "Open in Google Maps"
+  },
+  "footer": {
+    "links": "LINKS",
+    "follow": "FOLLOW US",
+    "copyright": "Copyright © {{year}} {{name}}. All rights reserved"
+  },
+  "theme": {
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme",
+    "titleLight": "Light theme",
+    "titleDark": "Dark theme"
+  },
+  "lang": {
+    "switchTo": "Switch to Italian",
+    "code": "IT"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to home"
+  }
+}

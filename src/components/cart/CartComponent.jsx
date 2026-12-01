@@ -5,8 +5,8 @@ import { useState, useRef, useCallback } from "react";
 // Importo il carrello e il comportamento comune delle finestre
 import { useCart } from "../../context/cartContext";
 import { useDialog } from "../../hooks/useDialog";
-// Importo la funzione per formattare i prezzi
-import { formatPrice } from "../../utils/menuUtils";
+// Importo il hook per le traduzioni e i prezzi
+import { useLocale } from "../../hooks/useLocale";
 // Importo lo stile CSS per questo componente
 import './cart.css';
 
@@ -24,6 +24,7 @@ function saveOrder(order) {
 }
 
 function Cart() {
+    const { t, price } = useLocale();
     const { items, count, total, increase, decrease, remove, clear } = useCart();
     // Stato per aprire e chiudere il pannello
     const [open, setOpen] = useState(false);
@@ -69,7 +70,7 @@ function Cart() {
                 onClick={() => setOpen(true)}
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
-                aria-label={`Apri il carrello, ${count} ${count === 1 ? "articolo" : "articoli"}`}
+                aria-label={t("cart.open", { count })}
             >
                 <i className="fa-solid fa-cart-shopping"></i>
                 {count > 0 && (
@@ -106,8 +107,8 @@ function Cart() {
                             onClick={(e) => e.stopPropagation()}
                         >
                             <div className="cart-header">
-                                <h3 id="cart-title">{confirmed ? "Ordine confermato" : "Il tuo ordine"}</h3>
-                                <button ref={closeButton} type="button" className="cart-close" onClick={close} aria-label="Chiudi">
+                                <h3 id="cart-title">{confirmed ? t("cart.confirmedTitle") : t("cart.title")}</h3>
+                                <button ref={closeButton} type="button" className="cart-close" onClick={close} aria-label={t("cart.close")}>
                                     <i className="fa-solid fa-xmark"></i>
                                 </button>
                             </div>
@@ -116,23 +117,23 @@ function Cart() {
                                 // Schermata di conferma
                                 <div className="cart-body cart-done">
                                     <i className="fa-solid fa-circle-check cart-done-icon"></i>
-                                    <p>Grazie! Il tuo ordine è stato registrato.</p>
+                                    <p>{t("cart.thanks")}</p>
                                     <p className="cart-order-id">{confirmed.id}</p>
                                     <ul className="cart-summary">
                                         {confirmed.items.map(i => (
-                                            <li key={i.id}><span>{i.qty} × {i.name}</span><span>{formatPrice(i.price * i.qty)} &euro;</span></li>
+                                            <li key={i.id}><span>{i.qty} × {i.name}</span><span>{price(i.price * i.qty)} &euro;</span></li>
                                         ))}
                                     </ul>
-                                    <p className="cart-total"><span>Totale</span><strong>{formatPrice(confirmed.total)} &euro;</strong></p>
-                                    {confirmed.table && <p>Tavolo: {confirmed.table}</p>}
-                                    <small className="cart-note">Questo è un ordine dimostrativo: non viene inviato a nessun server.</small>
-                                    <button type="button" className="cart-primary" onClick={close}>Chiudi</button>
+                                    <p className="cart-total"><span>{t("cart.total")}</span><strong>{price(confirmed.total)} &euro;</strong></p>
+                                    {confirmed.table && <p>{t("cart.table", { table: confirmed.table })}</p>}
+                                    <small className="cart-note">{t("cart.demoNote")}</small>
+                                    <button type="button" className="cart-primary" onClick={close}>{t("cart.close")}</button>
                                 </div>
                             ) : items.length === 0 ? (
                                 <div className="cart-body cart-empty">
                                     <i className="fa-solid fa-cart-shopping"></i>
-                                    <p>Il carrello è vuoto.</p>
-                                    <small>Aggiungi i piatti dal menu con il pulsante +</small>
+                                    <p>{t("cart.empty")}</p>
+                                    <small>{t("cart.emptyHint")}</small>
                                 </div>
                             ) : (
                                 <>
@@ -142,20 +143,20 @@ function Cart() {
                                                 <img src={item.image} alt="" />
                                                 <div className="cart-item-info">
                                                     <p className="cart-item-name">{item.name}</p>
-                                                    <p className="cart-item-price">{formatPrice(item.price)} &euro;</p>
+                                                    <p className="cart-item-price">{price(item.price)} &euro;</p>
                                                     <div className="cart-qty">
-                                                        <button type="button" onClick={() => decrease(item.id)} aria-label={`Diminuisci ${item.name}`}>
+                                                        <button type="button" onClick={() => decrease(item.id)} aria-label={t("cart.decrease", { name: item.name })}>
                                                             <i className="fa-solid fa-minus"></i>
                                                         </button>
                                                         <span aria-live="polite">{item.qty}</span>
-                                                        <button type="button" onClick={() => increase(item.id)} aria-label={`Aumenta ${item.name}`}>
+                                                        <button type="button" onClick={() => increase(item.id)} aria-label={t("cart.increase", { name: item.name })}>
                                                             <i className="fa-solid fa-plus"></i>
                                                         </button>
                                                     </div>
                                                 </div>
                                                 <div className="cart-item-side">
-                                                    <strong>{formatPrice(item.price * item.qty)} &euro;</strong>
-                                                    <button type="button" className="cart-remove" onClick={() => remove(item.id)} aria-label={`Rimuovi ${item.name}`}>
+                                                    <strong>{price(item.price * item.qty)} &euro;</strong>
+                                                    <button type="button" className="cart-remove" onClick={() => remove(item.id)} aria-label={t("cart.remove", { name: item.name })}>
                                                         <i className="fa-solid fa-trash"></i>
                                                     </button>
                                                 </div>
@@ -165,17 +166,17 @@ function Cart() {
 
                                     <div className="cart-footer">
                                         <label>
-                                            Numero tavolo (facoltativo)
+                                            {t("cart.tableLabel")}
                                             <input type="text" inputMode="numeric" maxLength={3} value={table} onChange={(e) => setTable(e.target.value)} />
                                         </label>
                                         <label>
-                                            Note (facoltative)
-                                            <textarea rows={2} maxLength={200} value={note} onChange={(e) => setNote(e.target.value)} placeholder="Es. senza cipolla" />
+                                            {t("cart.notesLabel")}
+                                            <textarea rows={2} maxLength={200} value={note} onChange={(e) => setNote(e.target.value)} placeholder={t("cart.notesPlaceholder")} />
                                         </label>
-                                        <p className="cart-total"><span>Totale</span><strong>{formatPrice(total)} &euro;</strong></p>
+                                        <p className="cart-total"><span>{t("cart.total")}</span><strong>{price(total)} &euro;</strong></p>
                                         <div className="cart-actions">
-                                            <button type="button" className="cart-secondary" onClick={clear}>Svuota</button>
-                                            <button type="button" className="cart-primary" onClick={confirmOrder}>Conferma ordine</button>
+                                            <button type="button" className="cart-secondary" onClick={clear}>{t("cart.clear")}</button>
+                                            <button type="button" className="cart-primary" onClick={confirmOrder}>{t("cart.confirm")}</button>
                                         </div>
                                     </div>
                                 </>

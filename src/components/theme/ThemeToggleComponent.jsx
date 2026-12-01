@@ -4,11 +4,14 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 // Importo lo stile CSS per il componente
 import './theme.css';
+// Importo il hook per le traduzioni
+import { useLocale } from "../../hooks/useLocale";
 
 // Legge il tema salvato (default: scuro)
 const getInitialTheme = () => localStorage.getItem('theme') === 'light' ? 'light' : 'dark';
 
 function ThemeToggle() {
+    const { t } = useLocale();
     // Stato con il tema corrente: 'dark' o 'light'
     const [theme, setTheme] = useState(getInitialTheme);
 
@@ -27,8 +30,8 @@ function ThemeToggle() {
             onClick={() => setTheme(isDark ? 'light' : 'dark')}
             whileHover={{ scale: 1.15 }}
             whileTap={{ scale: 0.9 }}
-            aria-label={isDark ? "Passa al tema chiaro" : "Passa al tema scuro"}
-            title={isDark ? "Tema chiaro" : "Tema scuro"}
+            aria-label={isDark ? t("theme.toLight") : t("theme.toDark")}
+            title={isDark ? t("theme.titleLight") : t("theme.titleDark")}
         >
             {/* Mostro il sole nel tema scuro (per passare al chiaro) e la luna nel tema chiaro */}
             <i className={isDark ? "fa-solid fa-sun" : "fa-solid fa-moon"}></i>

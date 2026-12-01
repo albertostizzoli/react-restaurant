@@ -1,10 +1,12 @@
 import { motion } from "framer-motion"; // Importo il modulo motion da framer-motion per le animazioni
 import PropTypes from "prop-types"; // Importo PropTypes per validare le proprietà del componente
+import { useLocale } from "../../../hooks/useLocale"; // Importo il hook per le traduzioni
 
 function Button({ setOpen }) {
+    const { t } = useLocale();
     return (
         // Bottone che cambia lo stato 'open' al click
-        <button onClick={() => setOpen((prev) => !prev)} className="toggle-button">
+        <button onClick={() => setOpen((prev) => !prev)} className="toggle-button" aria-label={t("nav.toggle")}>
             {/* Icona del menu, visibile quando lo stato è 'closed' */}
             <motion.i 
                 className="fa-solid fa-bars" 
