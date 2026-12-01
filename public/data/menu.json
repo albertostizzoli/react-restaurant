@@ -3,6 +3,7 @@
         "id": 1,
         "name": "Spaghetti alla Carbonara",
         "image": "/img/menu/01-spaghetti-alla-carbonara.jpg",
+        "imageFull": "/img/menu/full/01-spaghetti-alla-carbonara.jpg",
         "price": 12.5,
         "category": "Primi",
         "ingredients": [
@@ -30,6 +31,7 @@
         "id": 2,
         "name": "Lasagne alla Bolognese",
         "image": "/img/menu/02-lasagne-alla-bolognese.jpg",
+        "imageFull": "/img/menu/full/02-lasagne-alla-bolognese.jpg",
         "price": 14.0,
         "category": "Primi",
         "ingredients": [
@@ -56,6 +58,7 @@
         "id": 3,
         "name": "Penne all'Arrabbiata",
         "image": "/img/menu/03-penne-all-arrabbiata.jpg",
+        "imageFull": "/img/menu/full/03-penne-all-arrabbiata.jpg",
         "price": 11.0,
         "category": "Primi",
         "ingredients": [
@@ -84,6 +87,7 @@
         "id": 4,
         "name": "Gnocchi al Pesto",
         "image": "/img/menu/04-gnocchi-al-pesto.jpg",
+        "imageFull": "/img/menu/full/04-gnocchi-al-pesto.jpg",
         "price": 12.0,
         "category": "Primi",
         "ingredients": [
@@ -113,6 +117,7 @@
         "id": 5,
         "name": "Ravioli di Ricotta e Spinaci",
         "image": "/img/menu/05-ravioli-di-ricotta-e-spinaci.jpg",
+        "imageFull": "/img/menu/full/05-ravioli-di-ricotta-e-spinaci.jpg",
         "price": 14.5,
         "category": "Primi",
         "ingredients": [
@@ -142,6 +147,7 @@
         "id": 6,
         "name": "Orecchiette con le Cime di Rapa",
         "image": "/img/menu/06-orecchiette-con-le-cime-di-rapa.jpg",
+        "imageFull": "/img/menu/full/06-orecchiette-con-le-cime-di-rapa.jpg",
         "price": 12.0,
         "category": "Primi",
         "ingredients": [
@@ -170,6 +176,7 @@
         "id": 7,
         "name": "Tagliatelle al Ragù",
         "image": "/img/menu/07-tagliatelle-al-ragu.jpg",
+        "imageFull": "/img/menu/full/07-tagliatelle-al-ragu.jpg",
         "price": 13.5,
         "category": "Primi",
         "ingredients": [
@@ -198,6 +205,7 @@
         "id": 8,
         "name": "Fettuccine Alfredo",
         "image": "/img/menu/08-fettuccine-alfredo.jpg",
+        "imageFull": "/img/menu/full/08-fettuccine-alfredo.jpg",
         "price": 13.0,
         "category": "Primi",
         "ingredients": [
@@ -223,6 +231,7 @@
         "id": 9,
         "name": "Tortellini in Brodo",
         "image": "/img/menu/09-tortellini-in-brodo.jpg",
+        "imageFull": "/img/menu/full/09-tortellini-in-brodo.jpg",
         "price": 14.0,
         "category": "Primi",
         "ingredients": [
@@ -247,6 +256,7 @@
         "id": 10,
         "name": "Linguine alle Vongole",
         "image": "/img/menu/10-linguine-alle-vongole.jpg",
+        "imageFull": "/img/menu/full/10-linguine-alle-vongole.jpg",
         "price": 15.0,
         "category": "Primi",
         "ingredients": [
@@ -274,6 +284,7 @@
         "id": 11,
         "name": "Risotto alla Milanese",
         "image": "/img/menu/11-risotto-alla-milanese.jpg",
+        "imageFull": "/img/menu/full/11-risotto-alla-milanese.jpg",
         "price": 16.0,
         "category": "Primi",
         "ingredients": [
@@ -300,6 +311,7 @@
         "id": 12,
         "name": "Pappardelle ai Funghi Porcini",
         "image": "/img/menu/12-pappardelle-ai-funghi-porcini.jpg",
+        "imageFull": "/img/menu/full/12-pappardelle-ai-funghi-porcini.jpg",
         "price": 15.5,
         "category": "Primi",
         "ingredients": [
@@ -329,6 +341,7 @@
         "id": 13,
         "name": "Bistecca alla Fiorentina",
         "image": "/img/menu/13-bistecca-alla-fiorentina.jpg",
+        "imageFull": "/img/menu/full/13-bistecca-alla-fiorentina.jpg",
         "price": 25.0,
         "category": "Secondi",
         "ingredients": [
@@ -350,6 +363,7 @@
         "id": 14,
         "name": "Pollo alla Cacciatora",
         "image": "/img/menu/14-pollo-alla-cacciatora.jpg",
+        "imageFull": "/img/menu/full/14-pollo-alla-cacciatora.jpg",
         "price": 18.0,
         "category": "Secondi",
         "ingredients": [
@@ -376,6 +390,7 @@
         "id": 15,
         "name": "Pesce Spada alla Griglia",
         "image": "/img/menu/15-pesce-spada-alla-griglia.jpg",
+        "imageFull": "/img/menu/full/15-pesce-spada-alla-griglia.jpg",
         "price": 22.0,
         "category": "Secondi",
         "ingredients": [
@@ -399,6 +414,7 @@
         "id": 16,
         "name": "Ossobuco alla Milanese",
         "image": "/img/menu/16-ossobuco-alla-milanese.jpg",
+        "imageFull": "/img/menu/full/16-ossobuco-alla-milanese.jpg",
         "price": 20.0,
         "category": "Secondi",
         "ingredients": [
@@ -426,6 +442,7 @@
         "id": 17,
         "name": "Costolette di Agnello",
         "image": "/img/menu/17-costolette-di-agnello.jpg",
+        "imageFull": "/img/menu/full/17-costolette-di-agnello.jpg",
         "price": 23.0,
         "category": "Secondi",
         "ingredients": [
@@ -447,6 +464,7 @@
         "id": 18,
         "name": "Parmigiana di Melanzane",
         "image": "/img/menu/18-parmigiana-di-melanzane.jpg",
+        "imageFull": "/img/menu/full/18-parmigiana-di-melanzane.jpg",
         "price": 16.0,
         "category": "Secondi",
         "ingredients": [
@@ -475,6 +493,7 @@
         "id": 19,
         "name": "Spezzatino di Manzo",
         "image": "/img/menu/19-spezzatino-di-manzo.jpg",
+        "imageFull": "/img/menu/full/19-spezzatino-di-manzo.jpg",
         "price": 18.5,
         "category": "Secondi",
         "ingredients": [
@@ -503,6 +522,7 @@
         "id": 20,
         "name": "Salmone al Forno",
         "image": "/img/menu/20-salmone-al-forno.jpg",
+        "imageFull": "/img/menu/full/20-salmone-al-forno.jpg",
         "price": 21.0,
         "category": "Secondi",
         "ingredients": [
@@ -526,6 +546,7 @@
         "id": 21,
         "name": "Scaloppine al Limone",
         "image": "/img/menu/21-scaloppine-al-limone.jpg",
+        "imageFull": "/img/menu/full/21-scaloppine-al-limone.jpg",
         "price": 19.0,
         "category": "Secondi",
         "ingredients": [
@@ -550,6 +571,7 @@
         "id": 22,
         "name": "Fegato alla Veneziana",
         "image": "/img/menu/22-fegato-alla-veneziana.jpg",
+        "imageFull": "/img/menu/full/22-fegato-alla-veneziana.jpg",
         "price": 17.5,
         "category": "Secondi",
         "ingredients": [
@@ -573,6 +595,7 @@
         "id": 23,
         "name": "Branzino al Cartoccio",
         "image": "/img/menu/23-branzino-al-cartoccio.jpg",
+        "imageFull": "/img/menu/full/23-branzino-al-cartoccio.jpg",
         "price": 24.0,
         "category": "Secondi",
         "ingredients": [
@@ -599,6 +622,7 @@
         "id": 24,
         "name": "Coniglio alla Ligure",
         "image": "/img/menu/24-coniglio-alla-ligure.jpg",
+        "imageFull": "/img/menu/full/24-coniglio-alla-ligure.jpg",
         "price": 22.5,
         "category": "Secondi",
         "ingredients": [
@@ -625,6 +649,7 @@
         "id": 25,
         "name": "Classic Beef Burger",
         "image": "/img/menu/25-classic-beef-burger.jpg",
+        "imageFull": "/img/menu/full/25-classic-beef-burger.jpg",
         "price": 10.0,
         "category": "Hamburger",
         "ingredients": [
@@ -655,6 +680,7 @@
         "id": 26,
         "name": "Cheeseburger",
         "image": "/img/menu/26-cheeseburger.jpg",
+        "imageFull": "/img/menu/full/26-cheeseburger.jpg",
         "price": 11.0,
         "category": "Hamburger",
         "ingredients": [
@@ -686,6 +712,7 @@
         "id": 27,
         "name": "Bacon Burger",
         "image": "/img/menu/27-bacon-burger.jpg",
+        "imageFull": "/img/menu/full/27-bacon-burger.jpg",
         "price": 12.5,
         "category": "Hamburger",
         "ingredients": [
@@ -715,6 +742,7 @@
         "id": 28,
         "name": "Veggie Burger",
         "image": "/img/menu/28-veggie-burger.jpg",
+        "imageFull": "/img/menu/full/28-veggie-burger.jpg",
         "price": 9.5,
         "category": "Hamburger",
         "ingredients": [
@@ -727,7 +755,8 @@
         "allergens": [
             "Glutine",
             "Sesamo",
-            "Soia"
+            "Soia",
+            "Uova"
         ],
         "tags": [
             "Vegetariano"
@@ -744,6 +773,7 @@
         "id": 29,
         "name": "Chicken Burger",
         "image": "/img/menu/29-chicken-burger.jpg",
+        "imageFull": "/img/menu/full/29-chicken-burger.jpg",
         "price": 10.5,
         "category": "Hamburger",
         "ingredients": [
@@ -771,6 +801,7 @@
         "id": 30,
         "name": "BBQ Burger",
         "image": "/img/menu/30-bbq-burger.jpg",
+        "imageFull": "/img/menu/full/30-bbq-burger.jpg",
         "price": 12.0,
         "category": "Hamburger",
         "ingredients": [
@@ -800,6 +831,7 @@
         "id": 31,
         "name": "Mushroom Swiss Burger",
         "image": "/img/menu/31-mushroom-swiss-burger.jpg",
+        "imageFull": "/img/menu/full/31-mushroom-swiss-burger.jpg",
         "price": 11.5,
         "category": "Hamburger",
         "ingredients": [
@@ -828,6 +860,7 @@
         "id": 32,
         "name": "Spicy Jalapeno Burger",
         "image": "/img/menu/32-spicy-jalapeno-burger.jpg",
+        "imageFull": "/img/menu/full/32-spicy-jalapeno-burger.jpg",
         "price": 11.0,
         "category": "Hamburger",
         "ingredients": [
@@ -858,6 +891,7 @@
         "id": 33,
         "name": "Blue Cheese Burger",
         "image": "/img/menu/33-blue-cheese-burger.jpg",
+        "imageFull": "/img/menu/full/33-blue-cheese-burger.jpg",
         "price": 12.0,
         "category": "Hamburger",
         "ingredients": [
@@ -885,6 +919,7 @@
         "id": 34,
         "name": "Avocado Burger",
         "image": "/img/menu/34-avocado-burger.jpg",
+        "imageFull": "/img/menu/full/34-avocado-burger.jpg",
         "price": 11.5,
         "category": "Hamburger",
         "ingredients": [
@@ -912,6 +947,7 @@
         "id": 35,
         "name": "Buffalo Chicken Burger",
         "image": "/img/menu/35-buffalo-chicken-burger.jpg",
+        "imageFull": "/img/menu/full/35-buffalo-chicken-burger.jpg",
         "price": 11.0,
         "category": "Hamburger",
         "ingredients": [
@@ -943,6 +979,7 @@
         "id": 36,
         "name": "Portobello Mushroom Burger",
         "image": "/img/menu/36-portobello-mushroom-burger.jpg",
+        "imageFull": "/img/menu/full/36-portobello-mushroom-burger.jpg",
         "price": 10.0,
         "category": "Hamburger",
         "ingredients": [
@@ -972,6 +1009,7 @@
         "id": 37,
         "name": "Margherita",
         "image": "/img/menu/37-margherita.jpg",
+        "imageFull": "/img/menu/full/37-margherita.jpg",
         "price": 8.0,
         "category": "Pizze",
         "ingredients": [
@@ -998,6 +1036,7 @@
         "id": 38,
         "name": "Diavola",
         "image": "/img/menu/38-diavola.jpg",
+        "imageFull": "/img/menu/full/38-diavola.jpg",
         "price": 9.0,
         "category": "Pizze",
         "ingredients": [
@@ -1022,6 +1061,7 @@
         "id": 39,
         "name": "Quattro Stagioni",
         "image": "/img/menu/39-quattro-stagioni.jpg",
+        "imageFull": "/img/menu/full/39-quattro-stagioni.jpg",
         "price": 10.0,
         "category": "Pizze",
         "ingredients": [
@@ -1050,6 +1090,7 @@
         "id": 40,
         "name": "Capricciosa",
         "image": "/img/menu/40-capricciosa.jpg",
+        "imageFull": "/img/menu/full/40-capricciosa.jpg",
         "price": 10.5,
         "category": "Pizze",
         "ingredients": [
@@ -1078,6 +1119,7 @@
         "id": 41,
         "name": "Quattro Formaggi",
         "image": "/img/menu/41-quattro-formaggi.jpg",
+        "imageFull": "/img/menu/full/41-quattro-formaggi.jpg",
         "price": 9.5,
         "category": "Pizze",
         "ingredients": [
@@ -1104,6 +1146,7 @@
         "id": 42,
         "name": "Ortolana",
         "image": "/img/menu/42-ortolana.jpg",
+        "imageFull": "/img/menu/full/42-ortolana.jpg",
         "price": 9.0,
         "category": "Pizze",
         "ingredients": [
@@ -1132,6 +1175,7 @@
         "id": 43,
         "name": "Tonno e Cipolle",
         "image": "/img/menu/43-tonno-e-cipolle.jpg",
+        "imageFull": "/img/menu/full/43-tonno-e-cipolle.jpg",
         "price": 9.5,
         "category": "Pizze",
         "ingredients": [
@@ -1157,6 +1201,7 @@
         "id": 44,
         "name": "Boscaiola",
         "image": "/img/menu/44-boscaiola.jpg",
+        "imageFull": "/img/menu/full/44-boscaiola.jpg",
         "price": 10.0,
         "category": "Pizze",
         "ingredients": [
@@ -1181,6 +1226,7 @@
         "id": 45,
         "name": "Bufalina",
         "image": "/img/menu/45-bufalina.jpg",
+        "imageFull": "/img/menu/full/45-bufalina.jpg",
         "price": 10.5,
         "category": "Pizze",
         "ingredients": [
@@ -1205,6 +1251,7 @@
         "id": 46,
         "name": "Napoli",
         "image": "/img/menu/46-napoli.jpg",
+        "imageFull": "/img/menu/full/46-napoli.jpg",
         "price": 9.0,
         "category": "Pizze",
         "ingredients": [
@@ -1232,6 +1279,7 @@
         "id": 47,
         "name": "Prosciutto e Funghi",
         "image": "/img/menu/47-prosciutto-e-funghi.jpg",
+        "imageFull": "/img/menu/full/47-prosciutto-e-funghi.jpg",
         "price": 10.0,
         "category": "Pizze",
         "ingredients": [
@@ -1256,6 +1304,7 @@
         "id": 48,
         "name": "Salsiccia e Friarielli",
         "image": "/img/menu/48-salsiccia-e-friarielli.jpg",
+        "imageFull": "/img/menu/full/48-salsiccia-e-friarielli.jpg",
         "price": 10.5,
         "category": "Pizze",
         "ingredients": [
@@ -1278,6 +1327,7 @@
         "id": 49,
         "name": "Tiramisù",
         "image": "/img/menu/49-tiramisu.jpg",
+        "imageFull": "/img/menu/full/49-tiramisu.jpg",
         "price": 6.0,
         "category": "Desserts",
         "ingredients": [
@@ -1307,6 +1357,7 @@
         "id": 50,
         "name": "Cheesecake",
         "image": "/img/menu/50-cheesecake.jpg",
+        "imageFull": "/img/menu/full/50-cheesecake.jpg",
         "price": 7.0,
         "category": "Desserts",
         "ingredients": [
@@ -1334,6 +1385,7 @@
         "id": 51,
         "name": "Cannoli Siciliani",
         "image": "/img/menu/51-cannoli-siciliani.jpg",
+        "imageFull": "/img/menu/full/51-cannoli-siciliani.jpg",
         "price": 6.5,
         "category": "Desserts",
         "ingredients": [
@@ -1362,6 +1414,7 @@
         "id": 52,
         "name": "Zuppa Inglese",
         "image": "/img/menu/52-zuppa-inglese.jpg",
+        "imageFull": "/img/menu/full/52-zuppa-inglese.jpg",
         "price": 5.5,
         "category": "Desserts",
         "ingredients": [
@@ -1389,6 +1442,7 @@
         "id": 53,
         "name": "Millefoglie",
         "image": "/img/menu/53-millefoglie.jpg",
+        "imageFull": "/img/menu/full/53-millefoglie.jpg",
         "price": 6.0,
         "category": "Desserts",
         "ingredients": [
@@ -1414,6 +1468,7 @@
         "id": 54,
         "name": "Panna Cotta",
         "image": "/img/menu/54-panna-cotta.jpg",
+        "imageFull": "/img/menu/full/54-panna-cotta.jpg",
         "price": 5.0,
         "category": "Desserts",
         "ingredients": [
@@ -1437,6 +1492,7 @@
         "id": 55,
         "name": "Profiteroles",
         "image": "/img/menu/55-profiteroles.jpg",
+        "imageFull": "/img/menu/full/55-profiteroles.jpg",
         "price": 6.5,
         "category": "Desserts",
         "ingredients": [
@@ -1462,6 +1518,7 @@
         "id": 56,
         "name": "Torta della Nonna",
         "image": "/img/menu/56-torta-della-nonna.jpg",
+        "imageFull": "/img/menu/full/56-torta-della-nonna.jpg",
         "price": 5.5,
         "category": "Desserts",
         "ingredients": [
@@ -1490,6 +1547,7 @@
         "id": 57,
         "name": "Crema Catalana",
         "image": "/img/menu/57-crema-catalana.jpg",
+        "imageFull": "/img/menu/full/57-crema-catalana.jpg",
         "price": 6.0,
         "category": "Desserts",
         "ingredients": [
@@ -1516,6 +1574,7 @@
         "id": 58,
         "name": "Gelato Misto",
         "image": "/img/menu/58-gelato-misto.jpg",
+        "imageFull": "/img/menu/full/58-gelato-misto.jpg",
         "price": 4.5,
         "category": "Desserts",
         "ingredients": [
@@ -1542,6 +1601,7 @@
         "id": 59,
         "name": "Baba al Rum",
         "image": "/img/menu/59-baba-al-rum.jpg",
+        "imageFull": "/img/menu/full/59-baba-al-rum.jpg",
         "price": 6.5,
         "category": "Desserts",
         "ingredients": [
@@ -1569,6 +1629,7 @@
         "id": 60,
         "name": "Torta Caprese",
         "image": "/img/menu/60-torta-caprese.jpg",
+        "imageFull": "/img/menu/full/60-torta-caprese.jpg",
         "price": 6.0,
         "category": "Desserts",
         "ingredients": [
@@ -1598,6 +1659,7 @@
         "id": 61,
         "name": "Levissima",
         "image": "/img/menu/61-levissima.jpg",
+        "imageFull": "/img/menu/full/61-levissima.jpg",
         "price": 1.5,
         "category": "Bevande",
         "ingredients": [
@@ -1613,6 +1675,7 @@
         "id": 62,
         "name": "Acqua Panna",
         "image": "/img/menu/62-acqua-panna.jpg",
+        "imageFull": "/img/menu/full/62-acqua-panna.jpg",
         "price": 1.5,
         "category": "Bevande",
         "ingredients": [
@@ -1628,6 +1691,7 @@
         "id": 63,
         "name": "Sant'Anna",
         "image": "/img/menu/63-sant-anna.jpg",
+        "imageFull": "/img/menu/full/63-sant-anna.jpg",
         "price": 1.5,
         "category": "Bevande",
         "ingredients": [
@@ -1643,6 +1707,7 @@
         "id": 64,
         "name": "San Pellegrino",
         "image": "/img/menu/64-san-pellegrino.jpg",
+        "imageFull": "/img/menu/full/64-san-pellegrino.jpg",
         "price": 1.8,
         "category": "Bevande",
         "ingredients": [
@@ -1658,6 +1723,7 @@
         "id": 65,
         "name": "Coca-Cola",
         "image": "/img/menu/65-coca-cola.jpg",
+        "imageFull": "/img/menu/full/65-coca-cola.jpg",
         "price": 2.5,
         "category": "Bevande",
         "ingredients": [
@@ -1679,6 +1745,7 @@
         "id": 66,
         "name": "Fanta",
         "image": "/img/menu/66-fanta.jpg",
+        "imageFull": "/img/menu/full/66-fanta.jpg",
         "price": 2.5,
         "category": "Bevande",
         "ingredients": [
@@ -1700,6 +1767,7 @@
         "id": 67,
         "name": "Sprite",
         "image": "/img/menu/67-sprite.jpg",
+        "imageFull": "/img/menu/full/67-sprite.jpg",
         "price": 2.5,
         "category": "Bevande",
         "ingredients": [
@@ -1721,6 +1789,7 @@
         "id": 68,
         "name": "Pepsi",
         "image": "/img/menu/68-pepsi.jpg",
+        "imageFull": "/img/menu/full/68-pepsi.jpg",
         "price": 2.5,
         "category": "Bevande",
         "ingredients": [
@@ -1742,6 +1811,7 @@
         "id": 69,
         "name": "Estathè",
         "image": "/img/menu/69-estathe.jpg",
+        "imageFull": "/img/menu/full/69-estathe.jpg",
         "price": 1.8,
         "category": "Bevande",
         "ingredients": [
@@ -1763,6 +1833,7 @@
         "id": 70,
         "name": "Chinotto",
         "image": "/img/menu/70-chinotto.jpg",
+        "imageFull": "/img/menu/full/70-chinotto.jpg",
         "price": 2.0,
         "category": "Bevande",
         "ingredients": [
@@ -1784,6 +1855,7 @@
         "id": 71,
         "name": "Birra Moretti",
         "image": "/img/menu/71-birra-moretti.jpg",
+        "imageFull": "/img/menu/full/71-birra-moretti.jpg",
         "price": 5.0,
         "category": "Bevande",
         "ingredients": [
@@ -1805,6 +1877,7 @@
         "id": 72,
         "name": "Heineken",
         "image": "/img/menu/72-heineken.jpg",
+        "imageFull": "/img/menu/full/72-heineken.jpg",
         "price": 6.5,
         "category": "Bevande",
         "ingredients": [
@@ -1820,6 +1893,604 @@
             "Water",
             "Barley malt",
             "Hops"
+        ]
+    },
+    {
+        "id": 73,
+        "name": "Rigatoni all'Amatriciana",
+        "image": "/img/menu/73-rigatoni-all-amatriciana.jpg",
+        "imageFull": "/img/menu/full/73-rigatoni-all-amatriciana.jpg",
+        "price": 12.5,
+        "category": "Primi",
+        "ingredients": [
+            "Rigatoni",
+            "Guanciale",
+            "Pomodoro",
+            "Pecorino romano",
+            "Peperoncino"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Rigatoni",
+            "Guanciale (cured pork cheek)",
+            "Tomato",
+            "Pecorino Romano",
+            "Chili pepper"
+        ]
+    },
+    {
+        "id": 74,
+        "name": "Cacio e Pepe",
+        "image": "/img/menu/74-cacio-e-pepe.jpg",
+        "imageFull": "/img/menu/full/74-cacio-e-pepe.jpg",
+        "price": 12.0,
+        "category": "Primi",
+        "ingredients": [
+            "Spaghetti",
+            "Pecorino romano",
+            "Pepe nero"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Spaghetti",
+            "Pecorino Romano",
+            "Black pepper"
+        ]
+    },
+    {
+        "id": 75,
+        "name": "Saltimbocca alla Romana",
+        "image": "/img/menu/75-saltimbocca-alla-romana.jpg",
+        "imageFull": "/img/menu/full/75-saltimbocca-alla-romana.jpg",
+        "price": 19.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Fettine di vitello",
+            "Prosciutto crudo",
+            "Salvia",
+            "Burro",
+            "Farina",
+            "Vino bianco"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Solfiti"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Veal cutlets",
+            "Cured ham (prosciutto crudo)",
+            "Sage",
+            "Butter",
+            "Flour",
+            "White wine"
+        ]
+    },
+    {
+        "id": 76,
+        "name": "Tagliata di Manzo con Rucola",
+        "image": "/img/menu/76-tagliata-di-manzo-con-rucola.jpg",
+        "imageFull": "/img/menu/full/76-tagliata-di-manzo-con-rucola.jpg",
+        "price": 22.0,
+        "category": "Secondi",
+        "ingredients": [
+            "Controfiletto di manzo",
+            "Rucola",
+            "Grana",
+            "Olio extravergine",
+            "Sale grosso"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Beef sirloin",
+            "Rocket",
+            "Grana cheese",
+            "Extra virgin olive oil",
+            "Coarse salt"
+        ]
+    },
+    {
+        "id": 77,
+        "name": "Smash Burger",
+        "image": "/img/menu/77-smash-burger.jpg",
+        "imageFull": "/img/menu/full/77-smash-burger.jpg",
+        "price": 11.5,
+        "category": "Hamburger",
+        "ingredients": [
+            "Manzo (doppio hamburger)",
+            "Cheddar",
+            "Cipolla",
+            "Cetriolini",
+            "Pane",
+            "Salsa"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte",
+            "Uova",
+            "Senape"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Beef (double patty)",
+            "Cheddar",
+            "Onion",
+            "Pickles",
+            "Bun",
+            "Sauce"
+        ]
+    },
+    {
+        "id": 78,
+        "name": "Pulled Pork Burger",
+        "image": "/img/menu/78-pulled-pork-burger.jpg",
+        "imageFull": "/img/menu/full/78-pulled-pork-burger.jpg",
+        "price": 12.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Maiale sfilacciato",
+            "Salsa BBQ",
+            "Insalata di cavolo",
+            "Pane",
+            "Maionese"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Uova",
+            "Senape",
+            "Sedano"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Pulled pork",
+            "BBQ sauce",
+            "Coleslaw",
+            "Bun",
+            "Mayonnaise"
+        ]
+    },
+    {
+        "id": 79,
+        "name": "Marinara",
+        "image": "/img/menu/79-marinara.jpg",
+        "imageFull": "/img/menu/full/79-marinara.jpg",
+        "price": 8.0,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Aglio",
+            "Origano",
+            "Olio extravergine"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Tomato",
+            "Garlic",
+            "Oregano",
+            "Extra virgin olive oil"
+        ]
+    },
+    {
+        "id": 80,
+        "name": "Prosciutto Crudo e Rucola",
+        "image": "/img/menu/80-prosciutto-crudo-e-rucola.jpg",
+        "imageFull": "/img/menu/full/80-prosciutto-crudo-e-rucola.jpg",
+        "price": 10.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Prosciutto crudo",
+            "Rucola",
+            "Grana"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Cured ham (prosciutto crudo)",
+            "Rocket",
+            "Grana cheese"
+        ]
+    },
+    {
+        "id": 81,
+        "name": "Affogato al Caffè",
+        "image": "/img/menu/81-affogato-al-caffe.jpg",
+        "imageFull": "/img/menu/full/81-affogato-al-caffe.jpg",
+        "price": 5.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Gelato alla crema",
+            "Caffè espresso"
+        ],
+        "allergens": [
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Cream ice cream",
+            "Espresso"
+        ]
+    },
+    {
+        "id": 82,
+        "name": "Sorbetto al Limone",
+        "image": "/img/menu/82-sorbetto-al-limone.jpg",
+        "imageFull": "/img/menu/full/82-sorbetto-al-limone.jpg",
+        "price": 4.5,
+        "category": "Desserts",
+        "ingredients": [
+            "Limone",
+            "Zucchero",
+            "Acqua"
+        ],
+        "allergens": [],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Lemon",
+            "Sugar",
+            "Water"
+        ]
+    },
+    {
+        "id": 85,
+        "name": "Pasta alla Norma",
+        "image": "/img/menu/85-pasta-alla-norma.jpg",
+        "imageFull": "/img/menu/full/85-pasta-alla-norma.jpg",
+        "price": 12.0,
+        "category": "Primi",
+        "ingredients": [
+            "Maccheroni",
+            "Melanzane",
+            "Pomodoro",
+            "Ricotta salata",
+            "Basilico"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Macaroni",
+            "Aubergine",
+            "Tomato",
+            "Salted ricotta",
+            "Basil"
+        ]
+    },
+    {
+        "id": 86,
+        "name": "Cotoletta alla Milanese",
+        "image": "/img/menu/86-cotoletta-alla-milanese.jpg",
+        "imageFull": "/img/menu/full/86-cotoletta-alla-milanese.jpg",
+        "price": 18.5,
+        "category": "Secondi",
+        "ingredients": [
+            "Costoletta di vitello",
+            "Pangrattato",
+            "Uova",
+            "Burro chiarificato",
+            "Limone"
+        ],
+        "allergens": [
+            "Glutine",
+            "Uova",
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Veal cutlet",
+            "Breadcrumbs",
+            "Eggs",
+            "Clarified butter",
+            "Lemon"
+        ]
+    },
+    {
+        "id": 87,
+        "name": "Halloumi Burger",
+        "image": "/img/menu/87-halloumi-burger.jpg",
+        "imageFull": "/img/menu/full/87-halloumi-burger.jpg",
+        "price": 11.0,
+        "category": "Hamburger",
+        "ingredients": [
+            "Halloumi alla griglia",
+            "Spinaci",
+            "Pomodoro",
+            "Cipolla rossa",
+            "Pane",
+            "Salsa allo yogurt"
+        ],
+        "allergens": [
+            "Glutine",
+            "Sesamo",
+            "Latte"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Grilled halloumi",
+            "Spinach",
+            "Tomato",
+            "Red onion",
+            "Bun",
+            "Yoghurt sauce"
+        ]
+    },
+    {
+        "id": 88,
+        "name": "Calzone",
+        "image": "/img/menu/88-calzone.jpg",
+        "imageFull": "/img/menu/full/88-calzone.jpg",
+        "price": 9.5,
+        "category": "Pizze",
+        "ingredients": [
+            "Pomodoro",
+            "Mozzarella",
+            "Prosciutto cotto",
+            "Ricotta"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Tomato",
+            "Mozzarella",
+            "Cooked ham",
+            "Ricotta"
+        ]
+    },
+    {
+        "id": 89,
+        "name": "Sfogliatella Napoletana",
+        "image": "/img/menu/89-sfogliatella-napoletana.jpg",
+        "imageFull": "/img/menu/full/89-sfogliatella-napoletana.jpg",
+        "price": 5.0,
+        "category": "Desserts",
+        "ingredients": [
+            "Pasta sfoglia",
+            "Ricotta",
+            "Semolino",
+            "Canditi",
+            "Cannella"
+        ],
+        "allergens": [
+            "Glutine",
+            "Latte",
+            "Uova"
+        ],
+        "tags": [
+            "Vegetariano"
+        ],
+        "ingredientsEn": [
+            "Puff pastry",
+            "Ricotta",
+            "Semolina",
+            "Candied fruit",
+            "Cinnamon"
+        ]
+    },
+    {
+        "id": 90,
+        "name": "Caffè Espresso",
+        "image": "/img/menu/90-caffe-espresso.jpg",
+        "imageFull": "/img/menu/full/90-caffe-espresso.jpg",
+        "price": 1.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Coffee"
+        ]
+    },
+    {
+        "id": 91,
+        "name": "Peroni Nastro Azzurro",
+        "image": "/img/menu/91-peroni-nastro-azzurro.jpg",
+        "imageFull": "/img/menu/full/91-peroni-nastro-azzurro.jpg",
+        "price": 5.0,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Malto d'orzo",
+            "Mais",
+            "Luppolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Barley malt",
+            "Maize",
+            "Hops"
+        ]
+    },
+    {
+        "id": 92,
+        "name": "Birra Menabrea",
+        "image": "/img/menu/92-birra-menabrea.jpg",
+        "imageFull": "/img/menu/full/92-birra-menabrea.jpg",
+        "price": 5.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Malto d'orzo",
+            "Luppolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Barley malt",
+            "Hops"
+        ]
+    },
+    {
+        "id": 93,
+        "name": "Birra Messina",
+        "image": "/img/menu/93-birra-messina.jpg",
+        "imageFull": "/img/menu/full/93-birra-messina.jpg",
+        "price": 5.5,
+        "category": "Bevande",
+        "ingredients": [
+            "Acqua",
+            "Malto d'orzo",
+            "Luppolo"
+        ],
+        "allergens": [
+            "Glutine"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Water",
+            "Barley malt",
+            "Hops"
+        ]
+    },
+    {
+        "id": 94,
+        "name": "Caffè Macchiato",
+        "image": "/img/menu/94-caffe-macchiato.jpg",
+        "imageFull": "/img/menu/full/94-caffe-macchiato.jpg",
+        "price": 1.6,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Latte"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Milk"
+        ]
+    },
+    {
+        "id": 95,
+        "name": "Cappuccino",
+        "image": "/img/menu/95-cappuccino.jpg",
+        "imageFull": "/img/menu/full/95-cappuccino.jpg",
+        "price": 2.0,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Latte",
+            "Schiuma di latte"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Milk",
+            "Milk foam"
+        ]
+    },
+    {
+        "id": 96,
+        "name": "Caffè Latte",
+        "image": "/img/menu/96-caffe-latte.jpg",
+        "imageFull": "/img/menu/full/96-caffe-latte.jpg",
+        "price": 2.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Latte"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Milk"
+        ]
+    },
+    {
+        "id": 97,
+        "name": "Caffè Americano",
+        "image": "/img/menu/97-caffe-americano.jpg",
+        "imageFull": "/img/menu/full/97-caffe-americano.jpg",
+        "price": 2.0,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Acqua"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Water"
+        ]
+    },
+    {
+        "id": 98,
+        "name": "Marocchino",
+        "image": "/img/menu/98-marocchino.jpg",
+        "imageFull": "/img/menu/full/98-marocchino.jpg",
+        "price": 2.2,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Cacao",
+            "Latte montato"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Cocoa",
+            "Frothed milk"
         ]
     }
 ]

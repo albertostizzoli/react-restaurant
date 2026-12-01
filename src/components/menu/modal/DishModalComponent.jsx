@@ -7,7 +7,7 @@ import PropTypes from "prop-types";
 // Importo il comportamento comune delle finestre
 import { useDialog } from "../../../hooks/useDialog";
 // Importo gli ingredienti nella lingua scelta e il hook per le traduzioni
-import { ingredientsOf } from "../../../utils/menuUtils";
+import { ingredientsOf, getTags } from "../../../utils/menuUtils";
 import { useLocale } from "../../../hooks/useLocale";
 // Importo lo stile CSS per questo componente
 import './modal.css';
@@ -43,17 +43,19 @@ function DishModal({ dish, onClose }) {
                         <button ref={closeButton} type="button" className="modal-close" onClick={onClose} aria-label={t("dish.close")}>
                             <i className="fa-solid fa-xmark"></i>
                         </button>
-                        <img className="modal-img" src={dish.image} alt={dish.name} />
+                        {/* Versione grande e non ritagliata della foto (se manca uso la miniatura della card) */}
+                        <div className="modal-media">
+                            <img className="modal-img" src={dish.imageFull ?? dish.image} alt={dish.name} />
+                        </div>
                         <div className="modal-body">
                             <p className="modal-category">{t(`categories.${dish.category}`)}</p>
                             <h3 id="dish-title">{dish.name}</h3>
                             <p className="price modal-price">{price(dish.price)} &euro;</p>
 
-                            {dish.tags?.length > 0 && (
-                                <ul className="modal-chips">
-                                    {dish.tags.map(tag => <li key={tag} className="chip">{t(`tags.${tag}`)}</li>)}
-                                </ul>
-                            )}
+                            {/* Tag scritti nel menu più quelli derivati dagli allergeni (vegano, senza glutine, senza lattosio) */}
+                            <ul className="modal-chips">
+                                {getTags(dish).map(tag => <li key={tag} className="chip">{t(`tags.${tag}`)}</li>)}
+                            </ul>
 
                             <h4>{t("dish.ingredients")}</h4>
                             <p>{ingredientsOf(dish, lang).join(", ")}</p>
@@ -79,6 +81,7 @@ DishModal.propTypes = {
     dish: PropTypes.shape({
         name: PropTypes.string.isRequired,
         image: PropTypes.string,
+        imageFull: PropTypes.string,
         category: PropTypes.string,
         price: PropTypes.number,
         ingredients: PropTypes.arrayOf(PropTypes.string),

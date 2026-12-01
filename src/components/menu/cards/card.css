@@ -238,3 +238,14 @@
     color: var(--text-soft);
     margin-top: 14px;
 }
+
+/* I filtri vanno a capo e restano centrati anche quando sono cinque */
+.tag-filters{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.diet-note{
+    font-size: 14px;
+    margin-top: 4px;
+}

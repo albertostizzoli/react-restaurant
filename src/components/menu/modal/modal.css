@@ -22,11 +22,21 @@
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
+/* Foto intera, mai ritagliata. Non viene ingrandita oltre la sua dimensione reale (resterebbe sgranata):
+   se è più piccola dello spazio disponibile sta al centro su uno sfondo neutro */
+.modal-media{
+    display: flex;
+    justify-content: center;
+    background-color: var(--bg-deep);
+}
+
 .modal-img{
     display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: min(55vh, 420px);
+    object-fit: contain;
 }
 
 .modal-close{

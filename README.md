@@ -1,14 +1,15 @@
-# Pepperone – sito web di un ristorante
+# La Brace – sito web di un ristorante
 
-Sito vetrina per un ristorante-pizzeria fittizio ("Pepperone"), realizzato con **React** e **Vite**.
-Ha un menu con 72 piatti, carrello, prenotazione del tavolo, recensioni, galleria foto, tema chiaro/scuro e interfaccia in italiano e inglese.
+Sito vetrina per un ristorante-pizzeria fittizio ("La Brace"), realizzato con **React** e **Vite**.
+Ha un menu con 96 piatti, carrello, prenotazione del tavolo, recensioni, galleria foto, tema chiaro/scuro e interfaccia in italiano e inglese.
 
 Il progetto è solo front-end: non c'è un server, quindi ordini, prenotazioni e recensioni inviati dal sito restano salvati nel browser di chi li crea (vedi [Limiti noti](#limiti-noti)).
 
 ## Funzionalità
 
 - **Pagine con routing** (`react-router-dom`): Home, Chi siamo, Menu, Prenota, Contatti e una pagina 404.
-- **Menu** con sei categorie, ricerca per nome o ingrediente (senza distinguere accenti e maiuscole) e filtri rapidi *Vegetariano* e *Piccante*.
+- **Navigazione responsive**: su desktop (da 992px) un header fisso in alto con i link alle pagine, il tema e la lingua; su tablet e telefono un pulsante apre un menu a schermo intero.
+- **Menu** con 96 piatti in sette categorie (Primi, Secondi, Hamburger, Pizze, Desserts, Caffè, Bevande), ricerca per nome o ingrediente (senza distinguere accenti e maiuscole), filtri rapidi (*Vegetariano*, *Vegano*, *Piccante*, *Senza glutine*, *Senza lattosio*).
 - **Dettaglio del piatto** in una finestra con ingredienti, allergeni e tag.
 - **Carrello** con quantità modificabili, note e numero del tavolo; riepilogo finale con codice ordine. Il carrello resta salvato anche se si ricarica la pagina.
 - **Prenotazione del tavolo** con validazione dei campi. Gli orari disponibili si ricavano dagli orari di apertura del locale: giorni di chiusura, ultimo tavolo e preavviso minimo per le prenotazioni di oggi.
@@ -63,7 +64,8 @@ public/
     menu.json            piatti del menu
     reviews.json         recensioni di esempio
   img/
-    menu/                foto dei piatti (320×240)
+    menu/                miniature dei piatti per le card (320×240, ritagliate)
+    menu/full/           versioni grandi e non ritagliate, usate nel dettaglio del piatto
     gallery/             foto della galleria
     CREDITS.md           crediti delle foto
   _redirects             regola per Netlify (vedi "Pubblicazione")
@@ -76,8 +78,9 @@ src/
     menu/                menu, card dei piatti e finestra di dettaglio
     cart/  reservation/  reviews/  gallery/  contacts/  ...
   context/               stato del carrello (CartProvider)
-  hooks/                 useLocale, useDialog, usePageTitle
-  data/restaurantInfo.js indirizzo, contatti e orari di apertura
+  hooks/                 useLocale, useTheme, useDialog, usePageTitle
+  data/restaurantInfo.js nome, indirizzo, contatti e orari di apertura
+  data/navItems.js       elenco delle pagine (navbar, sidebar e footer)
   i18n/                  configurazione e file di traduzione (it.json, en.json)
   utils/menuUtils.js     formattazione prezzi e ricerca
 ```
@@ -93,6 +96,7 @@ Ogni piatto è un oggetto con questi campi:
   "id": 1,
   "name": "Spaghetti alla Carbonara",
   "image": "/img/menu/01-spaghetti-alla-carbonara.jpg",
+  "imageFull": "/img/menu/full/01-spaghetti-alla-carbonara.jpg",
   "price": 12.5,
   "category": "Primi",
   "ingredients": ["Spaghetti", "Guanciale", "Uova"],
@@ -103,20 +107,20 @@ Ogni piatto è un oggetto con questi campi:
 ```
 
 - `id` deve essere unico.
-- `category` deve essere una tra `Primi`, `Secondi`, `Hamburger`, `Pizze`, `Desserts`, `Bevande`.
-- `tags` può contenere `Vegetariano` e/o `Piccante`.
+- `category` deve essere una tra `Primi`, `Secondi`, `Hamburger`, `Pizze`, `Desserts`, `Caffe`, `Bevande`.
+- `tags` può contenere `Vegetariano` e/o `Piccante`. I tag *Vegano*, *Senza glutine* e *Senza lattosio* non si scrivono: si ricavano dagli `allergens` (funzione `getTags` in `src/utils/menuUtils.js`), così i filtri non possono contraddire gli allergeni dichiarati.
 - `allergens` usa i nomi presenti in `src/i18n/locales/it.json` sotto `allergens` (ad esempio `Glutine`, `Latte`, `Frutta a guscio`).
-- Le immagini vanno in `public/img/menu/`, in formato 4:3, e si richiamano con il percorso `/img/menu/nome.jpg`.
+- Ogni piatto ha due immagini: `image` è la miniatura per la card, in formato 4:3 (320×240); `imageFull` è la foto grande e intera per il dettaglio (meglio almeno 800px di larghezza). Se manca `imageFull`, il dettaglio usa la miniatura.
 
-> **Attenzione:** ingredienti e allergeni inclusi sono indicativi e vanno verificati prima di un uso reale.
+> **Attenzione:** ingredienti, allergeni e filtri dietetici inclusi sono indicativi e vanno verificati prima di un uso reale.
 
-### Indirizzo, contatti e orari (`src/data/restaurantInfo.js`)
+### Nome, indirizzo, contatti e orari (`src/data/restaurantInfo.js`)
 
-Qui si cambiano indirizzo, città (serve a posizionare bene la mappa), telefono, email e orari di apertura (`schedule`). Footer, pagina Contatti, orari mostrati e validazione della prenotazione leggono tutti da questo file.
+Qui si cambiano il **nome del ristorante** (compare nell'header, nel titolo della Home, nei titoli delle schede, nel testo "Chi siamo" e nel copyright), indirizzo, città (serve a posizionare bene la mappa), telefono, email e orari di apertura (`schedule`). Footer, pagina Contatti, orari mostrati e validazione della prenotazione leggono tutti da questo file.
 
 ### Recensioni (`public/data/reviews.json`)
 
-Le recensioni incluse sono **esempi** (hanno `"sample": true`) e finché ce n'è una sotto l'elenco compare una nota che lo dice. Per usare recensioni vere sostituisci il file con le tue, senza `sample`. Il testo può essere una stringa oppure un oggetto con una versione per lingua: `{ "it": "...", "en": "..." }`.
+Le recensioni incluse sono **esempi inventati** (hanno `"sample": true`, un contrassegno che oggi non cambia nulla a schermo). Per usare recensioni vere sostituisci il file con le tue, senza `sample`. Il testo può essere una stringa oppure un oggetto con una versione per lingua: `{ "it": "...", "en": "..." }`.
 
 ### Testi e traduzioni (`src/i18n/locales/`)
 

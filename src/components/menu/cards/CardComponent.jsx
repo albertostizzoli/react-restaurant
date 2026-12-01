@@ -6,17 +6,21 @@ import { useState, useEffect, useMemo, useCallback } from "react";
 import DishModal from "../modal/DishModalComponent";
 // Importo il carrello
 import { useCart } from "../../../context/cartContext";
-// Importo la funzione di utilità per la ricerca
-import { normalize } from "../../../utils/menuUtils";
+// Importo le funzioni di utilità per la ricerca e i tag dei piatti
+import { normalize, getTags } from "../../../utils/menuUtils";
 // Importo il hook per le traduzioni
 import { useLocale } from "../../../hooks/useLocale";
 // Importo lo stile CSS per questo componente
 import './card.css';
 
 // Categorie del menu, nell'ordine in cui compaiono i bottoni
-const categories = ["Primi", "Secondi", "Hamburger", "Pizze", "Desserts", "Bevande"];
-// Filtri rapidi: devono corrispondere ai "tags" presenti in menu.json
-const tagFilters = ["Vegetariano", "Piccante"];
+const categories = ["Primi", "Secondi", "Hamburger", "Pizze", "Desserts", "Caffe", "Bevande"];
+// Filtri rapidi: corrispondono ai tag restituiti da getTags (alcuni sono in menu.json, altri derivano dagli allergeni)
+const tagFilters = ["Vegetariano", "Vegano", "Piccante", "Senza glutine", "Senza lattosio"];
+// Icone dei tag (quelli senza icona mostrano solo il testo)
+const tagIcons = { Vegetariano: "fa-leaf", Vegano: "fa-seedling", Piccante: "fa-pepper-hot" };
+// Filtri dietetici: se ne è attivo uno compare l'avviso che sono indicativi
+const dietFilters = ["Vegano", "Senza glutine", "Senza lattosio"];
 
 // Definisco le animazioni per il contenitore dei bottoni
 const buttonBox = {
@@ -92,7 +96,8 @@ function Card() {
             } else if (item.category !== selected) {
                 return false;
             }
-            return activeTags.every(tag => (item.tags ?? []).includes(tag));
+            const tags = getTags(item);
+            return activeTags.every(tag => tags.includes(tag));
         });
     }, [data, query, selected, activeTags]);
 
@@ -111,6 +116,7 @@ function Card() {
     const closeDish = useCallback(() => setDish(null), []);
 
     const showCount = searching || activeTags.length > 0;
+    const showDietNote = activeTags.some(tag => dietFilters.includes(tag));
 
     return (
         <>
@@ -155,7 +161,7 @@ function Card() {
                             aria-pressed={activeTags.includes(tag)}
                             onClick={() => toggleTag(tag)}
                         >
-                            <i className={tag === "Vegetariano" ? "fa-solid fa-leaf" : "fa-solid fa-pepper-hot"}></i> {t(`tags.${tag}`)}
+                            {tagIcons[tag] && <i className={`fa-solid ${tagIcons[tag]}`}></i>} {t(`tags.${tag}`)}
                         </button>
                     ))}
                 </div>
@@ -168,6 +174,7 @@ function Card() {
                         {visible.length === 0 ? t("menu.noResults") : t("menu.results", { count: visible.length })}
                     </p>
                 )}
+                {showDietNote && <p className="results text-center diet-note">{t("menu.dietNote")}</p>}
                 <div className="row">
                     {visible.map(item => (
                         <div className="col-12 col-md-3 col-lg-4 pt-3" key={item.id}>
@@ -187,10 +194,14 @@ function Card() {
                                         <div className="food-inf">
                                             <h5 className="text-center">{item.name}</h5>
                                             <p className="price">{price(item.price)} &euro;</p>
-                                            {/* Piccole icone per i piatti vegetariani e piccanti */}
+                                            {/* Piccole icone per i piatti vegetariani, vegani e piccanti */}
                                             <div className="food-icons">
-                                                {item.tags?.includes("Vegetariano") && <i className="fa-solid fa-leaf" title={t("tags.Vegetariano")}></i>}
-                                                {item.tags?.includes("Piccante") && <i className="fa-solid fa-pepper-hot" title={t("tags.Piccante")}></i>}
+                                                {/* Un piatto vegano mostra solo l'icona vegana (è già anche vegetariano) */}
+                                                {getTags(item)
+                                                    .filter((tag, _, tags) => tagIcons[tag] && !(tag === "Vegetariano" && tags.includes("Vegano")))
+                                                    .map(tag => (
+                                                        <i key={tag} className={`fa-solid ${tagIcons[tag]}`} title={t(`tags.${tag}`)}></i>
+                                                    ))}
                                             </div>
                                         </div>
                                     </div>
