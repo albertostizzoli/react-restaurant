@@ -9,13 +9,16 @@ import Header from './components/header/HeaderComponent'
 import About from './components/aboutUs/AboutComponent'
 import Menu from './components/menu/MenuComponent'
 import Footer from './components/footer/FooterComponent'
+import Cart from './components/cart/CartComponent'
+// Importo il provider che rende il carrello disponibile a tutti i componenti
+import CartProvider from './context/CartProvider'
 
 // Definisco la funzione principale App con tutti i componenti dichiarati
 function App() {
 
   return (
 
-    <>
+    <CartProvider>
       <header id="Home">
         <Navbar></Navbar>
         <Header></Header>
@@ -31,7 +34,9 @@ function App() {
       <footer id="Contatti">
         <Footer></Footer>
       </footer>
-    </>
+      {/* Pulsante flottante e pannello del carrello */}
+      <Cart></Cart>
+    </CartProvider>
     
   )
 }

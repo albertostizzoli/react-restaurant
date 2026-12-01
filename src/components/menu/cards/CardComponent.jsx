@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { useState, useEffect, useMemo, useCallback } from "react";
 // Importo il componente con i dettagli del piatto
 import DishModal from "../modal/DishModalComponent";
+// Importo il carrello
+import { useCart } from "../../../context/cartContext";
 // Importo le funzioni di utilità per prezzo e ricerca
 import { formatPrice, normalize } from "../../../utils/menuUtils";
 // Importo lo stile CSS per questo componente
@@ -46,6 +48,8 @@ const card = {
 };
 
 function Card() {
+    // Funzione per aggiungere un piatto al carrello
+    const { add } = useCart();
     // Stato per tenere traccia della categoria selezionata (default: Primi)
     const [selected, setSelected] = useState(categories[0]);
     // Stato per memorizzare i dati del menu
@@ -98,14 +102,6 @@ function Card() {
     // Attiva o disattiva un filtro rapido
     const toggleTag = (tag) => {
         setActiveTags(tags => tags.includes(tag) ? tags.filter(t => t !== tag) : [...tags, tag]);
-    };
-
-    // Apre il dettaglio con la tastiera (Invio o Spazio)
-    const onCardKeyDown = (e, item) => {
-        if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            setDish(item);
-        }
     };
 
     // Funzione stabile per chiudere il dettaglio (evita di rieseguire l'effetto del modale a ogni render)
@@ -180,26 +176,35 @@ function Card() {
                                 whileInView="animate"
                                 whileHover={{ y: -4 }}
                                 className="food"
-                                role="button"
-                                tabIndex={0}
-                                aria-label={`Dettagli: ${item.name}`}
-                                onClick={() => setDish(item)}
-                                onKeyDown={(e) => onCardKeyDown(e, item)}
                             >
-                                <div className="pic">
-                                    <img src={item.image} alt={item.name} loading="lazy" />
-                                </div>
-                                <div className="food-info">
-                                    <div className="food-inf">
-                                        <h5 className="text-center">{item.name}</h5>
-                                        <p className="price">{formatPrice(item.price)} &euro;</p>
-                                        {/* Piccole icone per i piatti vegetariani e piccanti */}
-                                        <div className="food-icons">
-                                            {item.tags?.includes("Vegetariano") && <i className="fa-solid fa-leaf" title="Vegetariano"></i>}
-                                            {item.tags?.includes("Piccante") && <i className="fa-solid fa-pepper-hot" title="Piccante"></i>}
+                                {/* Zona cliccabile che apre il dettaglio del piatto */}
+                                <button type="button" className="food-main" onClick={() => setDish(item)} aria-label={`Dettagli: ${item.name}`}>
+                                    <div className="pic">
+                                        <img src={item.image} alt="" loading="lazy" />
+                                    </div>
+                                    <div className="food-info">
+                                        <div className="food-inf">
+                                            <h5 className="text-center">{item.name}</h5>
+                                            <p className="price">{formatPrice(item.price)} &euro;</p>
+                                            {/* Piccole icone per i piatti vegetariani e piccanti */}
+                                            <div className="food-icons">
+                                                {item.tags?.includes("Vegetariano") && <i className="fa-solid fa-leaf" title="Vegetariano"></i>}
+                                                {item.tags?.includes("Piccante") && <i className="fa-solid fa-pepper-hot" title="Piccante"></i>}
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
+                                </button>
+                                {/* Pulsante separato per aggiungere il piatto al carrello */}
+                                <motion.button
+                                    type="button"
+                                    className="add-btn"
+                                    onClick={() => add(item)}
+                                    whileTap={{ scale: 0.85 }}
+                                    aria-label={`Aggiungi ${item.name} al carrello`}
+                                    title="Aggiungi al carrello"
+                                >
+                                    <i className="fa-solid fa-plus"></i>
+                                </motion.button>
                             </motion.div>
                         </div>
                     ))}

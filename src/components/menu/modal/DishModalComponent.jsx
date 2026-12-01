@@ -1,9 +1,11 @@
 // Importo i moduli di framer-motion per le animazioni di entrata e uscita
 import { motion, AnimatePresence } from "framer-motion";
-// Importo il hook useEffect e useRef da React
-import { useEffect, useRef } from "react";
+// Importo il hook useRef da React
+import { useRef } from "react";
 // Importo PropTypes per validare le proprietà del componente
 import PropTypes from "prop-types";
+// Importo il comportamento comune delle finestre
+import { useDialog } from "../../../hooks/useDialog";
 // Importo la funzione per formattare il prezzo
 import { formatPrice } from "../../../utils/menuUtils";
 // Importo lo stile CSS per questo componente
@@ -13,19 +15,8 @@ import './modal.css';
 function DishModal({ dish, onClose }) {
     const closeButton = useRef(null);
 
-    // Con la finestra aperta: chiudo con il tasto Esc, blocco lo scroll della pagina e sposto il focus
-    useEffect(() => {
-        if (!dish) return;
-        const onKeyDown = (e) => { if (e.key === "Escape") onClose(); };
-        document.addEventListener("keydown", onKeyDown);
-        const previousOverflow = document.body.style.overflow;
-        document.body.style.overflow = "hidden";
-        closeButton.current?.focus();
-        return () => {
-            document.removeEventListener("keydown", onKeyDown);
-            document.body.style.overflow = previousOverflow;
-        };
-    }, [dish, onClose]);
+    // Esc per chiudere, scroll bloccato e focus sul pulsante di chiusura
+    useDialog(Boolean(dish), onClose, closeButton);
 
     return (
         <AnimatePresence>
