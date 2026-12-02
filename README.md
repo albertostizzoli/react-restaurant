@@ -1,7 +1,7 @@
 # La Brace – sito web di un ristorante
 
 Sito vetrina per un ristorante-pizzeria fittizio ("La Brace"), realizzato con **React** e **Vite**.
-Ha un menu con 96 piatti, carrello, prenotazione del tavolo, recensioni, galleria foto, tema chiaro/scuro e interfaccia in italiano e inglese.
+Ha un menu con 105 piatti, carrello, prenotazione del tavolo, recensioni, galleria foto, tema chiaro/scuro e interfaccia in italiano e inglese.
 
 Il progetto è solo front-end: non c'è un server, quindi ordini, prenotazioni e recensioni inviati dal sito restano salvati nel browser di chi li crea (vedi [Limiti noti](#limiti-noti)).
 
@@ -9,7 +9,7 @@ Il progetto è solo front-end: non c'è un server, quindi ordini, prenotazioni e
 
 - **Pagine con routing** (`react-router-dom`): Home, Chi siamo, Menu, Prenota, Contatti e una pagina 404.
 - **Navigazione responsive**: su desktop (da 992px) un header fisso in alto con i link alle pagine, il tema e la lingua; su tablet e telefono un pulsante apre un menu a schermo intero.
-- **Menu** con 96 piatti in sette categorie (Primi, Secondi, Hamburger, Pizze, Desserts, Caffè, Bevande), ricerca per nome o ingrediente (senza distinguere accenti e maiuscole), filtri rapidi (*Vegetariano*, *Vegano*, *Piccante*, *Senza glutine*, *Senza lattosio*).
+- **Menu** con 105 piatti in sette categorie (Primi, Secondi, Hamburger, Pizze, Desserts, Caffè, Bevande), ricerca per nome o ingrediente (senza distinguere accenti e maiuscole), filtri rapidi (*Vegetariano*, *Vegano*, *Piccante*, *Senza glutine*, *Senza lattosio*).
 - **Dettaglio del piatto** in una finestra con ingredienti, allergeni e tag.
 - **Carrello** con quantità modificabili, note e numero del tavolo; riepilogo finale con codice ordine. Il carrello resta salvato anche se si ricarica la pagina.
 - **Prenotazione del tavolo** con validazione dei campi. Gli orari disponibili si ricavano dagli orari di apertura del locale: giorni di chiusura, ultimo tavolo e preavviso minimo per le prenotazioni di oggi.

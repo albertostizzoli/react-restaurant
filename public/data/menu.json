@@ -2492,5 +2492,173 @@
             "Cocoa",
             "Frothed milk"
         ]
+    },
+    {
+        "id": 99,
+        "name": "Caffè Ristretto",
+        "image": "/img/menu/99-caffe-ristretto.jpg",
+        "imageFull": "/img/menu/full/99-caffe-ristretto.jpg",
+        "price": 1.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Coffee"
+        ]
+    },
+    {
+        "id": 100,
+        "name": "Caffè Lungo",
+        "image": "/img/menu/100-caffe-lungo.jpg",
+        "imageFull": "/img/menu/full/100-caffe-lungo.jpg",
+        "price": 1.6,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè",
+            "Acqua"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Coffee",
+            "Water"
+        ]
+    },
+    {
+        "id": 101,
+        "name": "Caffè Doppio",
+        "image": "/img/menu/101-caffe-doppio.jpg",
+        "imageFull": "/img/menu/full/101-caffe-doppio.jpg",
+        "price": 2.4,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Coffee"
+        ]
+    },
+    {
+        "id": 102,
+        "name": "Caffè Corretto",
+        "image": "/img/menu/102-caffe-corretto.jpg",
+        "imageFull": "/img/menu/full/102-caffe-corretto.jpg",
+        "price": 2.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Grappa"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Grappa"
+        ]
+    },
+    {
+        "id": 103,
+        "name": "Caffè Decaffeinato",
+        "image": "/img/menu/103-caffe-decaffeinato.jpg",
+        "imageFull": "/img/menu/full/103-caffe-decaffeinato.jpg",
+        "price": 1.7,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè decaffeinato"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Decaffeinated coffee"
+        ]
+    },
+    {
+        "id": 104,
+        "name": "Caffè Shakerato",
+        "image": "/img/menu/104-caffe-shakerato.jpg",
+        "imageFull": "/img/menu/full/104-caffe-shakerato.jpg",
+        "price": 3.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Ghiaccio",
+            "Zucchero"
+        ],
+        "allergens": [],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Ice",
+            "Sugar"
+        ]
+    },
+    {
+        "id": 105,
+        "name": "Latte Macchiato",
+        "image": "/img/menu/105-latte-macchiato.jpg",
+        "imageFull": "/img/menu/full/105-latte-macchiato.jpg",
+        "price": 2.2,
+        "category": "Caffe",
+        "ingredients": [
+            "Latte",
+            "Caffè espresso",
+            "Schiuma di latte"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Milk",
+            "Espresso",
+            "Milk foam"
+        ]
+    },
+    {
+        "id": 106,
+        "name": "Mocaccino",
+        "image": "/img/menu/106-mocaccino.jpg",
+        "imageFull": "/img/menu/full/106-mocaccino.jpg",
+        "price": 2.8,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Cioccolato",
+            "Latte"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Chocolate",
+            "Milk"
+        ]
+    },
+    {
+        "id": 107,
+        "name": "Caffè con Panna",
+        "image": "/img/menu/107-caffe-con-panna.jpg",
+        "imageFull": "/img/menu/full/107-caffe-con-panna.jpg",
+        "price": 2.5,
+        "category": "Caffe",
+        "ingredients": [
+            "Caffè espresso",
+            "Panna montata"
+        ],
+        "allergens": [
+            "Latte"
+        ],
+        "tags": [],
+        "ingredientsEn": [
+            "Espresso",
+            "Whipped cream"
+        ]
     }
 ]
