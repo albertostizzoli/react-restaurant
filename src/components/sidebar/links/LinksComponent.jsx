@@ -48,12 +48,6 @@ function Links({ onNavigate }) {
                     </NavLink>
                 </motion.div>
             ))}
-            <motion.div className="icons" variants={itemLinks}>
-                <motion.a href="#" aria-label="Facebook" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-facebook"></i></motion.a>
-                <motion.a href="#" aria-label="Instagram" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-instagram"></i></motion.a>
-                <motion.a href="#" aria-label="X" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-x-twitter"></i></motion.a>
-                <motion.a href="#" aria-label="YouTube" whileHover={{scale: 1.4}} whileTap={{scale: 0.9}}><i className="fa-brands fa-youtube"></i></motion.a>
-            </motion.div>
             {/* Pulsanti per cambiare tema e lingua, animati come gli altri elementi */}
             <motion.div className="d-flex gap-3" variants={itemLinks}>
                 <ThemeToggle></ThemeToggle>

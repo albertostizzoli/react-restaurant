@@ -43,10 +43,9 @@ function DishModal({ dish, onClose }) {
                         <button ref={closeButton} type="button" className="modal-close" onClick={onClose} aria-label={t("dish.close")}>
                             <i className="fa-solid fa-xmark"></i>
                         </button>
-                        {/* Versione grande e non ritagliata della foto (se manca uso la miniatura della card) */}
-                        <div className="modal-media">
-                            <img className="modal-img" src={dish.imageFull ?? dish.image} alt={dish.name} />
-                        </div>
+                        {/* Versione grande della foto (se manca uso la miniatura della card).
+                            Le foto sono in formato 4:3, quindi tutte le finestre hanno la foto della stessa dimensione */}
+                        <img className="modal-img" src={dish.imageFull ?? dish.image} alt={dish.name} />
                         <div className="modal-body">
                             <p className="modal-category">{t(`categories.${dish.category}`)}</p>
                             <h3 id="dish-title">{dish.name}</h3>

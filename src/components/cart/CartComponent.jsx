@@ -2,6 +2,8 @@
 import { motion, AnimatePresence } from "framer-motion";
 // Importo i hook useState e useRef da React
 import { useState, useRef, useCallback } from "react";
+// Importo il hook di react-router che dice se siamo su una certa pagina
+import { useMatch } from "react-router-dom";
 // Importo il carrello e il comportamento comune delle finestre
 import { useCart } from "../../context/cartContext";
 import { useDialog } from "../../hooks/useDialog";
@@ -36,6 +38,11 @@ function Cart() {
 
     const closeButton = useRef(null);
 
+    // Il pulsante del carrello c'è sempre nella pagina Menu; nelle altre solo se c'è un ordine in corso,
+    // così chi ha scelto dei piatti non perde l'accesso al carrello cambiando pagina
+    const onMenuPage = useMatch("/menu") !== null;
+    const showButton = onMenuPage || count > 0;
+
     const close = useCallback(() => {
         setOpen(false);
         setConfirmed(null); // Alla prossima apertura si riparte dal carrello
@@ -64,27 +71,29 @@ function Cart() {
     return (
         <>
             {/* Pulsante flottante con il numero di articoli */}
-            <motion.button
-                type="button"
-                className="cart-fab"
-                onClick={() => setOpen(true)}
-                whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.9 }}
-                aria-label={t("cart.open", { count })}
-            >
-                <i className="fa-solid fa-cart-shopping"></i>
-                {count > 0 && (
-                    // La key fa ripartire l'animazione a ogni cambio di quantità
-                    <motion.span
-                        key={count}
-                        className="cart-badge"
-                        initial={{ scale: 1.6 }}
-                        animate={{ scale: 1 }}
-                    >
-                        {count}
-                    </motion.span>
-                )}
-            </motion.button>
+            {showButton && (
+                <motion.button
+                    type="button"
+                    className="cart-fab"
+                    onClick={() => setOpen(true)}
+                    whileHover={{ scale: 1.1 }}
+                    whileTap={{ scale: 0.9 }}
+                    aria-label={t("cart.open", { count })}
+                >
+                    <i className="fa-solid fa-cart-shopping"></i>
+                    {count > 0 && (
+                        // La key fa ripartire l'animazione a ogni cambio di quantità
+                        <motion.span
+                            key={count}
+                            className="cart-badge"
+                            initial={{ scale: 1.6 }}
+                            animate={{ scale: 1 }}
+                        >
+                            {count}
+                        </motion.span>
+                    )}
+                </motion.button>
+            )}
 
             <AnimatePresence>
                 {open && (
